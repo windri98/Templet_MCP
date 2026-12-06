@@ -88,9 +88,9 @@ async function testColorStdio() {
   const client = await connectStdio(join(ROOT, "packages/color-mcp/src/server.js"), "color");
   try {
     const tools = (await client.listTools()).tools.map((tool) => tool.name);
-    check("tools/list exposes 7 tools", () => {
-      assert(tools.length === 7, `expected 7 tools, got ${tools.length}`);
-      for (const name of ["list_color_groups", "get_palette", "search_colors", "get_color", "export_palette", "list_templates", "get_template"]) {
+    check("tools/list exposes 11 tools", () => {
+      assert(tools.length === 11, `expected 11 tools, got ${tools.length}`);
+      for (const name of ["list_color_groups", "get_palette", "search_colors", "get_color", "list_presets", "recommend_palette", "build_harmony", "check_contrast", "export_palette", "list_templates", "get_template"]) {
         assert(tools.includes(name), `missing tool ${name}`);
       }
       return tools.join(", ");
@@ -143,6 +143,50 @@ async function testColorStdio() {
       assert(template.includes("brown"), "missing brown palette");
       return `${template.length} bytes`;
     });
+
+    const presets = parseJson(await client.callTool({ name: "list_presets", arguments: {} }), "list_presets");
+    check("list_presets exposes curated themes", () => {
+      assert(presets.total === 20, `expected 20 presets, got ${presets.total}`);
+      assert(presets.presets.some((preset) => preset.id === "coffee-earthy"), "coffee-earthy missing");
+      return `${presets.total} presets`;
+    });
+
+    const brief = parseJson(await client.callTool({ name: "recommend_palette", arguments: { brief: "coffee shop landing page, warm and cozy" } }), "recommend_palette");
+    check("recommend_palette maps a brief to a preset", () => {
+      assert(brief.matched?.type === "preset", `expected preset match, got ${brief.matched?.type}`);
+      assert(brief.matched.id === "coffee-earthy", `unexpected preset ${brief.matched.id}`);
+      assert(brief.contrast.textOnBackground.ratio >= 7, "text contrast below AAA");
+      assert(brief.contrast.primaryOnBackground.ratio >= 4.5, "primary contrast below AA");
+      return `${brief.matched.id}, text/bg=${brief.contrast.textOnBackground.ratio}`;
+    });
+
+    const custom = parseJson(await client.callTool({ name: "recommend_palette", arguments: { base_color: "#0f4c81", mode: "dark" } }), "recommend_palette custom");
+    check("recommend_palette builds a dark theme from a hex", () => {
+      assert(custom.mode === "dark", `mode ${custom.mode}`);
+      assert(custom.tokens.primary, "missing primary token");
+      return `${custom.tokens.background} / ${custom.tokens.primary}`;
+    });
+
+    const harmony = parseJson(await client.callTool({ name: "build_harmony", arguments: { hex: "#8b5e34", scheme: "triadic" } }), "build_harmony");
+    check("build_harmony returns a triadic set", () => {
+      assert(harmony.colors.length === 3, `expected 3 colours, got ${harmony.colors.length}`);
+      assert(harmony.colors.every((colour) => /^#[0-9a-f]{6}$/.test(colour.hex)), "invalid harmony hex");
+      return harmony.colors.map((colour) => colour.hex).join(" ");
+    });
+
+    const failing = parseJson(await client.callTool({ name: "check_contrast", arguments: { foreground: "#9aa0a6", background: "#ffffff" } }), "check_contrast");
+    check("check_contrast rejects low contrast and suggests a fix", () => {
+      assert(failing.pass === false, "expected a failing ratio");
+      assert(failing.suggestion.ratio >= 4.5, `suggestion ratio ${failing.suggestion.ratio}`);
+      return `${failing.ratio} → ${failing.suggestion.hex} (${failing.suggestion.ratio})`;
+    });
+
+    const tagged = parseJson(await client.callTool({ name: "search_colors", arguments: { tag: "warm", limit: 5 } }), "search_colors tag");
+    check("search_colors filters by semantic tag", () => {
+      assert(tagged.count === 5, `expected 5 results, got ${tagged.count}`);
+      assert(tagged.matches.every((colour) => colour.tags.includes("warm")), "non-warm colour returned");
+      return `${tagged.matches.length} warm colours`;
+    });
   } finally {
     await client.close();
   }
@@ -153,9 +197,9 @@ async function testIconStdio() {
   const client = await connectStdio(join(ROOT, "packages/icon-mcp/src/server.js"), "icon");
   try {
     const tools = (await client.listTools()).tools.map((tool) => tool.name);
-    check("tools/list exposes 8 tools", () => {
-      assert(tools.length === 8, `expected 8 tools, got ${tools.length}`);
-      for (const name of ["list_brand_packs", "list_collections", "search_icons", "get_icon", "get_brand", "build_sprite", "list_templates", "get_template"]) {
+    check("tools/list exposes 10 tools", () => {
+      assert(tools.length === 10, `expected 10 tools, got ${tools.length}`);
+      for (const name of ["list_brand_packs", "list_collections", "search_icons", "get_icon", "get_brand", "get_brand_kit", "recommend_icons", "build_sprite", "list_templates", "get_template"]) {
         assert(tools.includes(name), `missing tool ${name}`);
       }
       return tools.join(", ");
@@ -187,6 +231,50 @@ async function testIconStdio() {
       assert(brand.collection && brand.name, "missing collection/name");
       assert(typeof brand.svg === "string" && brand.svg.includes("<svg"), "missing svg");
       return `${brand.collection}/${brand.name}`;
+    });
+
+    const aliasPostgres = parseJson(await client.callTool({ name: "get_brand", arguments: { brand: "postgres" } }), "get_brand postgres");
+    check("get_brand resolves postgres → postgresql", () => {
+      assert(aliasPostgres.name === "postgresql", `resolved ${aliasPostgres.name}`);
+      assert(aliasPostgres.alternatives.length > 0, "no alternatives");
+      return `${aliasPostgres.collection}/${aliasPostgres.name}`;
+    });
+
+    const aliasTailwind = parseJson(await client.callTool({ name: "get_brand", arguments: { brand: "tailwind" } }), "get_brand tailwind");
+    check("get_brand resolves tailwind → tailwindcss", () => {
+      assert(aliasTailwind.name === "tailwindcss", `resolved ${aliasTailwind.name}`);
+      return `${aliasTailwind.collection}/${aliasTailwind.name}`;
+    });
+
+    const colored = parseJson(await client.callTool({ name: "get_brand", arguments: { brand: "vscode", style: "color" } }), "get_brand vscode color");
+    check("get_brand(style=color) returns a colour variant", () => {
+      assert(colored.style === "color", `style ${colored.style}`);
+      assert(colored.name.includes("visual-studio-code") || colored.name === "vscode", `name ${colored.name}`);
+      return `${colored.collection}/${colored.name}`;
+    });
+
+    const recommended = parseJson(await client.callTool({ name: "recommend_icons", arguments: { intent: "database", limit: 6 } }), "recommend_icons");
+    check("recommend_icons(database) returns a stack", () => {
+      assert(recommended.matchedBy === "tag", `matchedBy ${recommended.matchedBy}`);
+      assert(recommended.count >= 5, `only ${recommended.count} icons`);
+      const names = recommended.icons.map((icon) => icon.name);
+      assert(names.includes("postgresql") && names.includes("mysql"), `unexpected set: ${names.join(", ")}`);
+      return names.slice(0, 6).join(", ");
+    });
+
+    const semsearch = parseJson(await client.callTool({ name: "search_icons", arguments: { query: "database", limit: 6 } }), "search_icons semantic");
+    check("search_icons understands intent tags", () => {
+      assert(semsearch.intent === "database", `intent ${semsearch.intent}`);
+      assert(semsearch.matches.some((match) => ["postgresql", "mysql", "redis"].includes(match.name)), "no database icon found");
+      return `${semsearch.count} matches`;
+    });
+
+    const kit = parseJson(await client.callTool({ name: "get_brand_kit", arguments: { brand: "github" } }), "get_brand_kit");
+    check("get_brand_kit groups variants", () => {
+      assert(kit.totalVariants > 2, `only ${kit.totalVariants} variants`);
+      assert(kit.recommended, "missing recommended icon");
+      assert(kit.groups.color.length > 0 && kit.groups.mono.length > 0, "missing colour or mono group");
+      return `${kit.totalVariants} variants`;
     });
 
     const sprite = textOf(await client.callTool({ name: "build_sprite", arguments: { collection: "simple-icons", names: ["github", "docker"] } }), "build_sprite");

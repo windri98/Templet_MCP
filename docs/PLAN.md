@@ -39,6 +39,18 @@ service) dan siap di-push ke `github.com/windri98/Templet_MCP`.
 - [x] Dockerfile, docker-compose, unit systemd.
 - [x] `.gitignore`, `LICENSE`, commit awal, push ke `main`.
 
+## Upgrade P0 (lapisan keputusan untuk AI)
+
+Setelah audit awal, ditambahkan agar agent tidak perlu menebak:
+
+- [x] Tag semantik warna (hue, warm/cool, lightness, muted/soft/vivid).
+- [x] 20 preset tema + `recommend_palette` (brief/preset/hex → token UI).
+- [x] `build_harmony` dan `check_contrast` (WCAG AA/AAA).
+- [x] Alias brand + tag intent ikon (`postgres→postgresql`, `database`, `cloud`…).
+- [x] `recommend_icons` dan `get_brand_kit` + filter `style` mono/color/wordmark.
+- [x] `AGENTS.md` dan `skills/design-system/SKILL.md` sebagai kontrak kerja agent.
+- [x] Verifikasi diperluas: preset, alias, tag, dan tool count.
+
 ## Di luar lingkup
 
 - Mirror halaman HTML/CSS/JS situs sumber.

@@ -19,6 +19,136 @@ const BRAND_ROOT = join(PKG_ROOT, "data/brands");
 const CATALOGUE = JSON.parse(readFileSync(join(PKG_ROOT, "data/collections.json"), "utf8"));
 const PACKS = JSON.parse(readFileSync(join(BRAND_ROOT, "index.json"), "utf8")).packs;
 const PACK_BY_PREFIX = new Map(PACKS.map((pack) => [pack.prefix, pack]));
+const ALIASES = JSON.parse(readFileSync(join(PKG_ROOT, "data/aliases.json"), "utf8"));
+
+const MONO_PACKS = new Set(["simple-icons", "cib", "fa6-brands"]);
+const PACK_ORDER = ["simple-icons", "logos", "cib", "fa6-brands", "skill-icons", "devicon"];
+const STYLE_ORDER = {
+  auto: ["simple-icons", "cib", "logos", "devicon", "skill-icons", "fa6-brands"],
+  mono: ["simple-icons", "cib", "fa6-brands", "logos", "devicon", "skill-icons"],
+  color: ["logos", "skill-icons", "devicon", "simple-icons", "cib", "fa6-brands"],
+  wordmark: ["logos", "devicon", "cib", "simple-icons", "skill-icons", "fa6-brands"],
+};
+
+function normaliseKey(value) {
+  return String(value || "").toLowerCase().replace(/[^a-z0-9]+/g, "");
+}
+
+const BRAND_ALIASES = new Map(
+  Object.entries(ALIASES.brands || {}).map(([key, targets]) => [normaliseKey(key), targets]),
+);
+const TAG_ALIASES = new Map(
+  Object.entries(ALIASES.tags || {}).map(([key, targets]) => [normaliseKey(key), targets]),
+);
+
+function variantStyle(prefix, name, viewBox) {
+  const lower = name.toLowerCase();
+  if (/wordmark|logotype|logo-text/.test(lower)) return "wordmark";
+  if (/(^|-)(dark)($|-)/.test(lower)) return "dark";
+  if (/(^|-)(light)($|-)/.test(lower)) return "light";
+  if (MONO_PACKS.has(prefix)) return "mono";
+  if (viewBox) {
+    const [, , width, height] = String(viewBox).split(/\s+/).map(Number);
+    if (width > 0 && height > 0 && width / height >= 2.5) return "wordmark";
+  }
+  return "color";
+}
+
+let flatCache = null;
+function flatIcons() {
+  if (flatCache) return flatCache;
+  flatCache = [];
+  for (const prefix of PACK_ORDER) {
+    const index = packIndex(prefix);
+    if (!index) continue;
+    for (const icon of index.icons) {
+      flatCache.push({
+        collection: prefix,
+        name: icon.name,
+        file: `icons/${prefix}/${icon.file}`,
+        viewBox: icon.viewBox,
+        style: variantStyle(prefix, icon.name, icon.viewBox),
+        license: index.license,
+        attributionRequired: index.license === "CC-BY-4.0",
+      });
+    }
+  }
+  return flatCache;
+}
+
+function candidateNames(input) {
+  const raw = String(input || "").trim().toLowerCase();
+  const names = new Set(raw ? [raw] : []);
+  for (const target of BRAND_ALIASES.get(normaliseKey(input)) || []) names.add(String(target).toLowerCase());
+  return [...names];
+}
+
+function variantBase(name) {
+  return name.toLowerCase().replace(/[-_](original|plain|dark|light|wordmark|logotype|icon|mono)$/g, "");
+}
+
+function pickBest(brand, style = "auto") {
+  const names = candidateNames(brand);
+  if (!names.length) return null;
+  const order = STYLE_ORDER[style] || STYLE_ORDER.auto;
+  const rows = [];
+  for (const icon of flatIcons()) {
+    if (style !== "auto" && icon.style !== style) continue;
+    if (style === "auto" && ["wordmark", "dark", "light"].includes(icon.style)) continue;
+    const lower = icon.name.toLowerCase();
+    let score = -1;
+    for (const name of names) {
+      if (lower === name) score = Math.min(score === -1 ? 0 : score, 0);
+      else if (variantBase(lower) === name) score = score === -1 ? 1 : Math.min(score, 1);
+      else if (lower.startsWith(`${name}-`) || lower.startsWith(`${name}_`)) score = score === -1 ? 2 : Math.min(score, 2);
+    }
+    if (score < 0) continue;
+    rows.push({ icon, score, packRank: order.indexOf(icon.collection) === -1 ? 99 : order.indexOf(icon.collection) });
+  }
+  rows.sort((a, b) => a.score - b.score || a.packRank - b.packRank || a.icon.name.length - b.icon.name.length);
+  return rows[0]?.icon || null;
+}
+
+function variantsFor(brand) {
+  const names = new Set(candidateNames(brand));
+  const rows = [];
+  for (const icon of flatIcons()) {
+    const lower = icon.name.toLowerCase();
+    const matched =
+      names.has(lower) ||
+      names.has(variantBase(lower)) ||
+      [...names].some((name) => lower.startsWith(`${name}-`) || lower.startsWith(`${name}_`));
+    if (matched) rows.push(icon);
+  }
+  return rows.sort((a, b) => PACK_ORDER.indexOf(a.collection) - PACK_ORDER.indexOf(b.collection) || a.name.localeCompare(b.name));
+}
+
+function semanticSearch(query, { collection, style = "auto", limit = 30 } = {}) {
+  const key = normaliseKey(query);
+  const tagTargets = new Set(TAG_ALIASES.get(key) || []);
+  const terms = new Set([String(query).trim().toLowerCase()]);
+  for (const target of BRAND_ALIASES.get(key) || []) terms.add(String(target).toLowerCase());
+  for (const target of tagTargets) terms.add(String(target).toLowerCase());
+  const order = STYLE_ORDER[style] || STYLE_ORDER.auto;
+
+  const rows = [];
+  for (const icon of flatIcons()) {
+    if (collection && icon.collection !== collection) continue;
+    if (style !== "auto" && icon.style !== style) continue;
+    let best = -1;
+    for (const term of terms) {
+      const score = rank(icon.name, term);
+      if (score >= 0 && (best === -1 || score < best)) best = score;
+    }
+    const tagHit = tagTargets.has(icon.name);
+    if (best < 0 && !tagHit) continue;
+    const score = tagHit ? (best >= 0 ? Math.min(best, 2) : 2) : best;
+    rows.push({ icon, score, packRank: order.indexOf(icon.collection) === -1 ? 99 : order.indexOf(icon.collection) });
+  }
+  rows.sort((a, b) => a.score - b.score || a.packRank - b.packRank || a.icon.name.length - b.icon.name.length);
+  return rows.slice(0, limit).map(({ icon }) => ({ ...icon, tags: TAG_ALIASES.has(key) ? [key] : [] }));
+}
+
 
 const TEMPLATE_DIR = join(PKG_ROOT, "templates");
 const TEMPLATES = {
@@ -75,23 +205,6 @@ function rank(name, needle) {
   if (value.includes(`-${needle}`)) return 2;
   if (value.includes(needle)) return 3;
   return -1;
-}
-
-function searchPack(prefix, needle, limit) {
-  const index = packIndex(prefix);
-  if (!index) return [];
-  return index.icons
-    .map((icon) => ({ icon, score: rank(icon.name, needle) }))
-    .filter((item) => item.score >= 0)
-    .sort((a, b) => a.score - b.score || a.icon.name.length - b.icon.name.length)
-    .slice(0, limit)
-    .map(({ icon }) => ({
-      collection: prefix,
-      name: icon.name,
-      file: `icons/${prefix}/${icon.file}`,
-      viewBox: icon.viewBox,
-      license: index.license,
-    }));
 }
 
 const json = (value) => ({
@@ -162,30 +275,30 @@ server.registerTool(
   "search_icons",
   {
     title: "Search icons",
-    description: "Search icon names inside one pack or across every downloaded pack.",
+    description:
+      "Semantic icon search. Understands brand aliases (postgres→postgresql, tailwind→tailwindcss, vscode→visual-studio-code) and intent tags (database, cloud, auth, payment, social, devops, ai, testing). Use style=mono for currentColor icons, style=color for full-colour logos.",
     inputSchema: {
-      query: z.string().describe("Name fragment, e.g. github, react or docker."),
+      query: z.string().describe("Brand name, alias or intent tag, e.g. postgres, tailwind, database, cloud."),
       collection: z.string().optional().describe("Pack prefix, e.g. simple-icons. Omit to search all packs."),
+      style: z.enum(["auto", "mono", "color", "wordmark"]).optional().describe("Preferred icon style (default auto)."),
       limit: z.number().int().min(1).max(200).optional().describe("Maximum matches (default 30)."),
     },
   },
-  async ({ query, collection, limit = 30 }) => {
-    const needle = String(query).trim().toLowerCase();
+  async ({ query, collection, style = "auto", limit = 30 }) => {
+    const needle = String(query).trim();
     if (!needle) return text("Query must not be empty.");
-
-    if (collection) {
-      if (!PACK_BY_PREFIX.has(collection)) {
-        return text(`Pack "${collection}" is not downloaded. Local packs: ${PACKS.map((p) => p.prefix).join(", ")}`);
-      }
-      return json({ query, collection, matches: searchPack(collection, needle, limit) });
+    if (collection && !PACK_BY_PREFIX.has(collection)) {
+      return text(`Pack "${collection}" is not downloaded. Local packs: ${PACKS.map((p) => p.prefix).join(", ")}`);
     }
-
-    const matches = [];
-    for (const pack of PACKS) {
-      matches.push(...searchPack(pack.prefix, needle, limit));
-      if (matches.length >= limit) break;
-    }
-    return json({ query, count: Math.min(matches.length, limit), matches: matches.slice(0, limit) });
+    const matches = semanticSearch(needle, { collection, style, limit });
+    return json({
+      query: needle,
+      collection: collection || null,
+      style,
+      intent: TAG_ALIASES.has(normaliseKey(needle)) ? normaliseKey(needle) : null,
+      count: matches.length,
+      matches,
+    });
   },
 );
 
@@ -206,7 +319,7 @@ server.registerTool(
     }
     const found = readIcon(collection, name);
     if (!found) {
-      const suggestions = searchPack(collection, name.toLowerCase(), 5).map((m) => m.name);
+      const suggestions = semanticSearch(name, { collection, limit: 5 }).map((m) => m.name);
       return text(
         `Icon "${name}" not found in ${collection}.` +
           (suggestions.length ? ` Similar: ${suggestions.join(", ")}` : ""),
@@ -223,53 +336,134 @@ server.registerTool(
   {
     title: "Find a brand icon",
     description:
-      "Resolve a brand name across every pack (GitHub, Figma, Docker…), returning the best SVG plus alternatives. Handles variants such as -original and -dark.",
+      "Resolve a brand name (including aliases such as postgres, tailwind, vscode, k8s) to the best SVG plus alternatives. Use style=color for full-colour logos, style=mono for currentColor icons, style=wordmark for logo lockups.",
     inputSchema: {
-      brand: z.string().describe("Brand name, e.g. github, visual studio code, cloudflare."),
+      brand: z.string().describe("Brand name or alias, e.g. github, postgres, tailwind, k8s."),
       format: z.enum(["svg", "datauri", "jsx"]).optional().describe("Output format (default svg)."),
+      style: z.enum(["auto", "mono", "color", "wordmark"]).optional().describe("Preferred style (default auto: mono or colour, no wordmarks)."),
     },
   },
-  async ({ brand, format = "svg" }) => {
-    const needle = String(brand).toLowerCase().replace(/[^a-z0-9.+-]/g, "");
-    if (!needle) return text("Brand must not be empty.");
-
-    const order = ["simple-icons", "logos", "cib", "fa6-brands", "skill-icons", "devicon"];
-    const candidates = [];
-    for (const prefix of order) {
-      const index = packIndex(prefix);
-      if (!index) continue;
-      for (const icon of index.icons) {
-        const name = icon.name.toLowerCase();
-        if (name === needle) candidates.push({ prefix, name: icon.name, score: 0 });
-        else if (name.replace(/-(original|plain|dark|light|wordmark|icon)$/g, "") === needle) {
-          candidates.push({ prefix, name: icon.name, score: 1 });
-        } else if (name.startsWith(`${needle}-`)) {
-          candidates.push({ prefix, name: icon.name, score: 2 });
-        }
-      }
+  async ({ brand, format = "svg", style = "auto" }) => {
+    if (!String(brand).trim()) return text("Brand must not be empty.");
+    const best = pickBest(brand, style);
+    if (!best) {
+      const hint = semanticSearch(brand, { style, limit: 5 }).map((m) => m.name);
+      return text(
+        `No brand icon matched "${brand}".` +
+          (hint.length ? ` Similar: ${hint.join(", ")}` : " Try search_icons with an intent tag."),
+      );
     }
 
-    if (!candidates.length) {
-      return text(`No brand icon matched "${brand}". Try search_icons with a shorter query.`);
-    }
-
-    candidates.sort((a, b) => a.score - b.score || order.indexOf(a.prefix) - order.indexOf(b.prefix));
-    const best = candidates[0];
-    const found = readIcon(best.prefix, best.name);
-    if (!found) return text(`Matched ${best.prefix}/${best.name} but the SVG file is missing.`);
+    const found = readIcon(best.collection, best.name);
+    if (!found) return text(`Matched ${best.collection}/${best.name} but the SVG file is missing.`);
 
     const output = format === "datauri" ? toDataUri(found.svg) : format === "jsx" ? toJsx(found.svg) : found.svg;
-    const alternatives = candidates
-      .slice(1, 11)
-      .map((c) => `${c.prefix}/${c.name}`);
+    const alternatives = variantsFor(brand)
+      .filter((icon) => !(icon.collection === best.collection && icon.name === best.name))
+      .slice(0, 10)
+      .map((icon) => ({ collection: icon.collection, name: icon.name, style: icon.style }));
 
     return json({
       brand,
-      collection: best.prefix,
+      collection: best.collection,
       name: best.name,
-      license: packIndex(best.prefix)?.license || null,
+      style: best.style,
+      license: best.license,
+      attributionRequired: best.attributionRequired,
       alternatives,
       [format === "svg" ? "svg" : format === "datauri" ? "dataUri" : "jsx"]: output,
+    });
+  },
+);
+
+server.registerTool(
+  "recommend_icons",
+  {
+    title: "Recommend icons for an intent or stack",
+    description:
+      "Given an intent tag (database, cloud, auth, payment, social, devops, frontend, backend, ai, testing…) or a brand name, return the best icon per brand with style and licence. Use this to pick icons for a stack instead of guessing names.",
+    inputSchema: {
+      intent: z.string().describe("Intent tag, stack label or brand, e.g. database, frontend, postgres, payment."),
+      style: z.enum(["auto", "mono", "color", "wordmark"]).optional().describe("Preferred style (default auto)."),
+      limit: z.number().int().min(1).max(50).optional().describe("Maximum icons (default 12)."),
+    },
+  },
+  async ({ intent, style = "auto", limit = 12 }) => {
+    const key = normaliseKey(intent);
+    const tag = TAG_ALIASES.get(key);
+
+    if (tag) {
+      const seen = new Set();
+      const icons = [];
+      for (const brand of tag) {
+        const icon = pickBest(brand, style === "auto" ? "auto" : style);
+        if (!icon || seen.has(icon.name)) continue;
+        seen.add(icon.name);
+        icons.push({ brand, ...icon });
+        if (icons.length >= limit) break;
+      }
+      return json({
+        intent,
+        matchedBy: "tag",
+        style,
+        count: icons.length,
+        icons,
+        hint: "Call get_brand_kit for every variant of one brand, or get_icon for the SVG body.",
+      });
+    }
+
+    const direct = pickBest(intent, style);
+    if (direct) {
+      return json({
+        intent,
+        matchedBy: "brand",
+        style,
+        count: 1,
+        icons: [{ brand: intent, ...direct }],
+        hint: "Call get_brand_kit to see all variants of this brand.",
+      });
+    }
+
+    const matches = semanticSearch(intent, { style, limit });
+    return json({
+      intent,
+      matchedBy: "search",
+      style,
+      count: matches.length,
+      icons: matches.map((icon) => ({ brand: icon.name, ...icon })),
+      hint: matches.length ? undefined : "No match. Try a broader intent such as database, cloud or frontend.",
+    });
+  },
+);
+
+server.registerTool(
+  "get_brand_kit",
+  {
+    title: "Get every variant of a brand",
+    description:
+      "Return a brand's full kit: full-colour, monochrome, wordmark, dark and light variants across packs, with a recommended pick for UI and licence/attribution info.",
+    inputSchema: {
+      brand: z.string().describe("Brand name or alias, e.g. github, postgres, vscode."),
+      style: z.enum(["auto", "mono", "color", "wordmark"]).optional().describe("Preferred style for the recommended pick."),
+    },
+  },
+  async ({ brand, style = "auto" }) => {
+    const variants = variantsFor(brand);
+    if (!variants.length) {
+      return text(`No variants found for "${brand}". Try search_icons with a shorter query.`);
+    }
+    const groups = { color: [], mono: [], wordmark: [], dark: [], light: [] };
+    for (const icon of variants) {
+      const bucket = groups[icon.style] || (groups[icon.style] = []);
+      if (bucket.length < 12) bucket.push(icon);
+    }
+    const recommended = pickBest(brand, style) || variants[0];
+    return json({
+      brand,
+      totalVariants: variants.length,
+      recommended,
+      groups,
+      hint: "Use recommended for UI, groups.color for marketing pages, groups.mono when you need currentColor.",
     });
   },
 );

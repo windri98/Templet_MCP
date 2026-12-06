@@ -17,7 +17,7 @@ lalu diekspos lewat dua MCP server terpisah supaya agent bisa *discover* →
                ▼                                    ▼
       ┌──────────────────┐                 ┌──────────────────┐
       │  color-mcp       │                 │  icon-mcp        │
-      │  7 tools         │                 │  8 tools         │
+      │  11 tools        │                 │  10 tools        │
       └────────┬─────────┘                 └────────┬─────────┘
                │ stdio / Streamable HTTP            │
                └────────────────┬───────────────────┘
@@ -48,16 +48,19 @@ lalu diekspos lewat dua MCP server terpisah supaya agent bisa *discover* →
 Templet_MCP/
 ├─ packages/
 │  ├─ color-mcp/
-│  │  ├─ src/app.js          # definisi 7 tool
+│  │  ├─ src/app.js          # definisi 11 tool
+│  │  ├─ src/color.js        # matematika warna: HSL, kontras, harmony, theme
 │  │  ├─ src/server.js       # entry stdio
 │  │  ├─ src/http.js         # entry HTTP (port 7330)
 │  │  ├─ data/palettes.json  # 22 grup / 1.165 warna
+│  │  ├─ data/presets.json   # 20 tema terkurasi
 │  │  └─ templates/          # css, scss, tailwind, preview.html
 │  └─ icon-mcp/
-│     ├─ src/app.js          # definisi 8 tool
+│     ├─ src/app.js          # definisi 10 tool
 │     ├─ src/server.js       # entry stdio
 │     ├─ src/http.js         # entry HTTP (port 7331)
 │     ├─ data/brands/        # index per pack + katalog 289 collection
+│     ├─ data/aliases.json   # alias brand + tag intent
 │     ├─ icons/<prefix>/     # 8.496 file SVG
 │     └─ templates/          # gallery, sprite, react, USAGE.md
 ├─ scripts/
@@ -68,6 +71,8 @@ Templet_MCP/
 ├─ deploy/                   # unit systemd
 ├─ docs/                     # arsitektur, sumber, pemakaian, deploy, evidence
 ├─ examples/                 # config OpenCode & Claude
+├─ skills/design-system/     # kontrak kerja agent (SKILL.md)
+├─ AGENTS.md                 # aturan singkat untuk agent
 ├─ Dockerfile
 └─ docker-compose.yml
 ```
@@ -80,8 +85,12 @@ Templet_MCP/
 | --- | --- |
 | `list_color_groups` | daftar 22 keluarga + jumlah warna |
 | `get_palette` | semua warna satu keluarga (offset/limit) |
-| `search_colors` | cari nama/hex/rgb lintas grup |
+| `search_colors` | cari nama/hex/rgb atau tag semantik (warm, dark, muted…) |
 | `get_color` | lookup exact hex atau nama |
+| `list_presets` | daftar 20 tema siap pakai + tag |
+| `recommend_palette` | brief / preset / hex → token semantik + rasio WCAG |
+| `build_harmony` | complementary, analogous, triadic, tetradic, split, monochrome |
+| `check_contrast` | rasio dua warna + saran perbaikan |
 | `export_palette` | hasilkan CSS / SCSS / Tailwind / JSON |
 | `list_templates` | daftar template bawaan |
 | `get_template` | baca isi template |
@@ -92,9 +101,11 @@ Templet_MCP/
 | --- | --- |
 | `list_brand_packs` | pack yang tersedia offline + lisensi |
 | `list_collections` | katalog 289 collection Iconify, tandai yang lokal |
-| `search_icons` | cari nama ikon dalam satu / semua pack |
+| `search_icons` | pencarian semantik: alias brand + tag intent |
 | `get_icon` | ambil SVG / data URI / JSX |
-| `get_brand` | resolve nama brand lintas pack + alternatif |
+| `get_brand` | resolve nama/alias brand + filter `style` (mono/color/wordmark) |
+| `get_brand_kit` | semua varian satu brand + rekomendasi UI |
+| `recommend_icons` | pilih ikon untuk intent/stack (`database`, `cloud`, `payment`…) |
 | `build_sprite` | gabungkan ≤200 ikon jadi `<symbol>` sprite |
 | `list_templates` | daftar template bawaan |
 | `get_template` | baca isi template |
@@ -108,9 +119,9 @@ npm run verify            # validasi struktur tanpa network
 npm run smoke             # tes tool via stdio dan HTTP
 ```
 
-Script scrape menyimpan **hanya** nama, hex, dan rgb; `hsl` dan `contrastText`
-dihitung lokal supaya hasilnya deterministik. Script sync menyimpan SVG body
-dan metadata lisensi dari `data/collections.json`.
+Script scrape menyimpan **hanya** nama, hex, dan rgb dari halaman; `hsl`,
+`contrastText`, dan `tags` dihitung lokal supaya hasilnya deterministik. Script
+sync menyimpan SVG body dan metadata lisensi dari `data/collections.json`.
 
 ## Keputusan yang disengaja
 

@@ -51,6 +51,7 @@ function checkColors() {
   let badRgb = 0;
   let badHsl = 0;
   let badContrast = 0;
+  let badTags = 0;
 
   for (const group of data.groups) {
     assert(/^[a-z0-9-]+$/.test(group.slug), `invalid group slug ${group.slug}`);
@@ -68,6 +69,7 @@ function checkColors() {
       if (fromHex !== colour.hex) badRgb += 1;
       if (colour.hsl?.h < 0 || colour.hsl?.h > 360 || colour.hsl?.s < 0 || colour.hsl?.s > 100 || colour.hsl?.l < 0 || colour.hsl?.l > 100) badHsl += 1;
       if (!/^#[0-9a-f]{6}$/.test(colour.contrastText || "")) badContrast += 1;
+      if (!Array.isArray(colour.tags) || colour.tags.length < 3) badTags += 1;
       if (colorSlugs.has(colour.slug)) fail(`${group.slug}: duplicate colour slug ${colour.slug}`);
       colorSlugs.add(colour.slug);
     }
@@ -77,12 +79,55 @@ function checkColors() {
   assert(badRgb === 0, `${badRgb} rgb values do not match hex`);
   assert(badHsl === 0, `${badHsl} invalid hsl values`);
   assert(badContrast === 0, `${badContrast} invalid contrastText values`);
+  assert(badTags === 0, `${badTags} colours without tags`);
   if (!problems) ok(`${data.groupCount} groups, ${data.colorCount} colours, brown=${data.groups.find((g) => g.slug === "brown")?.count}`);
 
   for (const template of ["preview.html", "palette.css", "palette.scss", "tailwind.config.cjs"]) {
     const path = join(ROOT, "packages/color-mcp/templates", template);
     assert(existsSync(path) && statSync(path).size > 0, `missing or empty template ${template}`);
   }
+}
+
+function checkPresets() {
+  console.log("\npresets");
+  const data = readJson("packages/color-mcp/data/presets.json");
+  if (!data) return;
+  assert(Array.isArray(data.presets) && data.presets.length === 20, `expected 20 presets, got ${data.presets?.length}`);
+  const ids = new Set();
+  for (const preset of data.presets) {
+    if (!/^[a-z0-9-]+$/.test(preset.id || "")) fail(`invalid preset id ${preset.id}`);
+    if (ids.has(preset.id)) fail(`duplicate preset id ${preset.id}`);
+    ids.add(preset.id);
+    if (!/^#[0-9a-f]{6}$/.test(preset.base || "")) fail(`${preset.id}: invalid base ${preset.base}`);
+    if (!/^#[0-9a-f]{6}$/.test(preset.accent || "")) fail(`${preset.id}: invalid accent ${preset.accent}`);
+    if (!Array.isArray(preset.tags) || preset.tags.length < 3) fail(`${preset.id}: needs at least 3 tags`);
+    if (!["light", "dark"].includes(preset.mode)) fail(`${preset.id}: invalid mode ${preset.mode}`);
+  }
+  if (!problems) ok(`${data.presets.length} presets, ids unique, colours valid`);
+}
+
+function checkAliases() {
+  console.log("\naliases");
+  const data = readJson("packages/icon-mcp/data/aliases.json");
+  if (!data) return;
+  const names = new Set();
+  for (const prefix of ["simple-icons", "logos", "cib", "fa6-brands", "skill-icons", "devicon"]) {
+    const index = readJson(`packages/icon-mcp/data/brands/${prefix}/index.json`);
+    if (index) for (const icon of index.icons) names.add(icon.name);
+  }
+  const brandEntries = Object.entries(data.brands || {});
+  assert(brandEntries.length >= 20, `expected at least 20 brand aliases, got ${brandEntries.length}`);
+  for (const [alias, targets] of brandEntries) {
+    if (!Array.isArray(targets) || targets.length === 0) fail(`alias ${alias} has no targets`);
+    else if (!targets.some((target) => names.has(target))) fail(`alias ${alias}: no target exists in local packs`);
+  }
+  const tagEntries = Object.entries(data.tags || {});
+  assert(tagEntries.length >= 10, `expected at least 10 intent tags, got ${tagEntries.length}`);
+  for (const [tag, targets] of tagEntries) {
+    if (!Array.isArray(targets) || targets.length < 2) fail(`tag ${tag} needs at least 2 targets`);
+    else if (!targets.some((target) => names.has(target))) fail(`tag ${tag}: no target exists in local packs`);
+  }
+  if (!problems) ok(`${brandEntries.length} brand aliases, ${tagEntries.length} intent tags, targets resolve`);
 }
 
 function checkIcons() {
@@ -170,7 +215,9 @@ function checkRepo() {
 }
 
 checkColors();
+checkPresets();
 checkIcons();
+checkAliases();
 checkRepo();
 
 console.log(problems ? `\n${problems} problem(s) found` : "\nall checks passed");

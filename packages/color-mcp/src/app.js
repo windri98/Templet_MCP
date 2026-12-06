@@ -10,9 +10,19 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { z } from "zod";
+import {
+  bestTextOn,
+  buildHarmony,
+  buildTheme,
+  colorTags,
+  contrastReport,
+  ensureContrast,
+  normaliseHex,
+} from "./color.js";
 
 const PKG_ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = JSON.parse(readFileSync(join(PKG_ROOT, "data/palettes.json"), "utf8"));
+const PRESETS = JSON.parse(readFileSync(join(PKG_ROOT, "data/presets.json"), "utf8")).presets;
 const GROUPS = DATA.groups;
 const BY_SLUG = new Map(GROUPS.map((group) => [group.slug, group]));
 const TEMPLATE_DIR = join(PKG_ROOT, "templates");
@@ -35,13 +45,75 @@ function resolveGroup(input) {
   return BY_SLUG.get(key) || GROUPS.find((group) => group.title.toLowerCase() === key) || null;
 }
 
-function normaliseHex(input) {
-  let value = String(input || "").trim().toLowerCase();
-  if (!value.startsWith("#")) value = `#${value}`;
-  if (/^#[0-9a-f]{3}$/.test(value)) {
-    value = `#${value[1]}${value[1]}${value[2]}${value[2]}${value[3]}${value[3]}`;
+const BRIEF_SYNONYMS = {
+  coffee: ["cafe", "warm", "earthy", "brown"],
+  kopi: ["cafe", "warm", "earthy", "brown"],
+  cafe: ["coffee", "warm", "earthy"],
+  ocean: ["water", "cool", "blue", "calm"],
+  laut: ["water", "cool", "blue", "calm"],
+  forest: ["nature", "green", "organic"],
+  hutan: ["nature", "green", "organic"],
+  dark: ["midnight", "bold"],
+  gelap: ["midnight", "bold"],
+  light: ["soft", "minimal", "calm"],
+  terang: ["soft", "minimal", "calm"],
+  luxury: ["premium", "gold", "classic"],
+  mewah: ["premium", "gold", "classic"],
+  minimal: ["minimal", "neutral", "clean"],
+  minimalis: ["minimal", "neutral", "clean"],
+  professional: ["trust", "enterprise", "corporate"],
+  profesional: ["trust", "enterprise", "corporate"],
+  playful: ["bold", "vibrant", "social"],
+  ceria: ["bold", "vibrant", "social"],
+  tech: ["developer", "neon", "dashboard"],
+  teknologi: ["developer", "neon", "dashboard"],
+  nature: ["organic", "eco", "green"],
+  alami: ["organic", "eco", "green"],
+  health: ["medical", "clean", "fresh"],
+  sehat: ["medical", "clean", "fresh"],
+};
+
+function expandBrief(brief) {
+  const words = new Set(
+    String(brief || "")
+      .toLowerCase()
+      .split(/[^a-z0-9]+/)
+      .filter((word) => word.length > 2),
+  );
+  for (const word of [...words]) {
+    for (const synonym of BRIEF_SYNONYMS[word] || []) words.add(synonym);
   }
-  return /^#[0-9a-f]{6}$/.test(value) ? value : null;
+  return [...words];
+}
+
+function scorePreset(preset, words) {
+  const tags = new Set(preset.tags);
+  const text = `${preset.name} ${preset.description} ${preset.tags.join(" ")}`.toLowerCase();
+  let score = 0;
+  for (const word of words) {
+    if (tags.has(word)) score += 4;
+    else if (text.includes(word)) score += 1;
+  }
+  return score;
+}
+
+function resolvePreset(input) {
+  const key = String(input || "").trim().toLowerCase();
+  if (!key) return null;
+  return PRESETS.find((preset) => preset.id === key) || PRESETS.find((preset) => preset.name.toLowerCase() === key) || null;
+}
+
+function presetSummary(preset) {
+  return { id: preset.id, name: preset.name, mode: preset.mode, tags: preset.tags, base: preset.base, accent: preset.accent };
+}
+
+function paletteFromPreset(preset, mode) {
+  const theme = buildTheme({ base: preset.base, accent: preset.accent, mode: mode || preset.mode });
+  return {
+    matched: { type: "preset", id: preset.id, name: preset.name, description: preset.description },
+    tags: preset.tags,
+    ...theme,
+  };
 }
 
 function buildCss(groups) {
@@ -172,32 +244,38 @@ server.registerTool(
   "search_colors",
   {
     title: "Search colours",
-    description: "Search every palette by colour name or hex value (case-insensitive substring match).",
+    description:
+      "Search every palette by name, hex, rgb, or derived tag. Tags include hue (brown, blue…), temperature (warm/cool/neutral), lightness (pale/light/medium/dark/very-dark) and saturation (muted/soft/vivid). Use this when the brief is semantic, e.g. tag=warm or query=coffee.",
     inputSchema: {
-      query: z.string().describe("Name fragment or hex value, e.g. saddle or #8b4513."),
+      query: z.string().optional().describe("Name fragment, hex value or rgb, e.g. saddle, #8b4513, 139,69,19."),
+      tag: z.string().optional().describe("Derived tag, e.g. warm, cool, earthy? (use hue/temperature/lightness/saturation tags)."),
       limit: z.number().int().min(1).max(200).optional().describe("Maximum matches (default 25)."),
     },
   },
-  async ({ query, limit = 25 }) => {
-    const needle = String(query).trim().toLowerCase();
-    if (!needle) return text("Query must not be empty.");
-    const hex = normaliseHex(needle);
+  async ({ query, tag, limit = 25 }) => {
+    const needle = query ? String(query).trim().toLowerCase() : null;
+    const wantedTag = tag ? String(tag).trim().toLowerCase().replace(/[\s_]+/g, "-") : null;
+    if (!needle && !wantedTag) return text("Provide query and/or tag.");
+    const hex = needle ? normaliseHex(needle) : null;
     const matches = [];
     for (const group of GROUPS) {
       for (const colour of group.colors) {
+        const tags = colour.tags || colorTags(colour.hex);
+        if (wantedTag && !tags.includes(wantedTag)) continue;
         if (
+          !needle ||
           colour.name.toLowerCase().includes(needle) ||
           colour.hex === hex ||
           colour.hex.includes(needle) ||
           `${colour.rgb.r},${colour.rgb.g},${colour.rgb.b}`.includes(needle)
         ) {
-          matches.push({ group: group.slug, ...colour });
+          matches.push({ group: group.slug, ...colour, tags });
           if (matches.length >= limit) break;
         }
       }
       if (matches.length >= limit) break;
     }
-    return json({ query, count: matches.length, matches });
+    return json({ query: query || null, tag: wantedTag, count: matches.length, matches });
   },
 );
 
@@ -217,7 +295,7 @@ server.registerTool(
     for (const group of GROUPS) {
       for (const colour of group.colors) {
         if ((hex && colour.hex === hex) || colour.name.toLowerCase() === needle) {
-          matches.push({ group: group.slug, ...colour });
+          matches.push({ group: group.slug, ...colour, tags: colour.tags || colorTags(colour.hex) });
         }
       }
     }
@@ -225,6 +303,144 @@ server.registerTool(
       return text(`No exact match for "${value}". Try search_colors with a shorter query.`);
     }
     return json({ value, count: matches.length, matches });
+  },
+);
+
+server.registerTool(
+  "list_presets",
+  {
+    title: "List curated palette presets",
+    description:
+      "List 20 ready-made design themes with semantic tags (warm, earthy, dark, luxury, tech…). Use this before recommend_palette when the brief is vague.",
+    inputSchema: {
+      tag: z.string().optional().describe("Filter by tag, e.g. warm, dark, minimal, nature."),
+      limit: z.number().int().min(1).max(20).optional().describe("Maximum results (default 20)."),
+    },
+  },
+  async ({ tag, limit = 20 }) => {
+    const wanted = tag ? String(tag).trim().toLowerCase().replace(/[\s_]+/g, "-") : null;
+    const rows = PRESETS.filter((preset) => !wanted || preset.tags.includes(wanted)).slice(0, limit);
+    return json({ total: PRESETS.length, returned: rows.length, presets: rows.map(presetSummary) });
+  },
+);
+
+server.registerTool(
+  "recommend_palette",
+  {
+    title: "Recommend a design palette",
+    description:
+      "Turn a design brief, a preset id, or a base colour into contrast-safe semantic UI tokens (background, surface, text, muted, primary, accent, border) with WCAG ratios. This is the main tool for choosing colours.",
+    inputSchema: {
+      brief: z.string().optional().describe("Free-text brief, e.g. 'coffee shop landing page, warm and cozy'."),
+      preset: z.string().optional().describe("Preset id or name, e.g. coffee-earthy."),
+      base_color: z.string().optional().describe("Custom primary colour, e.g. #8b5e34."),
+      accent_color: z.string().optional().describe("Custom accent colour; derived from base when omitted."),
+      mode: z.enum(["light", "dark"]).optional().describe("Override the preset mode."),
+    },
+  },
+  async ({ brief, preset, base_color, accent_color, mode }) => {
+    const chosen = resolvePreset(preset);
+    if (preset && !chosen) {
+      return json({
+        error: `Unknown preset "${preset}".`,
+        available: PRESETS.map((item) => item.id),
+      });
+    }
+
+    if (chosen) return json(paletteFromPreset(chosen, mode));
+
+    const base = normaliseHex(base_color);
+    if (base_color && !base) return text(`Invalid base_color "${base_color}". Use a hex value like #8b5e34.`);
+    if (base) {
+      const theme = buildTheme({ base, accent: accent_color, mode: mode || "light" });
+      const tags = colorTags(base);
+      const alternatives = PRESETS.map((item) => ({ item, score: scorePreset(item, tags) }))
+        .filter(({ score }) => score > 0)
+        .sort((a, b) => b.score - a.score)
+        .slice(0, 3)
+        .map(({ item }) => presetSummary(item));
+      return json({ matched: { type: "custom", base }, tags, ...theme, alternatives });
+    }
+
+    const words = expandBrief(brief);
+    const ranked = PRESETS.map((item) => ({ item, score: scorePreset(item, words) })).sort((a, b) => b.score - a.score);
+    const best = ranked[0];
+    if (!best || best.score === 0) {
+      const fallback = resolvePreset("slate-minimal");
+      return json({
+        matched: { type: "fallback", reason: brief ? `No preset matched "${brief}".` : "No brief, preset or base colour supplied." },
+        tags: fallback.tags,
+        ...buildTheme({ base: fallback.base, accent: fallback.accent, mode: mode || fallback.mode }),
+        alternatives: ranked.slice(1, 4).map(({ item }) => presetSummary(item)),
+      });
+    }
+    return json({
+      matched: { type: "preset", id: best.item.id, name: best.item.name, score: best.score, brief: brief || null },
+      tags: best.item.tags,
+      ...buildTheme({ base: best.item.base, accent: best.item.accent, mode: mode || best.item.mode }),
+      alternatives: ranked.slice(1, 4).filter(({ score }) => score > 0).map(({ item }) => presetSummary(item)),
+    });
+  },
+);
+
+server.registerTool(
+  "build_harmony",
+  {
+    title: "Build a colour harmony",
+    description:
+      "Generate complementary, analogous, triadic, tetradic, split or monochrome colours from one base hex. Returns hex, HSL, tags and contrast against the base.",
+    inputSchema: {
+      hex: z.string().describe("Base colour, e.g. #8b5e34."),
+      scheme: z.enum(["complementary", "analogous", "triadic", "tetradic", "split", "monochrome"]).describe("Harmony scheme."),
+      count: z.number().int().min(1).max(6).optional().describe("Limit the number of returned colours."),
+    },
+  },
+  async ({ hex, scheme, count }) => {
+    const base = normaliseHex(hex);
+    if (!base) return text(`Invalid hex "${hex}".`);
+    const colors = buildHarmony(base, scheme, count);
+    return json({
+      base,
+      scheme,
+      colors: colors.map((colour) => ({
+        ...colour,
+        tags: colorTags(colour.hex),
+        contrastOnBase: contrastReport(colour.hex, base).ratio,
+        textOn: bestTextOn(colour.hex),
+      })),
+    });
+  },
+);
+
+server.registerTool(
+  "check_contrast",
+  {
+    title: "Check WCAG contrast",
+    description:
+      "Compute the contrast ratio between two colours, report AA/AAA pass status and suggest the nearest passing alternative for the foreground.",
+    inputSchema: {
+      foreground: z.string().describe("Foreground hex, e.g. #8b5e34."),
+      background: z.string().describe("Background hex, e.g. #ffffff."),
+      target: z.number().min(1).max(21).optional().describe("Required ratio (default 4.5 for AA normal text)."),
+    },
+  },
+  async ({ foreground, background, target = 4.5 }) => {
+    const fg = normaliseHex(foreground);
+    const bg = normaliseHex(background);
+    if (!fg || !bg) return text("Both foreground and background must be valid hex colours.");
+    const report = contrastReport(fg, bg);
+    const darker = ensureContrast(fg, bg, target, "darken");
+    const lighter = ensureContrast(fg, bg, target, "lighten");
+    const candidates = [darker, lighter]
+      .map((value) => ({ hex: value, ratio: contrastReport(value, bg).ratio }))
+      .sort((a, b) => b.ratio - a.ratio);
+    return json({
+      ...report,
+      target,
+      pass: report.ratio >= target,
+      suggestion: candidates[0],
+      textOnBackground: bestTextOn(bg),
+    });
   },
 );
 
@@ -251,8 +467,8 @@ server.registerTool(
       groups: groups.map((g) => ({
         slug: g.slug,
         title: g.title,
-        colors: g.colors.map(({ name, slug, hex, rgb, hsl, contrastText }) => ({
-          name, slug, hex, rgb, hsl, contrastText,
+        colors: g.colors.map(({ name, slug, hex, rgb, hsl, contrastText, tags }) => ({
+          name, slug, hex, rgb, hsl, contrastText, tags: tags || colorTags(hex),
         })),
       })),
     });

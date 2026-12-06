@@ -1,0 +1,186 @@
+{
+  "source": "curated for Templet_MCP",
+  "note": "Preset definitions only; semantic tokens and contrast ratios are derived at runtime by src/color.js.",
+  "presets": [
+    {
+      "id": "coffee-earthy",
+      "name": "Coffee & Earth",
+      "description": "Warm browns for cafes, bakeries and organic products.",
+      "tags": ["warm", "earthy", "organic", "cafe", "brown", "cozy"],
+      "mode": "light",
+      "base": "#8b5e34",
+      "accent": "#c08552"
+    },
+    {
+      "id": "latte-soft",
+      "name": "Soft Latte",
+      "description": "Low-contrast beige palette for calm editorial layouts.",
+      "tags": ["warm", "soft", "minimal", "cafe", "beige", "calm"],
+      "mode": "light",
+      "base": "#b08968",
+      "accent": "#ddb892"
+    },
+    {
+      "id": "ocean-deep",
+      "name": "Deep Ocean",
+      "description": "Professional blues for SaaS, finance and B2B.",
+      "tags": ["cool", "professional", "calm", "water", "blue", "trust"],
+      "mode": "light",
+      "base": "#0f4c81",
+      "accent": "#2e86ab"
+    },
+    {
+      "id": "forest-moss",
+      "name": "Forest Moss",
+      "description": "Natural greens for sustainability and health brands.",
+      "tags": ["nature", "fresh", "organic", "green", "calm", "eco"],
+      "mode": "light",
+      "base": "#2d6a4f",
+      "accent": "#95d5b2"
+    },
+    {
+      "id": "midnight-neon",
+      "name": "Midnight Neon",
+      "description": "Dark purple with cyan accent for developer tools.",
+      "tags": ["dark", "tech", "vibrant", "neon", "purple", "developer"],
+      "mode": "dark",
+      "base": "#7c3aed",
+      "accent": "#22d3ee"
+    },
+    {
+      "id": "sunset-warm",
+      "name": "Sunset Warm",
+      "description": "Orange and coral for energetic consumer apps.",
+      "tags": ["warm", "energetic", "playful", "orange", "coral", "bold"],
+      "mode": "light",
+      "base": "#e76f51",
+      "accent": "#f4a261"
+    },
+    {
+      "id": "berry-cream",
+      "name": "Berry Cream",
+      "description": "Purple with pale contrast for beauty and lifestyle.",
+      "tags": ["playful", "luxury", "soft", "purple", "beauty", "pastel"],
+      "mode": "light",
+      "base": "#9d4edd",
+      "accent": "#f3e8ff"
+    },
+    {
+      "id": "slate-minimal",
+      "name": "Slate Minimal",
+      "description": "Neutral slate for dashboards and documentation.",
+      "tags": ["minimal", "professional", "neutral", "slate", "dashboard"],
+      "mode": "light",
+      "base": "#334155",
+      "accent": "#64748b"
+    },
+    {
+      "id": "mono-ink",
+      "name": "Mono Ink",
+      "description": "Near-black editorial palette with no hue bias.",
+      "tags": ["minimal", "mono", "editorial", "neutral", "black", "typography"],
+      "mode": "light",
+      "base": "#111827",
+      "accent": "#6b7280"
+    },
+    {
+      "id": "sand-desert",
+      "name": "Sand Desert",
+      "description": "Dusty earth tones for travel and architecture.",
+      "tags": ["warm", "earthy", "calm", "sand", "travel", "architecture"],
+      "mode": "light",
+      "base": "#a98467",
+      "accent": "#d4a373"
+    },
+    {
+      "id": "rose-gold",
+      "name": "Rose Gold",
+      "description": "Muted rose for jewellery, fashion and premium services.",
+      "tags": ["luxury", "warm", "soft", "pink", "fashion", "premium"],
+      "mode": "light",
+      "base": "#b76e79",
+      "accent": "#e8c4c4"
+    },
+    {
+      "id": "cyber-lime",
+      "name": "Cyber Lime",
+      "description": "Dark interface with high-energy lime accent.",
+      "tags": ["dark", "tech", "energetic", "lime", "gaming", "bold"],
+      "mode": "dark",
+      "base": "#84cc16",
+      "accent": "#a3e635"
+    },
+    {
+      "id": "corporate-blue",
+      "name": "Corporate Blue",
+      "description": "Trustworthy blue for enterprise and government.",
+      "tags": ["professional", "trust", "cool", "blue", "enterprise"],
+      "mode": "light",
+      "base": "#1d4ed8",
+      "accent": "#3b82f6"
+    },
+    {
+      "id": "teal-clinic",
+      "name": "Teal Clinic",
+      "description": "Clean teal for healthcare, wellness and clinics.",
+      "tags": ["fresh", "health", "calm", "teal", "medical", "clean"],
+      "mode": "light",
+      "base": "#0f766e",
+      "accent": "#14b8a6"
+    },
+    {
+      "id": "crimson-bold",
+      "name": "Crimson Bold",
+      "description": "Strong red for launches, sports and urgency.",
+      "tags": ["bold", "energetic", "warm", "red", "sports", "launch"],
+      "mode": "light",
+      "base": "#b91c1c",
+      "accent": "#ef4444"
+    },
+    {
+      "id": "lavender-soft",
+      "name": "Lavender Soft",
+      "description": "Gentle purple for meditation and journaling apps.",
+      "tags": ["soft", "calm", "pastel", "purple", "wellness", "gentle"],
+      "mode": "light",
+      "base": "#7e57c2",
+      "accent": "#b39ddb"
+    },
+    {
+      "id": "charcoal-amber",
+      "name": "Charcoal Amber",
+      "description": "Dark charcoal with amber highlights for premium tools.",
+      "tags": ["dark", "warm", "bold", "amber", "premium", "tool"],
+      "mode": "dark",
+      "base": "#f59e0b",
+      "accent": "#fbbf24"
+    },
+    {
+      "id": "sage-studio",
+      "name": "Sage Studio",
+      "description": "Soft sage for studios, portfolios and slow brands.",
+      "tags": ["nature", "calm", "organic", "sage", "studio", "minimal"],
+      "mode": "light",
+      "base": "#6b8f71",
+      "accent": "#a3b18a"
+    },
+    {
+      "id": "navy-gold",
+      "name": "Navy & Gold",
+      "description": "Classic navy with gold for luxury and finance.",
+      "tags": ["luxury", "professional", "classic", "navy", "gold", "finance"],
+      "mode": "light",
+      "base": "#1e3a5f",
+      "accent": "#c9a227"
+    },
+    {
+      "id": "candy-pop",
+      "name": "Candy Pop",
+      "description": "Playful pink and violet for social and kids products.",
+      "tags": ["playful", "vibrant", "bold", "pink", "purple", "social"],
+      "mode": "light",
+      "base": "#ec4899",
+      "accent": "#8b5cf6"
+    }
+  ]
+}

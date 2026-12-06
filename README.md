@@ -54,8 +54,12 @@ node packages/icon-mcp/src/http.js         # http://localhost:7331/mcp
 
 | Server | Transport | Port | Tools |
 | --- | --- | ---: | --- |
-| `color-mcp` | stdio / Streamable HTTP | 7330 | `list_color_groups`, `get_palette`, `search_colors`, `get_color`, `export_palette`, `list_templates`, `get_template` |
-| `icon-mcp` | stdio / Streamable HTTP | 7331 | `list_brand_packs`, `list_collections`, `search_icons`, `get_icon`, `get_brand`, `build_sprite`, `list_templates`, `get_template` |
+| `color-mcp` | stdio / Streamable HTTP | 7330 | `list_color_groups`, `get_palette`, `search_colors`, `get_color`, `list_presets`, `recommend_palette`, `build_harmony`, `check_contrast`, `export_palette`, `list_templates`, `get_template` |
+| `icon-mcp` | stdio / Streamable HTTP | 7331 | `list_brand_packs`, `list_collections`, `search_icons`, `get_icon`, `get_brand`, `get_brand_kit`, `recommend_icons`, `build_sprite`, `list_templates`, `get_template` |
+
+Untuk agent, mulai dari [`AGENTS.md`](AGENTS.md) dan skill
+[`skills/design-system/SKILL.md`](skills/design-system/SKILL.md). Urutannya:
+pilih palet → cek kontras → pilih ikon → ekspor.
 
 Contoh config:
 

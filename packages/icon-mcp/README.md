@@ -10,6 +10,7 @@ icons/<prefix>/<name>.svg              # file SVG siap pakai
 data/brands/<prefix>/index.json        # metadata + daftar ikon
 data/brands/index.json                 # ringkasan semua pack
 data/collections.json                  # katalog 289 collection Iconify
+data/aliases.json                      # alias brand + tag intent (database, cloud…)
 ```
 
 Pack yang tersedia offline:
@@ -46,9 +47,11 @@ Contoh entri index:
 | --- | --- | --- |
 | `list_brand_packs` | — | pack lokal + jumlah + lisensi |
 | `list_collections` | `query?`, `category?`, `limit?` | katalog Iconify, `local: true/false` |
-| `search_icons` | `query`, `collection?`, `limit?` | kandidat ikon |
+| `search_icons` | `query`, `collection?`, `style?`, `limit?` | kandidat ikon + alias/intent |
 | `get_icon` | `collection`, `name`, `format?` | SVG / data URI / JSX |
-| `get_brand` | `brand`, `format?` | SVG terbaik + alternatif |
+| `get_brand` | `brand`, `format?`, `style?` | SVG terbaik + alternatif |
+| `get_brand_kit` | `brand`, `style?` | semua varian (color/mono/wordmark/dark/light) |
+| `recommend_icons` | `intent`, `style?`, `limit?` | set ikon untuk satu stack/intent |
 | `build_sprite` | `collection`, `names[]` | `<svg><symbol>…` |
 | `list_templates` | — | daftar template |
 | `get_template` | `name` | isi template |
@@ -57,6 +60,19 @@ Contoh:
 
 ```json
 { "tool": "get_brand", "arguments": { "brand": "docker" } }
+```
+
+```json
+{ "tool": "get_brand", "arguments": { "brand": "postgres", "style": "color" } }
+```
+
+`postgres` otomatis dipetakan ke `postgresql`, `tailwind` ke `tailwindcss`,
+`vscode` ke `visual-studio-code`/`vscode`, dan `k8s` ke `kubernetes`. Gunakan
+`recommend_icons({intent:"database"})` untuk memilih satu set ikon, lalu
+`get_brand_kit` bila butuh semua varian satu brand.
+
+```json
+{ "tool": "recommend_icons", "arguments": { "intent": "database", "limit": 6 } }
 ```
 
 ```json

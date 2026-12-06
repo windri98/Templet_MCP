@@ -10,6 +10,7 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { bestTextOn, colorTags, rgbToHsl } from "../packages/color-mcp/src/color.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const OUT_DATA = join(ROOT, "packages/color-mcp/data");
@@ -22,38 +23,6 @@ const GROUPS = [
 ];
 
 const UA = "Templet_MCP/1.0 (+https://github.com/windri98/Templet_MCP)";
-
-function rgbToHsl(r, g, b) {
-  r /= 255; g /= 255; b /= 255;
-  const max = Math.max(r, g, b);
-  const min = Math.min(r, g, b);
-  const l = (max + min) / 2;
-  let h = 0;
-  let s = 0;
-  if (max !== min) {
-    const d = max - min;
-    s = l > 0.5 ? d / (2 - max - min) : d / (max + min);
-    switch (max) {
-      case r: h = (g - b) / d + (g < b ? 6 : 0); break;
-      case g: h = (b - r) / d + 2; break;
-      default: h = (r - g) / d + 4;
-    }
-    h /= 6;
-  }
-  return { h: Math.round(h * 360), s: Math.round(s * 100), l: Math.round(l * 100) };
-}
-
-function relativeLuminance(r, g, b) {
-  const channel = (v) => {
-    v /= 255;
-    return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4;
-  };
-  return 0.2126 * channel(r) + 0.7152 * channel(g) + 0.0722 * channel(b);
-}
-
-function contrastText(r, g, b) {
-  return relativeLuminance(r, g, b) > 0.45 ? "#111111" : "#ffffff";
-}
 
 function slugify(value) {
   return String(value)
@@ -97,7 +66,8 @@ function parsePage(html, slug) {
       hex,
       rgb: { r, g, b },
       hsl: rgbToHsl(r, g, b),
-      contrastText: contrastText(r, g, b),
+      contrastText: bestTextOn(hex),
+      tags: colorTags(hex),
     });
   }
 

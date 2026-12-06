@@ -60,6 +60,7 @@ node -e "const c=require('./packages/icon-mcp/data/collections.json').collection
 node scripts/sync-icons.mjs lucide
 ```
 
-Lalu tambahkan prefix ke array `PACKS` di `scripts/sync-icons.mjs` dan ke
-urutan `order` di `get_brand` (`packages/icon-mcp/src/app.js`) supaya ikut
-di-resolve.
+Lalu tambahkan prefix ke array `PACKS` di `scripts/sync-icons.mjs`, ke
+`PACK_ORDER` di `packages/icon-mcp/src/app.js`, dan ke `MONO_PACKS` bila pack
+tersebut monokrom. Setelah itu `node scripts/verify.mjs` akan memastikan index,
+lisensi, dan alias tetap valid.

@@ -25,7 +25,8 @@ butuh network saat dipakai.
           "hex": "#a52a2a",
           "rgb": { "r": 165, "g": 42, "b": 42 },
           "hsl": { "h": 0, "s": 59, "l": 41 },
-          "contrastText": "#ffffff"
+          "contrastText": "#ffffff",
+          "tags": ["red", "warm", "medium", "soft"]
         }
       ]
     }
@@ -39,8 +40,12 @@ butuh network saat dipakai.
 | --- | --- | --- |
 | `list_color_groups` | `include_samples?` | slug, judul, jumlah, URL |
 | `get_palette` | `group`, `offset?`, `limit?` | daftar warna + metadata |
-| `search_colors` | `query`, `limit?` | match lintas grup |
+| `search_colors` | `query?`, `tag?`, `limit?` | match lintas grup + tag semantik |
 | `get_color` | `value` (hex/nama) | detail satu warna |
+| `list_presets` | `tag?`, `limit?` | 20 tema terkurasi |
+| `recommend_palette` | `brief?`, `preset?`, `base_color?`, `accent_color?`, `mode?` | token semantik + rasio WCAG |
+| `build_harmony` | `hex`, `scheme`, `count?` | complementary/analogous/triadic/… |
+| `check_contrast` | `foreground`, `background`, `target?` | rasio + lolos AA/AAA + saran |
 | `export_palette` | `group?`, `format` (`css`/`scss`/`tailwind`/`json`) | kode siap pakai |
 | `list_templates` | — | daftar file template |
 | `get_template` | `name` (`preview`/`css`/`scss`/`tailwind`) | isi file |
@@ -54,6 +59,14 @@ Contoh:
 ```json
 { "tool": "export_palette", "arguments": { "group": "brown", "format": "tailwind" } }
 ```
+
+```json
+{ "tool": "recommend_palette", "arguments": { "brief": "coffee shop landing page, warm and cozy" } }
+```
+
+`recommend_palette` mengembalikan `tokens` (`background`, `surface`, `border`,
+`text`, `muted`, `primary`, `accent`) dan `contrast` (rasio + status AA/AAA).
+Gunakan `check_contrast` bila perlu mengejar target tertentu.
 
 ## Templates
 
