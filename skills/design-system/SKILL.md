@@ -5,9 +5,10 @@ description: Use when choosing a colour palette, building a UI theme, or picking
 
 # Design system workflow
 
-You are composing a small design system: **colour roles → contrast check →
-icons → export**. Never invent hex values or icon names; always resolve them
-through the MCP tools first.
+You are composing a small design system inside the 4-phase delivery pipeline
+(**`# PRD` → `# PROTOTYPE` → `# TEMPLATE` → `# IMPLEMENTASI`**):
+**colour roles → contrast check → icons → export**. Never invent hex values or
+icon names; always resolve them through the MCP tools first.
 
 ## Tools
 

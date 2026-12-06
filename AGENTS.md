@@ -21,6 +21,10 @@ MCP servers:
 5. **Licences:** read `license` and `attributionRequired` from the tool output.
    CC-BY-4.0 icons (`fa6-brands`) need attribution.
 6. **Stay offline.** Data is local; do not scrape the source sites at runtime.
+7. **Follow the 4-phase delivery pipeline** when building a product or feature:
+   `# PRD` (lock scope & acceptance criteria) → `# PROTOTYPE` (pick Color Hunt
+   `palette_code` + icons, pass WCAG gates) → `# TEMPLATE` (freeze `theme.css`,
+   tokens & layout shell) → `# IMPLEMENTASI` (build with tests & verification).
 
 ## Where things live
 
