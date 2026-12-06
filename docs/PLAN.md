@@ -51,6 +51,14 @@ Setelah audit awal, ditambahkan agar agent tidak perlu menebak:
 - [x] `AGENTS.md` dan `skills/design-system/SKILL.md` sebagai kontrak kerja agent.
 - [x] Verifikasi diperluas: preset, alias, tag, dan tool count.
 
+## Upgrade P1/P2 (ergonomi agent & jaminan mutu)
+
+- [x] `generate_theme` (CSS custom properties light + dark siap tempel, SCSS, Tailwind, W3C tokens + contrast gates).
+- [x] Dedupe 984 hex unik di runtime (`search_colors`, `get_color`, `export_palette(unique=true)`, `list_color_groups`).
+- [x] Output budget (`max_chars`, default 24.000 char / `TEMPLET_OUTPUT_BUDGET`), paging list & teks, dan guard SVG raksasa.
+- [x] MCP prompts di kedua server (`design_palette`, `design_system`, `fix_contrast`, `pick_stack_icons`, `logo_wall`).
+- [x] Golden tests 10 brief desain + snapshot token (`npm run golden`, `tests/golden/`).
+
 ## Di luar lingkup
 
 - Mirror halaman HTML/CSS/JS situs sumber.

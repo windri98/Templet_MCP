@@ -15,8 +15,12 @@ Colour server (`templet-color`):
 
 | Tool | When |
 | --- | --- |
+| `list_colorhunt_tags` | list all 49 Color Hunt colour + collection tags with palette counts |
+| `browse_colorhunt` | browse/filter 863 curated 4-colour palettes (`popular`/`new`/`random`, multi-tag) |
+| `get_colorhunt_palette` | inspect one 4-colour palette (hex/rgb/hsl, WCAG pairs, CSS, theme roles) |
 | `list_presets` | brief is vague; find a theme by tag |
-| `recommend_palette` | main entry: brief, preset id, or base hex → semantic tokens |
+| `recommend_palette` | main entry: brief, preset id, `palette_code`, or base hex → semantic tokens |
+| `generate_theme` | ready-to-paste CSS variables (light + dark), SCSS, Tailwind, or W3C tokens |
 | `build_harmony` | need complementary/analogous/triadic colours |
 | `check_contrast` | verify any pair before shipping |
 | `search_colors` | find a colour by name, hex or tag |
@@ -45,8 +49,9 @@ small adjustment.
 
 ### 2. Choose colour
 
-1. `recommend_palette({brief})` — or `{preset}` if the user named a theme, or
-   `{base_color, mode}` if they supplied a hex.
+1. Either pick a curated Color Hunt 4-colour palette (`browse_colorhunt({tags, sort:"popular"})`
+   → `get_colorhunt_palette({code})` → `recommend_palette({palette_code})`), OR call
+   `recommend_palette({brief})` / `{preset}` / `{base_color, mode}`.
 2. Read the returned `tokens`: `background`, `surface`, `border`, `text`,
    `muted`, `primary`, `accent`.
 3. Enforce gates:
@@ -75,8 +80,8 @@ small adjustment.
 
 ### 4. Export
 
-- Colours → `export_palette({format:"css"})` or build tokens from
-  `recommend_palette` output.
+- Colours → `generate_theme({brief, format:"css"|"tailwind"|"scss"|"tokens"})`
+  for semantic theme variables, or `export_palette({format:"css"})` for raw families.
 - One icon → `get_icon({format:"svg"|"jsx"|"datauri"})`.
 - Many icons → `build_sprite`.
 - Include the licence/attribution note in the deliverable when required.

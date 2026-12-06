@@ -3,198 +3,1001 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Colour Palette Template</title>
+<title>Color Hunt · Templet MCP Palettes</title>
 <style>
   :root {
-    --bg: #0f1115;
-    --panel: #171a21;
-    --line: #2a2f3a;
-    --text: #e8eaf0;
-    --muted: #98a0b3;
-    --accent: #e8b06a;
+    --bg: #ffffff;
+    --surface: #f7f7f7;
+    --hover: #f0f0f0;
+    --border: #ececec;
+    --text: #263646;
+    --muted: #8a94a6;
+    --heart: #ff4757;
+    --radius: 12px;
+    --shadow: 0 6px 20px rgba(38, 54, 70, 0.08);
   }
   * { box-sizing: border-box; }
   body {
     margin: 0;
     background: var(--bg);
     color: var(--text);
-    font: 15px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font: 14px/1.45 "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
   }
+
+  /* Header */
   header {
-    position: sticky; top: 0; z-index: 2;
-    display: flex; flex-wrap: wrap; gap: 12px; align-items: center;
-    padding: 16px 24px;
-    background: color-mix(in srgb, var(--bg) 88%, transparent);
-    backdrop-filter: blur(10px);
-    border-bottom: 1px solid var(--line);
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    height: 64px;
+    padding: 0 22px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
   }
-  h1 { margin: 0; font-size: 18px; letter-spacing: -0.02em; }
-  h1 span { color: var(--accent); }
-  .grow { flex: 1; }
-  input[type="search"] {
-    width: min(340px, 100%);
-    padding: 9px 12px;
-    border: 1px solid var(--line);
-    border-radius: 10px;
-    background: var(--panel);
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 17px;
+    letter-spacing: -0.02em;
     color: var(--text);
-    outline: none;
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
   }
-  input[type="search"]:focus { border-color: var(--accent); }
-  nav {
-    display: flex; gap: 8px; overflow-x: auto;
-    padding: 12px 24px;
-    border-bottom: 1px solid var(--line);
-    scrollbar-width: thin;
+  .brand-mark {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12);
   }
-  nav button {
-    flex: 0 0 auto;
-    padding: 6px 12px;
-    border: 1px solid var(--line);
+  .brand-mark span:nth-child(1) { flex: 41; background: #222831; }
+  .brand-mark span:nth-child(2) { flex: 26; background: #393e46; }
+  .brand-mark span:nth-child(3) { flex: 19; background: #00adb5; }
+  .brand-mark span:nth-child(4) { flex: 14; background: #eeeeee; }
+
+  .search-wrap {
+    position: relative;
+    flex: 1;
+    max-width: 680px;
+  }
+  .search-box {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    min-height: 40px;
+    padding: 4px 14px;
+    border: 1px solid var(--border);
     border-radius: 999px;
+    background: var(--bg);
+    transition: border-color .15s ease, box-shadow .15s ease;
+  }
+  .search-box:focus-within {
+    border-color: #cbd5e1;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  }
+  .search-box svg { color: var(--muted); flex: 0 0 auto; }
+  .search-box input {
+    border: 0;
+    outline: 0;
+    flex: 1;
+    min-width: 120px;
+    font: inherit;
+    color: var(--text);
     background: transparent;
+    padding: 4px 2px;
+  }
+  .active-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: capitalize;
+  }
+  .active-tag button {
+    border: 0;
+    background: none;
+    padding: 0;
+    cursor: pointer;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1;
+  }
+  .tag-popover {
+    display: none;
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    right: 0;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    padding: 16px;
+    z-index: 40;
+  }
+  .tag-popover.open { display: block; }
+  .popover-title {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    margin: 0 0 8px;
+  }
+  .popover-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 14px;
+  }
+  .popover-grid:last-child { margin-bottom: 0; }
+  .tag-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 11px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--bg);
+    color: var(--text);
+    font: inherit;
+    font-size: 12px;
+    text-transform: capitalize;
+    cursor: pointer;
+    transition: background .12s ease, border-color .12s ease;
+  }
+  .tag-chip:hover { background: var(--surface); border-color: #d6dbe2; }
+  .tag-chip.selected { background: var(--text); color: #fff; border-color: var(--text); }
+  .dot {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    border: 1px solid rgba(0,0,0,0.12);
+    flex: 0 0 auto;
+  }
+
+  .mode-switch {
+    margin-left: auto;
+    display: flex;
+    gap: 4px;
+    padding: 3px;
+    border-radius: 999px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+  }
+  .mode-switch button {
+    border: 0;
+    background: transparent;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font: inherit;
+    font-size: 12px;
+    font-weight: 600;
     color: var(--muted);
     cursor: pointer;
+  }
+  .mode-switch button.active {
+    background: var(--bg);
+    color: var(--text);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  }
+
+  /* Layout */
+  .layout {
+    display: grid;
+    grid-template-columns: 204px minmax(0, 1fr);
+    min-height: calc(100vh - 64px);
+  }
+  aside {
+    position: sticky;
+    top: 64px;
+    height: calc(100vh - 64px);
+    overflow-y: auto;
+    padding: 16px 12px 24px;
+    border-right: 1px solid var(--border);
+    scrollbar-width: thin;
+  }
+  .nav-group { display: flex; flex-direction: column; gap: 2px; }
+  .nav-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
+    padding: 9px 12px;
+    border: 0;
+    border-radius: 10px;
+    background: transparent;
+    color: var(--text);
     font: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    text-align: left;
+    text-transform: capitalize;
+    cursor: pointer;
+  }
+  .nav-btn:hover { background: var(--surface); }
+  .nav-btn.active { background: var(--surface); font-weight: 700; }
+  .nav-btn .left { display: flex; align-items: center; gap: 9px; }
+  .nav-btn .badge {
+    font-size: 11px;
+    color: var(--muted);
+    font-weight: 500;
+  }
+  .divider {
+    height: 1px;
+    background: var(--border);
+    margin: 12px 8px;
+  }
+  .side-label {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    padding: 4px 12px 6px;
+  }
+
+  main {
+    padding: 22px 26px 48px;
+  }
+  .toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+  .meta {
+    margin: 0;
+    color: var(--muted);
     font-size: 13px;
   }
-  nav button[aria-pressed="true"] {
-    border-color: var(--accent);
-    color: var(--bg);
-    background: var(--accent);
+  .clear-btn {
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--text);
+    border-radius: 999px;
+    padding: 5px 12px;
+    font: inherit;
+    font-size: 12px;
+    cursor: pointer;
   }
-  main { padding: 24px; }
-  .meta { color: var(--muted); font-size: 13px; margin: 0 0 16px; }
-  .grid {
+  .clear-btn:hover { background: var(--surface); }
+
+  /* Color Hunt 4-strip palette grid */
+  .feed {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 24px 20px;
+  }
+  .card {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+  .palette {
+    aspect-ratio: 1 / 1;
+    border-radius: var(--radius);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.05);
+  }
+  .band {
+    position: relative;
+    border: 0;
+    padding: 0;
+    width: 100%;
+    cursor: pointer;
+    transition: flex .16s ease;
+  }
+  .band.c0 { flex: 41; }
+  .band.c1 { flex: 26; }
+  .band.c2 { flex: 19; }
+  .band.c3 { flex: 14; }
+  .band .hex-pill {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    padding: 4px 8px;
+    border-top-right-radius: 6px;
+    background: rgba(0, 0, 0, 0.24);
+    color: #ffffff;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 12px;
+    letter-spacing: 0.03em;
+    opacity: 0;
+    transition: opacity .12s ease;
+    pointer-events: none;
+  }
+  .band:hover .hex-pill,
+  .band:focus-visible .hex-pill,
+  .band.copied .hex-pill {
+    opacity: 1;
+  }
+  .card-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .foot-left { display: flex; align-items: center; gap: 6px; }
+  .like-btn, .inspect-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 10px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: var(--bg);
+    color: var(--text);
+    font: inherit;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background .12s ease, border-color .12s ease;
+  }
+  .like-btn:hover, .inspect-btn:hover { background: var(--surface); border-color: #d7dce3; }
+  .like-btn.liked { border-color: #ffd3d8; background: #fff5f6; color: var(--heart); }
+  .like-btn svg { width: 14px; height: 14px; }
+  .date { font-size: 12px; color: var(--muted); }
+
+  /* Single-color mode grid */
+  .swatch-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-    gap: 12px;
+    gap: 14px;
   }
   .swatch {
-    border: 1px solid var(--line);
-    border-radius: 14px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
     overflow: hidden;
-    background: var(--panel);
+    background: var(--bg);
     cursor: pointer;
-    text-align: left;
     padding: 0;
+    text-align: left;
     color: inherit;
     font: inherit;
   }
-  .swatch:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-  .chip { height: 92px; display: grid; place-items: center; font-weight: 700; font-size: 13px; }
-  .body { padding: 10px 12px 12px; }
-  .name { font-weight: 600; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .code { color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
-  .empty { color: var(--muted); padding: 40px 0; }
+  .swatch-chip { height: 90px; display: grid; place-items: center; font-weight: 700; font-size: 13px; }
+  .swatch-body { padding: 9px 11px; }
+  .swatch-name { font-weight: 600; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .swatch-code { color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
+
+  .load-more {
+    display: block;
+    margin: 28px auto 0;
+    padding: 10px 24px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--bg);
+    color: var(--text);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .load-more:hover { background: var(--surface); }
+
+  .empty { color: var(--muted); padding: 48px 0; text-align: center; }
+
+  /* Modal */
+  .modal-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    background: rgba(15, 23, 42, 0.45);
+    place-items: center;
+    padding: 20px;
+  }
+  .modal-backdrop.open { display: grid; }
+  .modal {
+    width: min(560px, 100%);
+    max-height: 90vh;
+    overflow-y: auto;
+    background: var(--bg);
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow: 0 24px 60px rgba(0,0,0,0.22);
+  }
+  .modal-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+  }
+  .modal-head h2 { margin: 0; font-size: 16px; }
+  .modal-close {
+    border: 0;
+    background: var(--surface);
+    width: 30px;
+    height: 30px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 16px;
+    color: var(--text);
+  }
+  .modal-palette {
+    height: 180px;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+  }
+  .modal-rows {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .modal-color {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 10px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    cursor: pointer;
+  }
+  .modal-color:hover { background: var(--surface); }
+  .modal-swatch { width: 28px; height: 28px; border-radius: 7px; border: 1px solid rgba(0,0,0,0.08); }
+  .modal-code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; font-weight: 700; }
+  .modal-sub { font-size: 11px; color: var(--muted); }
+  .modal-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+  .modal-pre {
+    margin: 0;
+    padding: 12px;
+    border-radius: 10px;
+    background: #0f172a;
+    color: #e2e8f0;
+    font: 12px/1.55 ui-monospace, SFMono-Regular, Menlo, monospace;
+    overflow-x: auto;
+  }
+  .modal-actions { display: flex; gap: 8px; margin-top: 12px; }
+  .modal-actions button {
+    flex: 1;
+    padding: 9px 12px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .modal-actions button.primary {
+    background: var(--text);
+    color: #fff;
+    border-color: var(--text);
+  }
+
   .toast {
-    position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%);
-    background: var(--accent); color: #1a1208; font-weight: 600;
-    padding: 8px 14px; border-radius: 999px; opacity: 0; pointer-events: none;
+    position: fixed;
+    left: 50%;
+    bottom: 24px;
+    transform: translateX(-50%);
+    background: var(--text);
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 13px;
+    padding: 9px 16px;
+    border-radius: 999px;
+    opacity: 0;
+    pointer-events: none;
     transition: opacity .15s ease;
+    z-index: 60;
   }
   .toast.show { opacity: 1; }
+
+  @media (max-width: 780px) {
+    .layout { grid-template-columns: 1fr; }
+    aside { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--border); }
+    .mode-switch { display: none; }
+  }
 </style>
 </head>
 <body>
 <header>
-  <h1>Colour <span>Template</span></h1>
-  <div class="grow"></div>
-  <input id="search" type="search" placeholder="Search name or hex…" autocomplete="off">
+  <div class="brand" id="brandHome" title="Reset filters">
+    <span class="brand-mark"><span></span><span></span><span></span><span></span></span>
+    <span>Color Hunt</span>
+  </div>
+  <div class="search-wrap" id="searchWrap">
+    <div class="search-box">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      <div id="activeTags" style="display:contents"></div>
+      <input id="search" type="search" placeholder="Search palettes, tags, or #hex…" autocomplete="off">
+    </div>
+    <div class="tag-popover" id="tagPopover">
+      <p class="popover-title">Colors</p>
+      <div class="popover-grid" id="popoverColors"></div>
+      <p class="popover-title">Collections</p>
+      <div class="popover-grid" id="popoverCollections"></div>
+    </div>
+  </div>
+  <div class="mode-switch" role="tablist" aria-label="View mode">
+    <button id="modePalettes" class="active" type="button">Palettes</button>
+    <button id="modeSingles" type="button">Single Colors</button>
+  </div>
 </header>
-<nav id="groups" aria-label="Colour groups"></nav>
-<main>
-  <p class="meta" id="meta">Loading…</p>
-  <div class="grid" id="grid"></div>
-</main>
+
+<div class="layout">
+  <aside id="sidebar"></aside>
+  <main>
+    <div class="toolbar">
+      <p class="meta" id="meta">Loading palettes…</p>
+      <button class="clear-btn" id="clearFilters" type="button" hidden>Clear filters</button>
+    </div>
+    <div id="content"></div>
+    <button class="load-more" id="loadMore" type="button" hidden>Load more palettes</button>
+  </main>
+</div>
+
+<div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-head">
+      <h2 id="modalTitle">Palette</h2>
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close">×</button>
+    </div>
+    <div class="modal-palette" id="modalPalette"></div>
+    <div class="modal-rows" id="modalRows"></div>
+    <div class="modal-tags" id="modalTags"></div>
+    <pre class="modal-pre" id="modalCode"></pre>
+    <div class="modal-actions">
+      <button class="primary" id="copyCssBtn" type="button">Copy CSS</button>
+      <button id="copyTailwindBtn" type="button">Copy Tailwind</button>
+      <button id="copyCodeBtn" type="button">Copy MCP Code</button>
+    </div>
+  </div>
+</div>
+
 <div class="toast" id="toast">Copied</div>
 
 <script>
-const state = { data: null, group: "brown", query: "" };
-const grid = document.getElementById("grid");
-const groupsEl = document.getElementById("groups");
-const metaEl = document.getElementById("meta");
-const toast = document.getElementById("toast");
+const COLOR_DOTS = {
+  blue: "#3b82f6", teal: "#14b8a6", mint: "#6ee7b7", green: "#22c55e",
+  sage: "#9caf88", yellow: "#facc15", beige: "#e6d5b8", brown: "#8b5e34",
+  orange: "#f97316", peach: "#ffb5a7", red: "#ef4444", maroon: "#800020",
+  pink: "#ec4899", purple: "#a855f7", navy: "#1e3a8a", black: "#1f2937",
+  grey: "#9ca3af", white: "#ffffff"
+};
 
-function copy(value) {
-  navigator.clipboard?.writeText(value).then(() => {
-    toast.textContent = `Copied ${value}`;
-    toast.classList.add("show");
-    setTimeout(() => toast.classList.remove("show"), 1200);
+const state = {
+  view: "palettes",
+  colorhunt: null,
+  singles: null,
+  sort: "popular",
+  tags: [],
+  query: "",
+  group: "brown",
+  pageSize: 40,
+  likes: new Set(JSON.parse(localStorage.getItem("colorhunt_collection") || "[]")),
+  randomOrder: null,
+  activePalette: null
+};
+
+const sidebar = document.getElementById("sidebar");
+const content = document.getElementById("content");
+const metaEl = document.getElementById("meta");
+const toastEl = document.getElementById("toast");
+const searchInput = document.getElementById("search");
+const activeTagsEl = document.getElementById("activeTags");
+const tagPopover = document.getElementById("tagPopover");
+const clearBtn = document.getElementById("clearFilters");
+const loadMoreBtn = document.getElementById("loadMore");
+const modalBackdrop = document.getElementById("modalBackdrop");
+
+let toastTimer;
+function showToast(msg) {
+  toastEl.textContent = msg;
+  toastEl.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toastEl.classList.remove("show"), 1300);
+}
+
+function copyText(value, label) {
+  navigator.clipboard?.writeText(value).then(() => showToast(label || `Copied ${value}`)).catch(() => showToast(value));
+}
+
+function saveLikes() {
+  localStorage.setItem("colorhunt_collection", JSON.stringify([...state.likes]));
+}
+
+function toggleLike(code) {
+  if (state.likes.has(code)) {
+    state.likes.delete(code);
+    showToast("Removed from Collection");
+  } else {
+    state.likes.add(code);
+    showToast("Saved to Collection");
+  }
+  saveLikes();
+  renderSidebar();
+  render();
+}
+
+function toggleTag(tag) {
+  const idx = state.tags.indexOf(tag);
+  if (idx >= 0) state.tags.splice(idx, 1);
+  else state.tags.push(tag);
+  state.pageSize = 40;
+  if (state.sort === "collection") state.sort = "popular";
+  renderActiveTags();
+  renderPopover();
+  renderSidebar();
+  render();
+}
+
+function renderActiveTags() {
+  activeTagsEl.innerHTML = "";
+  for (const tag of state.tags) {
+    const span = document.createElement("span");
+    span.className = "active-tag";
+    const dot = COLOR_DOTS[tag] ? `<span class="dot" style="background:${COLOR_DOTS[tag]}"></span>` : "";
+    span.innerHTML = `${dot}${tag} <button type="button" aria-label="Remove ${tag}">×</button>`;
+    span.querySelector("button").addEventListener("click", () => toggleTag(tag));
+    activeTagsEl.appendChild(span);
+  }
+}
+
+function renderPopover() {
+  if (!state.colorhunt) return;
+  const pc = document.getElementById("popoverColors");
+  const pl = document.getElementById("popoverCollections");
+  pc.innerHTML = "";
+  pl.innerHTML = "";
+  for (const tag of state.colorhunt.colorTags) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = `tag-chip${state.tags.includes(tag) ? " selected" : ""}`;
+    btn.innerHTML = `<span class="dot" style="background:${COLOR_DOTS[tag] || "#ccc"}"></span>${tag}`;
+    btn.addEventListener("click", () => toggleTag(tag));
+    pc.appendChild(btn);
+  }
+  for (const tag of state.colorhunt.collectionTags) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = `tag-chip${state.tags.includes(tag) ? " selected" : ""}`;
+    btn.textContent = tag;
+    btn.addEventListener("click", () => toggleTag(tag));
+    pl.appendChild(btn);
+  }
+}
+
+function renderSidebar() {
+  sidebar.innerHTML = "";
+  if (state.view === "singles") {
+    const label = document.createElement("div");
+    label.className = "side-label";
+    label.textContent = "Colour Families";
+    sidebar.appendChild(label);
+    const nav = document.createElement("div");
+    nav.className = "nav-group";
+    for (const g of state.singles?.groups || []) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = `nav-btn${g.slug === state.group ? " active" : ""}`;
+      btn.innerHTML = `<span class="left">${g.title}</span><span class="badge">${g.count}</span>`;
+      btn.addEventListener("click", () => {
+        state.group = g.slug;
+        renderSidebar();
+        render();
+      });
+      nav.appendChild(btn);
+    }
+    sidebar.appendChild(nav);
+    return;
+  }
+
+  const primary = [
+    { id: "new", label: "New", icon: "✦" },
+    { id: "popular", label: "Popular", icon: "🔥" },
+    { id: "random", label: "Random", icon: "↻" },
+    { id: "collection", label: "Collection", icon: "♥", badge: state.likes.size || "" }
+  ];
+  const topNav = document.createElement("div");
+  topNav.className = "nav-group";
+  for (const item of primary) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = `nav-btn${state.sort === item.id && state.tags.length === 0 ? " active" : ""}`;
+    btn.innerHTML = `<span class="left"><span>${item.icon}</span><span>${item.label}</span></span>${item.badge ? `<span class="badge">${item.badge}</span>` : ""}`;
+    btn.addEventListener("click", () => {
+      state.sort = item.id;
+      if (item.id === "random") state.randomOrder = null;
+      state.pageSize = 40;
+      renderSidebar();
+      render();
+    });
+    topNav.appendChild(btn);
+  }
+  sidebar.appendChild(topNav);
+
+  const div = document.createElement("div");
+  div.className = "divider";
+  sidebar.appendChild(div);
+
+  const label = document.createElement("div");
+  label.className = "side-label";
+  label.textContent = "Collections";
+  sidebar.appendChild(label);
+
+  const tagNav = document.createElement("div");
+  tagNav.className = "nav-group";
+  for (const tag of state.colorhunt?.collectionTags || []) {
+    const active = state.tags.includes(tag);
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = `nav-btn${active ? " active" : ""}`;
+    btn.textContent = tag;
+    btn.addEventListener("click", () => toggleTag(tag));
+    tagNav.appendChild(btn);
+  }
+  sidebar.appendChild(tagNav);
+}
+
+function openModal(palette) {
+  state.activePalette = palette;
+  document.getElementById("modalTitle").textContent = `Palette #${palette.code.slice(0, 8)}…`;
+  const mp = document.getElementById("modalPalette");
+  mp.innerHTML = "";
+  palette.colors.forEach((c, idx) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = `band c${idx}`;
+    b.style.background = c.hex;
+    b.innerHTML = `<span class="hex-pill" style="opacity:1">${c.hex.toUpperCase()}</span>`;
+    b.addEventListener("click", () => copyText(c.hex.toUpperCase()));
+    mp.appendChild(b);
   });
+
+  const rows = document.getElementById("modalRows");
+  rows.innerHTML = "";
+  palette.colors.forEach((c) => {
+    const row = document.createElement("div");
+    row.className = "modal-color";
+    row.innerHTML = `<span class="modal-swatch" style="background:${c.hex}"></span><div><div class="modal-code">${c.hex.toUpperCase()}</div><div class="modal-sub">rgb(${c.rgb.r}, ${c.rgb.g}, ${c.rgb.b})</div></div>`;
+    row.addEventListener("click", () => copyText(c.hex.toUpperCase()));
+    rows.appendChild(row);
+  });
+
+  const tagsEl = document.getElementById("modalTags");
+  tagsEl.innerHTML = "";
+  for (const tag of palette.tags || []) {
+    const chip = document.createElement("button");
+    chip.type = "button";
+    chip.className = "tag-chip";
+    chip.textContent = tag;
+    chip.addEventListener("click", () => {
+      closeModal();
+      if (!state.tags.includes(tag)) toggleTag(tag);
+    });
+    tagsEl.appendChild(chip);
+  }
+
+  const css = `:root {\n${palette.colors.map((c, i) => `  --palette-${i + 1}: ${c.hex};`).join("\n")}\n}`;
+  document.getElementById("modalCode").textContent = css;
+  modalBackdrop.classList.add("open");
+  modalBackdrop.setAttribute("aria-hidden", "false");
+}
+
+function closeModal() {
+  modalBackdrop.classList.remove("open");
+  modalBackdrop.setAttribute("aria-hidden", "true");
+}
+
+function filteredPalettes() {
+  const q = state.query.trim().toLowerCase().replace(/^#/, "");
+  let list = state.colorhunt.palettes.filter((p) => {
+    if (state.sort === "collection" && !state.likes.has(p.code)) return false;
+    if (state.tags.length && !state.tags.every((t) => (p.tags || []).includes(t))) return false;
+    if (q) {
+      const hitCode = p.code.includes(q);
+      const hitTag = (p.tags || []).some((t) => t.includes(q));
+      if (!hitCode && !hitTag) return false;
+    }
+    return true;
+  });
+
+  if (state.sort === "new") {
+    list = [...list].sort((a, b) => (a.newRank ?? 999999) - (b.newRank ?? 999999) || b.likes - a.likes);
+  } else if (state.sort === "random") {
+    if (!state.randomOrder) {
+      state.randomOrder = new Map(state.colorhunt.palettes.map((p) => [p.code, Math.random()]));
+    }
+    list = [...list].sort((a, b) => (state.randomOrder.get(a.code) || 0) - (state.randomOrder.get(b.code) || 0));
+  } else {
+    list = [...list].sort((a, b) => b.likes - a.likes);
+  }
+  return list;
+}
+
+function renderPalettes() {
+  const list = filteredPalettes();
+  const visible = list.slice(0, state.pageSize);
+  clearBtn.hidden = !(state.tags.length || state.query.trim() || state.sort === "collection");
+  metaEl.textContent = `${list.length} curated 4-color palettes${state.tags.length ? ` · tags: ${state.tags.join(", ")}` : ""}`;
+
+  if (!visible.length) {
+    content.innerHTML = `<p class="empty">${state.sort === "collection" ? "Your Collection is empty. Click the heart on any palette to save it." : "No palettes match your filter."}</p>`;
+    loadMoreBtn.hidden = true;
+    return;
+  }
+
+  const grid = document.createElement("div");
+  grid.className = "feed";
+  for (const p of visible) {
+    const card = document.createElement("article");
+    card.className = "card";
+
+    const pal = document.createElement("div");
+    pal.className = "palette";
+    p.colors.forEach((c, idx) => {
+      const band = document.createElement("button");
+      band.type = "button";
+      band.className = `band c${idx}`;
+      band.style.background = c.hex;
+      band.setAttribute("aria-label", `Copy ${c.hex.toUpperCase()}`);
+      band.innerHTML = `<span class="hex-pill">${c.hex.toUpperCase()}</span>`;
+      band.addEventListener("click", () => {
+        copyText(c.hex.toUpperCase());
+        band.classList.add("copied");
+        band.querySelector(".hex-pill").textContent = "Copied!";
+        setTimeout(() => {
+          band.classList.remove("copied");
+          band.querySelector(".hex-pill").textContent = c.hex.toUpperCase();
+        }, 900);
+      });
+      pal.appendChild(band);
+    });
+
+    const liked = state.likes.has(p.code);
+    const foot = document.createElement("div");
+    foot.className = "card-foot";
+    foot.innerHTML = `
+      <div class="foot-left">
+        <button class="like-btn${liked ? " liked" : ""}" type="button" aria-label="Save to collection">
+          <svg viewBox="0 0 24 24" fill="${liked ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2"><path d="M12 21s-6.7-4.35-9.33-8.15C.93 10.35 1.54 6.6 4.4 4.86c2.1-1.28 4.85-.86 6.6 1.02L12 6.95l1-1.07c1.75-1.88 4.5-2.3 6.6-1.02 2.86 1.74 3.47 5.49 1.73 7.99C18.7 16.65 12 21 12 21z"/></svg>
+          <span>${(p.likes + (liked ? 1 : 0)).toLocaleString()}</span>
+        </button>
+        <button class="inspect-btn" type="button">Code</button>
+      </div>
+      <span class="date">${p.date || ""}</span>
+    `;
+    foot.querySelector(".like-btn").addEventListener("click", () => toggleLike(p.code));
+    foot.querySelector(".inspect-btn").addEventListener("click", () => openModal(p));
+
+    card.appendChild(pal);
+    card.appendChild(foot);
+    grid.appendChild(card);
+  }
+  content.innerHTML = "";
+  content.appendChild(grid);
+  loadMoreBtn.hidden = visible.length >= list.length;
+}
+
+function renderSingles() {
+  clearBtn.hidden = !state.query.trim();
+  const q = state.query.trim().toLowerCase();
+  const items = q
+    ? state.singles.groups.flatMap((g) => g.colors.filter((c) => c.name.toLowerCase().includes(q) || c.hex.includes(q)))
+    : (state.singles.groups.find((g) => g.slug === state.group)?.colors || []);
+  metaEl.textContent = q ? `${items.length} single colours matching "${q}"` : `${items.length} single colours in ${state.group}`;
+  loadMoreBtn.hidden = true;
+
+  if (!items.length) {
+    content.innerHTML = `<p class="empty">No colours match.</p>`;
+    return;
+  }
+  const grid = document.createElement("div");
+  grid.className = "swatch-grid";
+  for (const c of items) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "swatch";
+    btn.innerHTML = `<div class="swatch-chip" style="background:${c.hex};color:${c.contrastText}">${c.hex.toUpperCase()}</div><div class="swatch-body"><div class="swatch-name">${c.name}</div><div class="swatch-code">rgb(${c.rgb.r}, ${c.rgb.g}, ${c.rgb.b})</div></div>`;
+    btn.addEventListener("click", () => copyText(c.hex.toUpperCase()));
+    grid.appendChild(btn);
+  }
+  content.innerHTML = "";
+  content.appendChild(grid);
 }
 
 function render() {
-  if (!state.data) return;
-  const needle = state.query.trim().toLowerCase();
-  const source = needle
-    ? state.data.groups.flatMap((g) => g.colors.map((c) => ({ ...c, group: g.slug })))
-    : (state.data.groups.find((g) => g.slug === state.group)?.colors || []);
-  const colours = source.filter((c) =>
-    !needle || c.name.toLowerCase().includes(needle) || c.hex.includes(needle)
-  );
-
-  metaEl.textContent = needle
-    ? `${colours.length} match(es) for “${state.query}”`
-    : `${state.data.groups.find((g) => g.slug === state.group)?.title || ""} — ${colours.length} colours · source html-color.codes`;
-
-  grid.innerHTML = "";
-  const fragment = document.createDocumentFragment();
-  for (const colour of colours) {
-    const button = document.createElement("button");
-    button.className = "swatch";
-    button.type = "button";
-    button.title = `Copy ${colour.hex}`;
-    button.innerHTML = `
-      <div class="chip" style="background:${colour.hex};color:${colour.contrastText}">${colour.hex}</div>
-      <div class="body">
-        <div class="name">${colour.name}</div>
-        <div class="code">rgb(${colour.rgb.r}, ${colour.rgb.g}, ${colour.rgb.b})</div>
-      </div>`;
-    button.addEventListener("click", () => copy(colour.hex));
-    fragment.appendChild(button);
-  }
-  if (!colours.length) {
-    const empty = document.createElement("p");
-    empty.className = "empty";
-    empty.textContent = "No colours matched.";
-    fragment.appendChild(empty);
-  }
-  grid.appendChild(fragment);
+  if (state.view === "palettes") renderPalettes();
+  else renderSingles();
 }
 
-function selectGroup(slug) {
-  state.group = slug;
+searchInput.addEventListener("focus", () => {
+  if (state.view === "palettes") tagPopover.classList.add("open");
+});
+document.addEventListener("click", (e) => {
+  if (!document.getElementById("searchWrap").contains(e.target)) tagPopover.classList.remove("open");
+});
+searchInput.addEventListener("input", (e) => {
+  state.query = e.target.value;
+  state.pageSize = 40;
+  render();
+});
+clearBtn.addEventListener("click", () => {
+  state.tags = [];
   state.query = "";
-  document.getElementById("search").value = "";
-  for (const button of groupsEl.querySelectorAll("button")) {
-    button.setAttribute("aria-pressed", String(button.dataset.slug === slug));
-  }
+  state.sort = "popular";
+  searchInput.value = "";
+  renderActiveTags();
+  renderPopover();
+  renderSidebar();
   render();
-}
-
-fetch("../data/palettes.json")
-  .then((res) => res.json())
-  .then((data) => {
-    state.data = data;
-    for (const group of data.groups) {
-      const button = document.createElement("button");
-      button.type = "button";
-      button.dataset.slug = group.slug;
-      button.textContent = `${group.title} (${group.count})`;
-      button.setAttribute("aria-pressed", String(group.slug === state.group));
-      button.addEventListener("click", () => selectGroup(group.slug));
-      groupsEl.appendChild(button);
-    }
-    render();
-  })
-  .catch(() => {
-    metaEl.textContent = "Could not load data. Serve this folder over HTTP (python3 -m http.server) instead of opening the file directly.";
-  });
-
-document.getElementById("search").addEventListener("input", (event) => {
-  state.query = event.target.value;
+});
+document.getElementById("brandHome").addEventListener("click", () => clearBtn.click());
+loadMoreBtn.addEventListener("click", () => {
+  state.pageSize += 40;
   render();
+});
+
+document.getElementById("modePalettes").addEventListener("click", (e) => {
+  state.view = "palettes";
+  e.target.classList.add("active");
+  document.getElementById("modeSingles").classList.remove("active");
+  renderSidebar();
+  render();
+});
+document.getElementById("modeSingles").addEventListener("click", (e) => {
+  state.view = "singles";
+  tagPopover.classList.remove("open");
+  e.target.classList.add("active");
+  document.getElementById("modePalettes").classList.remove("active");
+  renderSidebar();
+  render();
+});
+
+document.getElementById("modalClose").addEventListener("click", closeModal);
+modalBackdrop.addEventListener("click", (e) => { if (e.target === modalBackdrop) closeModal(); });
+document.getElementById("copyCssBtn").addEventListener("click", () => {
+  if (!state.activePalette) return;
+  const css = `:root {\n${state.activePalette.colors.map((c, i) => `  --palette-${i + 1}: ${c.hex};`).join("\n")}\n}`;
+  copyText(css, "Copied CSS variables");
+});
+document.getElementById("copyTailwindBtn").addEventListener("click", () => {
+  if (!state.activePalette) return;
+  const obj = Object.fromEntries(state.activePalette.colors.map((c, i) => [`c${i + 1}`, c.hex]));
+  copyText(JSON.stringify({ palette: obj }, null, 2), "Copied Tailwind snippet");
+});
+document.getElementById("copyCodeBtn").addEventListener("click", () => {
+  if (!state.activePalette) return;
+  copyText(state.activePalette.code, `Copied code ${state.activePalette.code}`);
+});
+
+Promise.all([
+  fetch("../data/colorhunt.json").then((r) => r.json()),
+  fetch("../data/palettes.json").then((r) => r.json()),
+]).then(([ch, singles]) => {
+  state.colorhunt = ch;
+  state.singles = singles;
+  renderPopover();
+  renderSidebar();
+  render();
+}).catch((err) => {
+  metaEl.textContent = "Serve this repo over HTTP (e.g. npx serve packages/color-mcp) to load data/colorhunt.json.";
+  content.innerHTML = `<p class="empty">${err.message}</p>`;
 });
 </script>
 </body>

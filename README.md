@@ -38,7 +38,8 @@ git clone git@github.com:windri98/Templet_MCP.git
 cd Templet_MCP
 npm ci
 npm run verify        # validasi data tanpa network
-npm run smoke         # tes tools via stdio + HTTP
+npm run smoke         # tes tools & prompts via stdio + HTTP
+npm run golden        # golden tests 10 brief desain + snapshot token
 ```
 
 Jalankan satu server secara manual:
@@ -52,10 +53,10 @@ node packages/icon-mcp/src/http.js         # http://localhost:7331/mcp
 
 ## MCP servers
 
-| Server | Transport | Port | Tools |
-| --- | --- | ---: | --- |
-| `color-mcp` | stdio / Streamable HTTP | 7330 | `list_color_groups`, `get_palette`, `search_colors`, `get_color`, `list_presets`, `recommend_palette`, `build_harmony`, `check_contrast`, `export_palette`, `list_templates`, `get_template` |
-| `icon-mcp` | stdio / Streamable HTTP | 7331 | `list_brand_packs`, `list_collections`, `search_icons`, `get_icon`, `get_brand`, `get_brand_kit`, `recommend_icons`, `build_sprite`, `list_templates`, `get_template` |
+| Server | Transport | Port | Tools | Prompts |
+| --- | --- | ---: | --- | --- |
+| `color-mcp` | stdio / Streamable HTTP | 7330 | `list_color_groups`, `get_palette`, `search_colors`, `get_color`, `list_presets`, `recommend_palette`, `generate_theme`, `build_harmony`, `check_contrast`, `export_palette`, `list_templates`, `get_template` | `design_palette`, `design_system`, `fix_contrast` |
+| `icon-mcp` | stdio / Streamable HTTP | 7331 | `list_brand_packs`, `list_collections`, `search_icons`, `get_icon`, `get_brand`, `get_brand_kit`, `recommend_icons`, `build_sprite`, `list_templates`, `get_template` | `pick_stack_icons`, `logo_wall` |
 
 Untuk agent, mulai dari [`AGENTS.md`](AGENTS.md) dan skill
 [`skills/design-system/SKILL.md`](skills/design-system/SKILL.md). Urutannya:

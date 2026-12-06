@@ -7,11 +7,13 @@
  * kept in `data/collections.json` so an agent can discover packs that are not
  * downloaded yet and run `node scripts/sync-icons.mjs <prefix>` to add them.
  */
-import { readFileSync, existsSync } from "node:fs";
+import { readFileSync, existsSync, statSync } from "node:fs";
 import { basename, dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { z } from "zod";
+import { budgetParam, fitList, jsonResult, resolveBudget, textPage } from "./budget.js";
+import { registerPrompts } from "./prompts.js";
 
 const PKG_ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const ICON_ROOT = join(PKG_ROOT, "icons");
@@ -185,6 +187,41 @@ function readIcon(prefix, name) {
   return { entry, svg: readFileSync(path, "utf8") };
 }
 
+function iconBytes(prefix, name) {
+  const entry = iconEntry(prefix, name);
+  if (!entry) return null;
+  const path = join(ICON_ROOT, prefix, basename(entry.file));
+  return existsSync(path) ? statSync(path).size : null;
+}
+
+/** Encoded size of an icon in the requested format (data URIs are base64, +33%). */
+function encodedSize(bytes, format) {
+  return format === "datauri" ? Math.ceil(bytes / 3) * 4 + 26 : bytes;
+}
+
+/**
+ * Some brand SVGs are huge (up to ~650 KB). Instead of flooding the agent's
+ * context, return metadata, the file path and lighter alternatives.
+ */
+function oversizedIcon({ collection, name, bytes, format, budget, brand }) {
+  const lighter = variantsFor(brand || name)
+    .filter((icon) => !(icon.collection === collection && icon.name === name))
+    .map((icon) => ({ collection: icon.collection, name: icon.name, style: icon.style, bytes: iconBytes(icon.collection, icon.name) }))
+    .filter((icon) => icon.bytes != null && encodedSize(icon.bytes, format) <= budget)
+    .sort((a, b) => a.bytes - b.bytes)
+    .slice(0, 5);
+  return {
+    collection,
+    name,
+    tooLarge: true,
+    bytes,
+    budget: budget,
+    file: `packages/icon-mcp/icons/${collection}/${basename(iconEntry(collection, name)?.file || `${name}.svg`)}`,
+    lighterAlternatives: lighter,
+    hint: "SVG exceeds the output budget. Reference the file path directly, pick a lighter alternative, or call again with a larger max_chars (max 200000).",
+  };
+}
+
 function toDataUri(svg) {
   return `data:image/svg+xml;base64,${Buffer.from(svg, "utf8").toString("base64")}`;
 }
@@ -207,9 +244,7 @@ function rank(name, needle) {
   return -1;
 }
 
-const json = (value) => ({
-  content: [{ type: "text", text: JSON.stringify(value, null, 2) }],
-});
+const json = (value, budget) => jsonResult(value, budget);
 const text = (value) => ({ content: [{ type: "text", text: value }] });
 
 export function createServer() {
@@ -243,11 +278,13 @@ server.registerTool(
       query: z.string().optional().describe("Filter by collection name, prefix or category."),
       category: z.string().optional().describe("Exact category, e.g. Logos or UI 24px."),
       limit: z.number().int().min(1).max(300).optional().describe("Maximum results (default 60)."),
+      offset: z.number().int().min(0).optional().describe("Skip this many results (default 0)."),
+      max_chars: budgetParam,
     },
   },
-  async ({ query, category, limit = 60 }) => {
+  async ({ query, category, limit = 60, offset = 0, max_chars }) => {
     const needle = query ? query.toLowerCase() : null;
-    const rows = Object.entries(CATALOGUE.collections)
+    const filtered = Object.entries(CATALOGUE.collections)
       .filter(([prefix, meta]) => {
         if (category && meta.category !== category) return false;
         if (!needle) return true;
@@ -256,8 +293,9 @@ server.registerTool(
           String(meta.name || "").toLowerCase().includes(needle) ||
           String(meta.category || "").toLowerCase().includes(needle)
         );
-      })
-      .slice(0, limit)
+      });
+    const rows = filtered
+      .slice(offset, offset + limit)
       .map(([prefix, meta]) => ({
         prefix,
         name: meta.name,
@@ -267,7 +305,10 @@ server.registerTool(
         author: meta.author?.name || null,
         local: PACK_BY_PREFIX.has(prefix),
       }));
-    return json({ total: CATALOGUE.count, returned: rows.length, collections: rows });
+    const budget = resolveBudget(max_chars);
+    const payload = fitList({ total: CATALOGUE.count, matched: filtered.length, offset, collections: rows }, "collections", { budget, offset });
+    if (!payload.truncated && offset + rows.length < filtered.length) payload.nextOffset = offset + rows.length;
+    return json(payload, budget);
   },
 );
 
@@ -282,23 +323,31 @@ server.registerTool(
       collection: z.string().optional().describe("Pack prefix, e.g. simple-icons. Omit to search all packs."),
       style: z.enum(["auto", "mono", "color", "wordmark"]).optional().describe("Preferred icon style (default auto)."),
       limit: z.number().int().min(1).max(200).optional().describe("Maximum matches (default 30)."),
+      max_chars: budgetParam,
     },
   },
-  async ({ query, collection, style = "auto", limit = 30 }) => {
+  async ({ query, collection, style = "auto", limit = 30, max_chars }) => {
     const needle = String(query).trim();
     if (!needle) return text("Query must not be empty.");
     if (collection && !PACK_BY_PREFIX.has(collection)) {
       return text(`Pack "${collection}" is not downloaded. Local packs: ${PACKS.map((p) => p.prefix).join(", ")}`);
     }
     const matches = semanticSearch(needle, { collection, style, limit });
-    return json({
-      query: needle,
-      collection: collection || null,
-      style,
-      intent: TAG_ALIASES.has(normaliseKey(needle)) ? normaliseKey(needle) : null,
-      count: matches.length,
-      matches,
-    });
+    const budget = resolveBudget(max_chars);
+    const payload = fitList(
+      {
+        query: needle,
+        collection: collection || null,
+        style,
+        intent: TAG_ALIASES.has(normaliseKey(needle)) ? normaliseKey(needle) : null,
+        count: matches.length,
+        matches,
+      },
+      "matches",
+      { budget },
+    );
+    payload.count = payload.matches.length;
+    return json(payload, budget);
   },
 );
 
@@ -306,16 +355,22 @@ server.registerTool(
   "get_icon",
   {
     title: "Get one icon",
-    description: "Return an icon as raw SVG, a data URI, or JSX. The icon must exist in a downloaded pack.",
+    description: "Return an icon as raw SVG, a data URI, or JSX. The icon must exist in a downloaded pack. Icons larger than the output budget return metadata, the file path and lighter alternatives instead of the body.",
     inputSchema: {
       collection: z.string().describe("Pack prefix, e.g. simple-icons."),
       name: z.string().describe("Exact icon name, e.g. github."),
       format: z.enum(["svg", "datauri", "jsx"]).optional().describe("Output format (default svg)."),
+      max_chars: budgetParam,
     },
   },
-  async ({ collection, name, format = "svg" }) => {
+  async ({ collection, name, format = "svg", max_chars }) => {
     if (!PACK_BY_PREFIX.has(collection)) {
       return text(`Pack "${collection}" is not downloaded. Local packs: ${PACKS.map((p) => p.prefix).join(", ")}`);
+    }
+    const bytes = iconBytes(collection, name);
+    const budget = resolveBudget(max_chars);
+    if (bytes != null && encodedSize(bytes, format) > budget) {
+      return json(oversizedIcon({ collection, name, bytes, format, budget }));
     }
     const found = readIcon(collection, name);
     if (!found) {
@@ -341,9 +396,10 @@ server.registerTool(
       brand: z.string().describe("Brand name or alias, e.g. github, postgres, tailwind, k8s."),
       format: z.enum(["svg", "datauri", "jsx"]).optional().describe("Output format (default svg)."),
       style: z.enum(["auto", "mono", "color", "wordmark"]).optional().describe("Preferred style (default auto: mono or colour, no wordmarks)."),
+      max_chars: budgetParam,
     },
   },
-  async ({ brand, format = "svg", style = "auto" }) => {
+  async ({ brand, format = "svg", style = "auto", max_chars }) => {
     if (!String(brand).trim()) return text("Brand must not be empty.");
     const best = pickBest(brand, style);
     if (!best) {
@@ -354,14 +410,27 @@ server.registerTool(
       );
     }
 
-    const found = readIcon(best.collection, best.name);
-    if (!found) return text(`Matched ${best.collection}/${best.name} but the SVG file is missing.`);
-
-    const output = format === "datauri" ? toDataUri(found.svg) : format === "jsx" ? toJsx(found.svg) : found.svg;
+    const budget = resolveBudget(max_chars);
     const alternatives = variantsFor(brand)
       .filter((icon) => !(icon.collection === best.collection && icon.name === best.name))
       .slice(0, 10)
       .map((icon) => ({ collection: icon.collection, name: icon.name, style: icon.style }));
+    const bytes = iconBytes(best.collection, best.name);
+    if (bytes != null && encodedSize(bytes, format) > budget - 2000) {
+      return json({
+        brand,
+        style: best.style,
+        license: best.license,
+        attributionRequired: best.attributionRequired,
+        ...oversizedIcon({ collection: best.collection, name: best.name, bytes, format, budget: budget - 2000, brand }),
+        alternatives,
+      });
+    }
+
+    const found = readIcon(best.collection, best.name);
+    if (!found) return text(`Matched ${best.collection}/${best.name} but the SVG file is missing.`);
+
+    const output = format === "datauri" ? toDataUri(found.svg) : format === "jsx" ? toJsx(found.svg) : found.svg;
 
     return json({
       brand,
@@ -372,7 +441,7 @@ server.registerTool(
       attributionRequired: best.attributionRequired,
       alternatives,
       [format === "svg" ? "svg" : format === "datauri" ? "dataUri" : "jsx"]: output,
-    });
+    }, budget);
   },
 );
 
@@ -472,18 +541,22 @@ server.registerTool(
   "build_sprite",
   {
     title: "Build an SVG sprite",
-    description: "Combine up to 200 icons from one pack into a single SVG sprite with <symbol> elements.",
+    description: "Combine up to 200 icons from one pack into a single SVG sprite with <symbol> elements. Icons that would push the sprite past the output budget are listed as deferred instead of included.",
     inputSchema: {
       collection: z.string().describe("Pack prefix."),
       names: z.array(z.string()).min(1).max(200).describe("Icon names to include."),
+      max_chars: budgetParam,
     },
   },
-  async ({ collection, names }) => {
+  async ({ collection, names, max_chars }) => {
     if (!PACK_BY_PREFIX.has(collection)) {
       return text(`Pack "${collection}" is not downloaded.`);
     }
+    const budget = resolveBudget(max_chars);
     const symbols = [];
     const missing = [];
+    const deferred = [];
+    let size = 80;
     for (const name of names) {
       const found = readIcon(collection, name);
       if (!found) {
@@ -492,11 +565,20 @@ server.registerTool(
       }
       const viewBox = found.svg.match(/viewBox="([^"]+)"/i)?.[1] || "0 0 24 24";
       const body = found.svg.replace(/^[\s\S]*?<svg[^>]*>/i, "").replace(/<\/svg>\s*$/i, "");
-      symbols.push(`<symbol id="${collection}-${name}" viewBox="${viewBox}">${body}</symbol>`);
+      const symbol = `<symbol id="${collection}-${name}" viewBox="${viewBox}">${body}</symbol>`;
+      if (size + symbol.length > budget - 500) {
+        deferred.push(name);
+        continue;
+      }
+      size += symbol.length;
+      symbols.push(symbol);
     }
-    if (!symbols.length) return text(`No icons found. Missing: ${missing.join(", ")}`);
+    if (!symbols.length && !deferred.length) return text(`No icons found. Missing: ${missing.join(", ")}`);
     const sprite = `<svg xmlns="http://www.w3.org/2000/svg" style="display:none">${symbols.join("")}</svg>`;
-    return text(sprite + (missing.length ? `\n<!-- missing: ${missing.join(", ")} -->` : ""));
+    const notes = [];
+    if (missing.length) notes.push(`<!-- missing: ${missing.join(", ")} -->`);
+    if (deferred.length) notes.push(`<!-- deferred (over ${budget} char budget): ${deferred.join(", ")} — call build_sprite again with these names or a larger max_chars -->`);
+    return text(sprite + (notes.length ? `\n${notes.join("\n")}` : ""));
   },
 );
 
@@ -516,17 +598,21 @@ server.registerTool(
   "get_template",
   {
     title: "Read a bundled template",
-    description: "Return the full contents of one bundled template file.",
+    description: "Return the contents of one bundled template file. Large files are paged to the output budget: follow nextOffset in the second content item.",
     inputSchema: {
       name: z.enum(Object.keys(TEMPLATES)).describe("Template name."),
+      offset: z.number().int().min(0).optional().describe("Character offset to continue a paged template."),
+      max_chars: budgetParam,
     },
   },
-  async ({ name }) => {
+  async ({ name, offset = 0, max_chars }) => {
     const meta = TEMPLATES[name];
     if (!meta) return text(`Unknown template "${name}".`);
-    return text(readFileSync(join(TEMPLATE_DIR, meta.file), "utf8"));
+    return textPage(readFileSync(join(TEMPLATE_DIR, meta.file), "utf8"), { offset, budget: resolveBudget(max_chars) });
   },
 );
+
+  registerPrompts(server, { tags: Object.keys(ALIASES.tags || {}) });
 
   return server;
 }

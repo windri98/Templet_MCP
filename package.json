@@ -9,10 +9,12 @@
   ],
   "scripts": {
     "scrape:colors": "node scripts/scrape-colors.mjs",
+    "scrape:colorhunt": "node scripts/scrape-colorhunt.mjs",
     "sync:icons": "node scripts/sync-icons.mjs",
     "verify": "node scripts/verify.mjs",
     "smoke": "node scripts/smoke.mjs",
-    "test": "node scripts/verify.mjs && node scripts/smoke.mjs",
+    "golden": "node scripts/golden.mjs",
+    "test": "node scripts/verify.mjs && node scripts/smoke.mjs && node scripts/golden.mjs",
     "serve:color": "node packages/color-mcp/src/server.js",
     "serve:icon": "node packages/icon-mcp/src/server.js",
     "serve:color:http": "node packages/color-mcp/src/http.js",

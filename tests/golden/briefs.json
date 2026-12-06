@@ -1,0 +1,75 @@
+{
+  "$comment": "Golden design briefs. Each brief must map to one of `preset`, pass every contrast gate in both modes, stay inside the output budget, and resolve the listed icons. Snapshots of the generated tokens live in snapshots.json (update with: npm run golden -- --update).",
+  "briefs": [
+    {
+      "id": "coffee-shop",
+      "brief": "coffee shop landing page, warm and cozy",
+      "preset": ["coffee-earthy"],
+      "mode": "light",
+      "icons": { "intent": "payment", "style": "color", "mustInclude": ["stripe"] }
+    },
+    {
+      "id": "fintech-dashboard",
+      "brief": "dashboard SaaS profesional untuk tim finance",
+      "preset": ["corporate-blue", "ocean-deep", "navy-gold", "slate-minimal"],
+      "mode": "light",
+      "icons": { "intent": "database", "style": "mono", "mustInclude": ["postgresql", "mysql"] }
+    },
+    {
+      "id": "devtool-dark",
+      "brief": "developer tool, dark mode, neon accents",
+      "preset": ["midnight-neon", "cyber-lime"],
+      "mode": "dark",
+      "icons": { "intent": "devops", "style": "mono", "mustInclude": ["docker", "kubernetes"] }
+    },
+    {
+      "id": "clinic",
+      "brief": "website klinik kesehatan, bersih dan segar",
+      "preset": ["teal-clinic"],
+      "mode": "light",
+      "icons": { "intent": "auth", "style": "auto", "mustInclude": ["auth0"] }
+    },
+    {
+      "id": "luxury-fashion",
+      "brief": "luxury fashion boutique, premium feel",
+      "preset": ["rose-gold", "navy-gold"],
+      "mode": "light",
+      "icons": { "intent": "social", "style": "color", "mustInclude": ["instagram"] }
+    },
+    {
+      "id": "eco-store",
+      "brief": "toko organik ramah lingkungan, alami",
+      "preset": ["forest-moss", "sage-studio"],
+      "mode": "light",
+      "icons": { "intent": "ecommerce", "style": "auto", "mustInclude": ["shopify"] }
+    },
+    {
+      "id": "esports-launch",
+      "brief": "esports gaming launch page, bold and energetic, gelap",
+      "preset": ["cyber-lime", "crimson-bold"],
+      "mode": "dark",
+      "icons": { "intent": "social", "style": "mono", "mustInclude": ["discord"] }
+    },
+    {
+      "id": "editorial-blog",
+      "brief": "minimal editorial blog, typography first, black and white",
+      "preset": ["mono-ink"],
+      "mode": "light",
+      "icons": { "intent": "frontend", "style": "mono", "mustInclude": ["react", "astro"] }
+    },
+    {
+      "id": "wellness-app",
+      "brief": "wellness and yoga mobile app, soft pastel, gentle and calm",
+      "preset": ["lavender-soft"],
+      "mode": "light",
+      "icons": { "intent": "mobile", "style": "color", "mustInclude": ["flutter"] }
+    },
+    {
+      "id": "travel-agency",
+      "brief": "travel agency for desert trips, sand and architecture",
+      "preset": ["sand-desert"],
+      "mode": "light",
+      "icons": { "intent": "cloud", "style": "mono", "mustInclude": ["cloudflare", "vercel"] }
+    }
+  ]
+}

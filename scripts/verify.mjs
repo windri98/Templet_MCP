@@ -47,6 +47,7 @@ function checkColors() {
   assert(data.groups.every((group) => group.count === group.colors.length), "a group count does not match its colour array");
 
   const slugs = new Set();
+  const uniqueHexes = new Set();
   let badHex = 0;
   let badRgb = 0;
   let badHsl = 0;
@@ -62,6 +63,7 @@ function checkColors() {
     const colorSlugs = new Set();
     for (const colour of group.colors) {
       if (!/^#[0-9a-f]{6}$/.test(colour.hex)) badHex += 1;
+      else uniqueHexes.add(colour.hex);
       if (!Number.isInteger(colour.rgb?.r) || colour.rgb.r < 0 || colour.rgb.r > 255) badRgb += 1;
       if (!Number.isInteger(colour.rgb?.g) || colour.rgb.g < 0 || colour.rgb.g > 255) badRgb += 1;
       if (!Number.isInteger(colour.rgb?.b) || colour.rgb.b < 0 || colour.rgb.b > 255) badRgb += 1;
@@ -80,7 +82,8 @@ function checkColors() {
   assert(badHsl === 0, `${badHsl} invalid hsl values`);
   assert(badContrast === 0, `${badContrast} invalid contrastText values`);
   assert(badTags === 0, `${badTags} colours without tags`);
-  if (!problems) ok(`${data.groupCount} groups, ${data.colorCount} colours, brown=${data.groups.find((g) => g.slug === "brown")?.count}`);
+  assert(uniqueHexes.size === 984, `expected 984 unique hex values, got ${uniqueHexes.size}`);
+  if (!problems) ok(`${data.groupCount} groups, ${data.colorCount} colours (${uniqueHexes.size} unique hex), brown=${data.groups.find((g) => g.slug === "brown")?.count}`);
 
   for (const template of ["preview.html", "palette.css", "palette.scss", "tailwind.config.cjs"]) {
     const path = join(ROOT, "packages/color-mcp/templates", template);
@@ -211,10 +214,49 @@ function checkRepo() {
       assert(brown.dom?.hexAttributes?.unique === expected, `DOM uniques ${brown.dom?.hexAttributes?.unique} != palette ${expected}`);
     }
   }
-  if (!problems) ok("required files and REA evidence present");
+  const goldenBriefs = readJson("tests/golden/briefs.json");
+  const goldenSnapshots = readJson("tests/golden/snapshots.json");
+  if (goldenBriefs && goldenSnapshots) {
+    assert(Array.isArray(goldenBriefs.briefs) && goldenBriefs.briefs.length === 10, `expected 10 golden briefs, got ${goldenBriefs.briefs?.length}`);
+    for (const brief of goldenBriefs.briefs) {
+      assert(Boolean(goldenSnapshots[brief.id]), `missing golden snapshot for ${brief.id}`);
+    }
+  }
+  if (!problems) ok("required files, golden suite and REA evidence present");
+}
+
+function checkColorHunt() {
+  console.log("\ncolorhunt");
+  const data = readJson("packages/color-mcp/data/colorhunt.json");
+  if (!data) return;
+
+  assert(Array.isArray(data.palettes) && data.palettes.length > 0, "colorhunt palettes array is empty");
+  assert(data.paletteCount === data.palettes.length, `paletteCount ${data.paletteCount} != ${data.palettes.length}`);
+  assert(Array.isArray(data.colorTags) && data.colorTags.length === 18, `expected 18 colorTags, got ${data.colorTags?.length}`);
+  assert(Array.isArray(data.collectionTags) && data.collectionTags.length === 31, `expected 31 collectionTags, got ${data.collectionTags?.length}`);
+
+  const codes = new Set();
+  let badCode = 0;
+  let badColors = 0;
+  for (const palette of data.palettes) {
+    if (!/^[0-9a-f]{24}$/.test(palette.code || "")) badCode += 1;
+    if (codes.has(palette.code)) fail(`duplicate colorhunt code ${palette.code}`);
+    codes.add(palette.code);
+    if (!Array.isArray(palette.colors) || palette.colors.length !== 4) {
+      badColors += 1;
+      continue;
+    }
+    for (const c of palette.colors) {
+      if (!/^#[0-9a-f]{6}$/.test(c.hex || "") || !/^#[0-9a-f]{6}$/.test(c.contrastText || "")) badColors += 1;
+    }
+  }
+  assert(badCode === 0, `${badCode} invalid colorhunt codes`);
+  assert(badColors === 0, `${badColors} invalid colorhunt swatches`);
+  if (!problems) ok(`${data.paletteCount} curated 4-colour palettes, ${data.colorTags.length} colour tags, ${data.collectionTags.length} collection tags`);
 }
 
 checkColors();
+checkColorHunt();
 checkPresets();
 checkIcons();
 checkAliases();

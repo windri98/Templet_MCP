@@ -88,23 +88,40 @@ async function testColorStdio() {
   const client = await connectStdio(join(ROOT, "packages/color-mcp/src/server.js"), "color");
   try {
     const tools = (await client.listTools()).tools.map((tool) => tool.name);
-    check("tools/list exposes 11 tools", () => {
-      assert(tools.length === 11, `expected 11 tools, got ${tools.length}`);
-      for (const name of ["list_color_groups", "get_palette", "search_colors", "get_color", "list_presets", "recommend_palette", "build_harmony", "check_contrast", "export_palette", "list_templates", "get_template"]) {
+    check("tools/list exposes 15 tools", () => {
+      assert(tools.length === 15, `expected 15 tools, got ${tools.length}`);
+      for (const name of ["list_color_groups", "get_palette", "search_colors", "get_color", "list_presets", "recommend_palette", "generate_theme", "build_harmony", "check_contrast", "export_palette", "list_templates", "get_template", "list_colorhunt_tags", "browse_colorhunt", "get_colorhunt_palette"]) {
         assert(tools.includes(name), `missing tool ${name}`);
       }
       return tools.join(", ");
+    });
+
+    const prompts = (await client.listPrompts()).prompts.map((prompt) => prompt.name);
+    check("prompts/list exposes 3 prompts", () => {
+      assert(prompts.length === 3, `expected 3 prompts, got ${prompts.length}`);
+      for (const name of ["design_palette", "design_system", "fix_contrast"]) {
+        assert(prompts.includes(name), `missing prompt ${name}`);
+      }
+      return prompts.join(", ");
+    });
+
+    const promptRes = await client.getPrompt({ name: "design_palette", arguments: { brief: "warm coffee shop" } });
+    check("prompts/get(design_palette) renders workflow", () => {
+      const body = promptRes.messages?.[0]?.content?.text || "";
+      assert(body.includes("recommend_palette") && body.includes("generate_theme"), "missing tool guidance");
+      return `${body.length} chars`;
     });
 
     const groups = parseJson(await client.callTool({ name: "list_color_groups", arguments: { include_samples: true } }), "list_color_groups");
     check("list_color_groups matches data file", () => {
       assert(groups.groupCount === palettes.groupCount, `groupCount ${groups.groupCount} != ${palettes.groupCount}`);
       assert(groups.colorCount === palettes.colorCount, `colorCount ${groups.colorCount} != ${palettes.colorCount}`);
+      assert(groups.uniqueHexCount === 984, `uniqueHexCount ${groups.uniqueHexCount} != 984`);
       const brown = groups.groups.find((group) => group.slug === "brown");
       assert(brown, "brown group missing");
       const expected = palettes.groups.find((group) => group.slug === "brown").count;
       assert(brown.count === expected, `brown count ${brown.count} != ${expected}`);
-      return `${groups.groupCount} groups, ${groups.colorCount} colours, brown=${brown.count}`;
+      return `${groups.groupCount} groups, ${groups.colorCount} colours (${groups.uniqueHexCount} unique), brown=${brown.count}`;
     });
 
     const brown = parseJson(await client.callTool({ name: "get_palette", arguments: { group: "brown" } }), "get_palette");
@@ -137,11 +154,23 @@ async function testColorStdio() {
       return `${css.split("\n").length} lines`;
     });
 
-    const template = textOf(await client.callTool({ name: "get_template", arguments: { name: "tailwind" } }), "get_template");
-    check("get_template(tailwind) returns a config", () => {
+    const deduped = parseJson(await client.callTool({ name: "search_colors", arguments: { query: "salmon" } }), "search_colors dedupe");
+    check("search_colors deduplicates hex by default", () => {
+      const hexes = deduped.matches.map((match) => match.hex);
+      assert(new Set(hexes).size === hexes.length, "duplicate hex returned");
+      const lightSalmon = deduped.matches.find((match) => match.hex === "#ffa07a");
+      assert(lightSalmon && Array.isArray(lightSalmon.aliases) && lightSalmon.aliases.length > 0, "missing aliases on deduped colour");
+      return `${deduped.count} unique matches`;
+    });
+
+    const templateRes = await client.callTool({ name: "get_template", arguments: { name: "tailwind" } });
+    const template = textOf(templateRes, "get_template");
+    check("get_template(tailwind) pages large files within budget", () => {
       assert(template.includes("module.exports"), "missing module.exports");
-      assert(template.includes("brown"), "missing brown palette");
-      return `${template.length} bytes`;
+      assert(templateRes.content.length === 2, `expected 2 content parts for paged template, got ${templateRes.content.length}`);
+      const meta = JSON.parse(templateRes.content[1].text);
+      assert(meta.truncated === true && meta.nextOffset > 0, "expected truncated paging metadata");
+      return `${template.length}/${meta.totalChars} chars (nextOffset=${meta.nextOffset})`;
     });
 
     const presets = parseJson(await client.callTool({ name: "list_presets", arguments: {} }), "list_presets");
@@ -181,11 +210,53 @@ async function testColorStdio() {
       return `${failing.ratio} → ${failing.suggestion.hex} (${failing.suggestion.ratio})`;
     });
 
+    const themedRes = await client.callTool({ name: "generate_theme", arguments: { brief: "coffee shop landing page, warm and cozy", format: "css" } });
+    check("generate_theme emits ready-to-paste CSS variables + passing gates", () => {
+      assert(themedRes.content.length === 2, `expected 2 content items, got ${themedRes.content.length}`);
+      const cssBody = themedRes.content[0].text;
+      const summary = JSON.parse(themedRes.content[1].text);
+      assert(cssBody.includes("--color-primary:") && cssBody.includes('[data-theme="dark"]'), "missing CSS variables or dark block");
+      assert(summary.gatesPass === true, `gates failed: ${JSON.stringify(summary.gates)}`);
+      return `${summary.matched.id}, gatesPass=${summary.gatesPass}`;
+    });
+
     const tagged = parseJson(await client.callTool({ name: "search_colors", arguments: { tag: "warm", limit: 5 } }), "search_colors tag");
     check("search_colors filters by semantic tag", () => {
       assert(tagged.count === 5, `expected 5 results, got ${tagged.count}`);
       assert(tagged.matches.every((colour) => colour.tags.includes("warm")), "non-warm colour returned");
       return `${tagged.matches.length} warm colours`;
+    });
+
+    const chTags = parseJson(await client.callTool({ name: "list_colorhunt_tags", arguments: {} }), "list_colorhunt_tags");
+    check("list_colorhunt_tags exposes 49 Color Hunt tags", () => {
+      assert(chTags.colorTags.length === 18, `expected 18 colorTags, got ${chTags.colorTags.length}`);
+      assert(chTags.collectionTags.length === 31, `expected 31 collectionTags, got ${chTags.collectionTags.length}`);
+      assert(chTags.paletteCount > 0, "paletteCount must be > 0");
+      return `${chTags.paletteCount} palettes across 49 tags`;
+    });
+
+    const chBrowse = parseJson(await client.callTool({ name: "browse_colorhunt", arguments: { sort: "popular", tags: "pastel", limit: 5 } }), "browse_colorhunt");
+    check("browse_colorhunt filters 4-colour palettes by tag", () => {
+      assert(chBrowse.count === 5, `expected 5 palettes, got ${chBrowse.count}`);
+      assert(chBrowse.palettes.every((p) => p.colors.length === 4 && p.tags.includes("pastel")), "invalid palette or missing pastel tag");
+      return `${chBrowse.total} pastel palettes (top likes=${chBrowse.palettes[0].likes})`;
+    });
+
+    const topCode = chBrowse.palettes[0].code;
+    const chDetail = parseJson(await client.callTool({ name: "get_colorhunt_palette", arguments: { code: topCode } }), "get_colorhunt_palette");
+    check("get_colorhunt_palette returns 4 colours + contrast pairs", () => {
+      assert(chDetail.code === topCode && chDetail.colors.length === 4, "invalid palette detail");
+      assert(chDetail.contrastPairs.length === 6, `expected 6 contrast pairs, got ${chDetail.contrastPairs.length}`);
+      assert(chDetail.css.includes("--palette-1:"), "missing CSS variables");
+      return `${topCode} (${chDetail.suggestedTheme.mode})`;
+    });
+
+    const chThemeRes = await client.callTool({ name: "generate_theme", arguments: { palette_code: topCode, format: "css" } });
+    check("generate_theme(palette_code) converts Color Hunt palette to contrast-safe theme", () => {
+      const summary = JSON.parse(chThemeRes.content[1].text);
+      assert(summary.matched?.type === "colorhunt" && summary.matched.code === topCode, "palette_code not matched");
+      assert(summary.gatesPass === true, `gates failed: ${JSON.stringify(summary.gates)}`);
+      return `colorhunt:${topCode}, gatesPass=${summary.gatesPass}`;
     });
   } finally {
     await client.close();
@@ -203,6 +274,22 @@ async function testIconStdio() {
         assert(tools.includes(name), `missing tool ${name}`);
       }
       return tools.join(", ");
+    });
+
+    const prompts = (await client.listPrompts()).prompts.map((prompt) => prompt.name);
+    check("prompts/list exposes 2 prompts", () => {
+      assert(prompts.length === 2, `expected 2 prompts, got ${prompts.length}`);
+      for (const name of ["pick_stack_icons", "logo_wall"]) {
+        assert(prompts.includes(name), `missing prompt ${name}`);
+      }
+      return prompts.join(", ");
+    });
+
+    const promptRes = await client.getPrompt({ name: "pick_stack_icons", arguments: { stack: "postgres, docker", usage: "ui" } });
+    check("prompts/get(pick_stack_icons) renders workflow", () => {
+      const body = promptRes.messages?.[0]?.content?.text || "";
+      assert(body.includes("get_brand") && body.includes("mono"), "missing icon guidance");
+      return `${body.length} chars`;
     });
 
     const packs = parseJson(await client.callTool({ name: "list_brand_packs", arguments: {} }), "list_brand_packs");
@@ -282,6 +369,13 @@ async function testIconStdio() {
       assert(sprite.includes("<symbol id=\"simple-icons-github\""), "missing github symbol");
       assert(sprite.includes("<symbol id=\"simple-icons-docker\""), "missing docker symbol");
       return `${sprite.length} bytes`;
+    });
+
+    const oversized = parseJson(await client.callTool({ name: "get_icon", arguments: { collection: "logos", name: "kimi-icon" } }), "get_icon oversized");
+    check("get_icon guards oversized SVG against output budget", () => {
+      assert(oversized.tooLarge === true, "expected tooLarge=true");
+      assert(oversized.bytes > 24000, `unexpected bytes ${oversized.bytes}`);
+      return `${oversized.bytes} bytes guarded`;
     });
 
     const collections = parseJson(await client.callTool({ name: "list_collections", arguments: { query: "logos" } }), "list_collections");
@@ -373,8 +467,14 @@ async function testHttp(entry, name, port) {
 
     const list = await rpc(`http://127.0.0.1:${port}/mcp`, { jsonrpc: "2.0", id: 2, method: "tools/list", params: {} });
     check("POST /mcp tools/list", () => {
-      assert(Array.isArray(list.result?.tools) && list.result.tools.length >= 7, "missing tools");
+      assert(Array.isArray(list.result?.tools) && list.result.tools.length >= 10, "missing tools");
       return `${list.result.tools.length} tools`;
+    });
+
+    const promptsList = await rpc(`http://127.0.0.1:${port}/mcp`, { jsonrpc: "2.0", id: 3, method: "prompts/list", params: {} });
+    check("POST /mcp prompts/list", () => {
+      assert(Array.isArray(promptsList.result?.prompts) && promptsList.result.prompts.length >= 2, "missing prompts");
+      return `${promptsList.result.prompts.length} prompts`;
     });
 
     const missing = await fetch(`http://127.0.0.1:${port}/nope`);

@@ -17,12 +17,25 @@ import {
   colorTags,
   contrastReport,
   ensureContrast,
+  hexToRgb,
   normaliseHex,
+  rgbToHsl,
 } from "./color.js";
+import { budgetParam, fitList, jsonResult, resolveBudget, textPage } from "./budget.js";
+import { generateThemeSet, renderCss, renderScss, renderTailwind, renderTokensJson } from "./theme.js";
+import { registerPrompts } from "./prompts.js";
 
 const PKG_ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = JSON.parse(readFileSync(join(PKG_ROOT, "data/palettes.json"), "utf8"));
 const PRESETS = JSON.parse(readFileSync(join(PKG_ROOT, "data/presets.json"), "utf8")).presets;
+const COLORHUNT = JSON.parse(readFileSync(join(PKG_ROOT, "data/colorhunt.json"), "utf8"));
+const COLORHUNT_BY_CODE = new Map(COLORHUNT.palettes.map((palette) => [palette.code, palette]));
+const COLORHUNT_TAG_COUNTS = new Map();
+for (const palette of COLORHUNT.palettes) {
+  for (const tag of palette.tags || []) {
+    COLORHUNT_TAG_COUNTS.set(tag, (COLORHUNT_TAG_COUNTS.get(tag) || 0) + 1);
+  }
+}
 const GROUPS = DATA.groups;
 const BY_SLUG = new Map(GROUPS.map((group) => [group.slug, group]));
 const TEMPLATE_DIR = join(PKG_ROOT, "templates");
@@ -34,9 +47,55 @@ const TEMPLATES = {
   tailwind: { file: "tailwind.config.cjs", description: "Tailwind theme extension with all groups." },
 };
 
-const json = (value) => ({
-  content: [{ type: "text", text: JSON.stringify(value, null, 2) }],
-});
+const json = (value, budget) => jsonResult(value, budget);
+
+/*
+ * Dedupe: the 22 source pages share colours (e.g. Salmon appears under red and
+ * peach), so 1.165 entries collapse to 984 unique hex values. Data stays
+ * untouched; the index below picks one canonical entry per hex and keeps the
+ * others as aliases.
+ */
+function canonicalRank(entry) {
+  const tags = entry.colour.tags || colorTags(entry.colour.hex);
+  return (entry.colour.name.startsWith("Unnamed") ? 2 : 0) + (tags.includes(entry.group) ? 0 : 1);
+}
+
+const UNIQUE = new Map();
+for (const group of GROUPS) {
+  for (const colour of group.colors) {
+    if (!UNIQUE.has(colour.hex)) UNIQUE.set(colour.hex, []);
+    UNIQUE.get(colour.hex).push({ group: group.slug, colour });
+  }
+}
+for (const [hex, entries] of UNIQUE) {
+  const sorted = entries.map((entry, index) => ({ entry, index })).sort((a, b) => canonicalRank(a.entry) - canonicalRank(b.entry) || a.index - b.index).map(({ entry }) => entry);
+  UNIQUE.set(hex, sorted);
+}
+const UNIQUE_COUNT = UNIQUE.size;
+
+/** One record per hex: canonical entry plus every other name it appears under. */
+function uniqueRecord(hex) {
+  const entries = UNIQUE.get(hex);
+  if (!entries) return null;
+  const [first, ...rest] = entries;
+  const names = new Set([first.colour.name]);
+  const aliases = [];
+  for (const { group, colour } of rest) {
+    aliases.push({ group, name: colour.name });
+    names.add(colour.name);
+  }
+  return {
+    group: first.group,
+    ...first.colour,
+    tags: first.colour.tags || colorTags(hex),
+    groups: entries.map((entry) => entry.group),
+    ...(aliases.length ? { aliases } : {}),
+  };
+}
+
+function uniqueColours() {
+  return [...UNIQUE.keys()].map(uniqueRecord);
+}
 
 const text = (value) => ({ content: [{ type: "text", text: value }] });
 
@@ -71,6 +130,18 @@ const BRIEF_SYNONYMS = {
   alami: ["organic", "eco", "green"],
   health: ["medical", "clean", "fresh"],
   sehat: ["medical", "clean", "fresh"],
+  kesehatan: ["health", "medical", "clean", "fresh"],
+  klinik: ["medical", "health", "clean"],
+  clinic: ["medical", "health", "clean"],
+  hospital: ["medical", "health", "clean"],
+  bersih: ["clean", "minimal"],
+  segar: ["fresh"],
+  organik: ["organic", "eco", "nature"],
+  keuangan: ["finance", "trust", "professional"],
+  kecantikan: ["beauty", "soft", "luxury"],
+  olahraga: ["sports", "energetic", "bold"],
+  game: ["gaming", "bold", "energetic"],
+  gaming: ["bold", "energetic"],
 };
 
 function expandBrief(brief) {
@@ -107,12 +178,127 @@ function presetSummary(preset) {
   return { id: preset.id, name: preset.name, mode: preset.mode, tags: preset.tags, base: preset.base, accent: preset.accent };
 }
 
-function paletteFromPreset(preset, mode) {
-  const theme = buildTheme({ base: preset.base, accent: preset.accent, mode: mode || preset.mode });
+/**
+ * Resolve a brief / preset / base colour into { matched, tags, base, accent,
+ * mode, alternatives }. Shared by recommend_palette and generate_theme so both
+ * tools always agree on the chosen palette.
+ */
+function resolveColorHuntCode(input) {
+  const raw = String(input || "").trim().toLowerCase();
+  if (!raw) return null;
+  const fromUrl = raw.replace(/^https?:\/\/(?:www\.)?colorhunt\.co\/palette\//, "").replace(/[^0-9a-f]/g, "");
+  if (!/^[0-9a-f]{24}$/.test(fromUrl)) return null;
+  const existing = COLORHUNT_BY_CODE.get(fromUrl);
+  if (existing) return existing;
+  const colors = [];
+  for (let i = 0; i < 4; i += 1) {
+    const hex = `#${fromUrl.slice(i * 6, i * 6 + 6)}`;
+    const rgb = hexToRgb(hex);
+    const hsl = rgbToHsl(rgb.r, rgb.g, rgb.b);
+    colors.push({ hex, rgb, hsl, contrastText: bestTextOn(hex) });
+  }
   return {
-    matched: { type: "preset", id: preset.id, name: preset.name, description: preset.description },
-    tags: preset.tags,
-    ...theme,
+    code: fromUrl,
+    url: `https://colorhunt.co/palette/${fromUrl}`,
+    likes: 0,
+    date: "",
+    tags: [],
+    colors,
+  };
+}
+
+function pickThemeRolesFromPalette(palette) {
+  const scored = palette.colors.map((colour, index) => {
+    const midLightness = 1 - Math.abs(colour.hsl.l - 48) / 52;
+    const chromaScore = colour.hsl.s / 100;
+    return { index, colour, score: chromaScore * 0.65 + midLightness * 0.35 };
+  });
+  scored.sort((a, b) => b.score - a.score || a.index - b.index);
+  const primary = scored[0].colour;
+  const accent = scored.find((item) => item.index !== scored[0].index && Math.abs(item.colour.hsl.h - primary.hsl.h) >= 25)?.colour
+    || scored[1].colour;
+  const avgL = palette.colors.reduce((sum, c) => sum + c.hsl.l, 0) / palette.colors.length;
+  const darkTags = new Set(["dark", "night", "space", "neon", "black", "navy", "halloween"]);
+  const suggestedMode = avgL < 40 || (palette.tags || []).some((tag) => darkTags.has(tag)) ? "dark" : "light";
+  return { base: primary.hex, accent: accent.hex, mode: suggestedMode };
+}
+
+function resolveSelection({ brief, preset, palette_code, base_color, accent_color, mode }) {
+  if (palette_code) {
+    const palette = resolveColorHuntCode(palette_code);
+    if (!palette) {
+      return { errorText: `Invalid palette_code "${palette_code}". Supply a 24-hex Color Hunt code like f4f0ebd5b0b03b3b5e1a1d46.` };
+    }
+    const roles = pickThemeRolesFromPalette(palette);
+    const customBase = base_color ? normaliseHex(base_color) : null;
+    if (base_color && !customBase) return { errorText: `Invalid base_color "${base_color}". Use a hex value like #8b5e34.` };
+    const customAccent = accent_color ? normaliseHex(accent_color) : null;
+    if (accent_color && !customAccent) return { errorText: `Invalid accent_color "${accent_color}". Use a hex value like #c08552.` };
+    return {
+      matched: {
+        type: "colorhunt",
+        code: palette.code,
+        url: palette.url,
+        likes: palette.likes,
+        colors: palette.colors.map((c) => c.hex),
+      },
+      tags: palette.tags || [],
+      base: customBase || roles.base,
+      accent: customAccent || roles.accent,
+      mode: mode || roles.mode,
+    };
+  }
+
+  const chosen = resolvePreset(preset);
+  if (preset && !chosen) {
+    return { error: { error: `Unknown preset "${preset}".`, available: PRESETS.map((item) => item.id) } };
+  }
+  if (chosen) {
+    return {
+      matched: { type: "preset", id: chosen.id, name: chosen.name, description: chosen.description },
+      tags: chosen.tags,
+      base: chosen.base,
+      accent: chosen.accent,
+      mode: mode || chosen.mode,
+    };
+  }
+
+  const base = normaliseHex(base_color);
+  if (base_color && !base) return { errorText: `Invalid base_color "${base_color}". Use a hex value like #8b5e34.` };
+  const accent = accent_color ? normaliseHex(accent_color) : undefined;
+  if (accent_color && !accent) return { errorText: `Invalid accent_color "${accent_color}". Use a hex value like #c08552.` };
+  if (base) {
+    const tags = colorTags(base);
+    const alternatives = PRESETS.map((item) => ({ item, score: scorePreset(item, tags) }))
+      .filter(({ score }) => score > 0)
+      .sort((a, b) => b.score - a.score)
+      .slice(0, 3)
+      .map(({ item }) => presetSummary(item));
+    return { matched: { type: "custom", base }, tags, base, accent, mode: mode || "light", alternatives };
+  }
+
+  const words = expandBrief(brief);
+  const ranked = PRESETS.map((item) => ({ item, score: scorePreset(item, words) })).sort((a, b) => b.score - a.score);
+  const best = ranked[0];
+  if (!best || best.score === 0) {
+    const fallback = resolvePreset("slate-minimal");
+    return {
+      matched: { type: "fallback", reason: brief ? `No preset matched "${brief}".` : "No brief, preset or base colour supplied." },
+      tags: fallback.tags,
+      base: fallback.base,
+      accent: fallback.accent,
+      mode: mode || fallback.mode,
+      alternatives: ranked.slice(1, 4).map(({ item }) => presetSummary(item)),
+    };
+  }
+  const briefMode = words.some((word) => ["dark", "gelap", "midnight"].includes(word)) ? "dark" : null;
+  return {
+    matched: { type: "preset", id: best.item.id, name: best.item.name, score: best.score, brief: brief || null },
+    tags: best.item.tags,
+    base: best.item.base,
+    accent: best.item.accent,
+    mode: mode || briefMode || best.item.mode,
+    alternatives: ranked.slice(1, 4).filter(({ score }) => score > 0).map(({ item }) => presetSummary(item)),
   };
 }
 
@@ -199,6 +385,8 @@ server.registerTool(
       fetchedAt: DATA.fetchedAt,
       groupCount: DATA.groupCount,
       colorCount: DATA.colorCount,
+      uniqueHexCount: UNIQUE_COUNT,
+      duplicateEntries: DATA.colorCount - UNIQUE_COUNT,
       groups: GROUPS.map((group) => ({
         slug: group.slug,
         title: group.title,
@@ -219,24 +407,23 @@ server.registerTool(
       group: z.string().describe("Group slug or title, e.g. brown or Brown."),
       offset: z.number().int().min(0).optional().describe("Skip this many colours (default 0)."),
       limit: z.number().int().min(1).max(500).optional().describe("Maximum colours to return (default 200)."),
+      max_chars: budgetParam,
     },
   },
-  async ({ group, offset = 0, limit = 200 }) => {
+  async ({ group, offset = 0, limit = 200, max_chars }) => {
     const palette = resolveGroup(group);
     if (!palette) {
       return text(`Unknown group "${group}". Available: ${GROUPS.map((g) => g.slug).join(", ")}`);
     }
+    const budget = resolveBudget(max_chars);
     const slice = palette.colors.slice(offset, offset + limit);
-    return json({
-      slug: palette.slug,
-      title: palette.title,
-      url: palette.url,
-      total: palette.count,
-      offset,
-      limit,
-      returned: slice.length,
-      colors: slice,
-    });
+    const payload = fitList(
+      { slug: palette.slug, title: palette.title, url: palette.url, total: palette.count, offset, limit, colors: slice },
+      "colors",
+      { budget, offset },
+    );
+    if (!payload.truncated && offset + slice.length < palette.count) payload.nextOffset = offset + slice.length;
+    return json(payload, budget);
   },
 );
 
@@ -245,37 +432,59 @@ server.registerTool(
   {
     title: "Search colours",
     description:
-      "Search every palette by name, hex, rgb, or derived tag. Tags include hue (brown, blue…), temperature (warm/cool/neutral), lightness (pale/light/medium/dark/very-dark) and saturation (muted/soft/vivid). Use this when the brief is semantic, e.g. tag=warm or query=coffee.",
+      "Search every palette by name, hex, rgb, or derived tag. Tags include hue (brown, blue…), temperature (warm/cool/neutral), lightness (pale/light/medium/dark/very-dark) and saturation (muted/soft/vivid). Results are deduplicated by hex by default (984 unique of 1.165 entries); duplicates appear under `aliases`.",
     inputSchema: {
       query: z.string().optional().describe("Name fragment, hex value or rgb, e.g. saddle, #8b4513, 139,69,19."),
-      tag: z.string().optional().describe("Derived tag, e.g. warm, cool, earthy? (use hue/temperature/lightness/saturation tags)."),
+      tag: z.string().optional().describe("Derived tag, e.g. warm, cool, earthy, pastel, dark, vivid."),
+      group: z.string().optional().describe("Restrict to one colour family slug, e.g. brown."),
+      unique: z.boolean().optional().describe("Collapse entries that share a hex into one result (default true)."),
+      offset: z.number().int().min(0).optional().describe("Skip this many matches (default 0)."),
       limit: z.number().int().min(1).max(200).optional().describe("Maximum matches (default 25)."),
+      max_chars: budgetParam,
     },
   },
-  async ({ query, tag, limit = 25 }) => {
+  async ({ query, tag, group, unique = true, offset = 0, limit = 25, max_chars }) => {
     const needle = query ? String(query).trim().toLowerCase() : null;
     const wantedTag = tag ? String(tag).trim().toLowerCase().replace(/[\s_]+/g, "-") : null;
-    if (!needle && !wantedTag) return text("Provide query and/or tag.");
+    if (!needle && !wantedTag && !group) return text("Provide query, tag and/or group.");
+    const onlyGroup = group ? resolveGroup(group) : null;
+    if (group && !onlyGroup) return text(`Unknown group "${group}". Available: ${GROUPS.map((g) => g.slug).join(", ")}`);
     const hex = needle ? normaliseHex(needle) : null;
-    const matches = [];
-    for (const group of GROUPS) {
-      for (const colour of group.colors) {
-        const tags = colour.tags || colorTags(colour.hex);
-        if (wantedTag && !tags.includes(wantedTag)) continue;
-        if (
-          !needle ||
-          colour.name.toLowerCase().includes(needle) ||
-          colour.hex === hex ||
-          colour.hex.includes(needle) ||
-          `${colour.rgb.r},${colour.rgb.g},${colour.rgb.b}`.includes(needle)
-        ) {
-          matches.push({ group: group.slug, ...colour, tags });
-          if (matches.length >= limit) break;
+    const isMatch = (groupSlug, colour) => {
+      const tags = colour.tags || colorTags(colour.hex);
+      if (onlyGroup && groupSlug !== onlyGroup.slug) return false;
+      if (wantedTag && !tags.includes(wantedTag)) return false;
+      return (
+        !needle ||
+        colour.name.toLowerCase().includes(needle) ||
+        colour.hex === hex ||
+        colour.hex.includes(needle) ||
+        `${colour.rgb.r},${colour.rgb.g},${colour.rgb.b}`.includes(needle)
+      );
+    };
+
+    const all = [];
+    if (unique) {
+      for (const [hexKey, entries] of UNIQUE) {
+        if (entries.some(({ group: slug, colour }) => isMatch(slug, colour))) all.push(uniqueRecord(hexKey));
+      }
+    } else {
+      for (const g of GROUPS) {
+        for (const colour of g.colors) {
+          if (isMatch(g.slug, colour)) all.push({ group: g.slug, ...colour, tags: colour.tags || colorTags(colour.hex) });
         }
       }
-      if (matches.length >= limit) break;
     }
-    return json({ query: query || null, tag: wantedTag, count: matches.length, matches });
+    const page = all.slice(offset, offset + limit);
+    const budget = resolveBudget(max_chars);
+    const payload = fitList(
+      { query: query || null, tag: wantedTag, group: onlyGroup?.slug || null, unique, total: all.length, offset, count: page.length, matches: page },
+      "matches",
+      { budget, offset },
+    );
+    payload.count = payload.matches.length;
+    if (!payload.truncated && offset + page.length < all.length) payload.nextOffset = offset + page.length;
+    return json(payload, budget);
   },
 );
 
@@ -302,7 +511,8 @@ server.registerTool(
     if (!matches.length) {
       return text(`No exact match for "${value}". Try search_colors with a shorter query.`);
     }
-    return json({ value, count: matches.length, matches });
+    const canonical = uniqueRecord(matches[0].hex);
+    return json({ value, count: matches.length, canonical, matches });
   },
 );
 
@@ -333,53 +543,87 @@ server.registerTool(
     inputSchema: {
       brief: z.string().optional().describe("Free-text brief, e.g. 'coffee shop landing page, warm and cozy'."),
       preset: z.string().optional().describe("Preset id or name, e.g. coffee-earthy."),
+      palette_code: z.string().optional().describe("24-hex Color Hunt palette code (or URL) from browse_colorhunt."),
       base_color: z.string().optional().describe("Custom primary colour, e.g. #8b5e34."),
       accent_color: z.string().optional().describe("Custom accent colour; derived from base when omitted."),
       mode: z.enum(["light", "dark"]).optional().describe("Override the preset mode."),
     },
   },
-  async ({ brief, preset, base_color, accent_color, mode }) => {
-    const chosen = resolvePreset(preset);
-    if (preset && !chosen) {
-      return json({
-        error: `Unknown preset "${preset}".`,
-        available: PRESETS.map((item) => item.id),
-      });
-    }
-
-    if (chosen) return json(paletteFromPreset(chosen, mode));
-
-    const base = normaliseHex(base_color);
-    if (base_color && !base) return text(`Invalid base_color "${base_color}". Use a hex value like #8b5e34.`);
-    if (base) {
-      const theme = buildTheme({ base, accent: accent_color, mode: mode || "light" });
-      const tags = colorTags(base);
-      const alternatives = PRESETS.map((item) => ({ item, score: scorePreset(item, tags) }))
-        .filter(({ score }) => score > 0)
-        .sort((a, b) => b.score - a.score)
-        .slice(0, 3)
-        .map(({ item }) => presetSummary(item));
-      return json({ matched: { type: "custom", base }, tags, ...theme, alternatives });
-    }
-
-    const words = expandBrief(brief);
-    const ranked = PRESETS.map((item) => ({ item, score: scorePreset(item, words) })).sort((a, b) => b.score - a.score);
-    const best = ranked[0];
-    if (!best || best.score === 0) {
-      const fallback = resolvePreset("slate-minimal");
-      return json({
-        matched: { type: "fallback", reason: brief ? `No preset matched "${brief}".` : "No brief, preset or base colour supplied." },
-        tags: fallback.tags,
-        ...buildTheme({ base: fallback.base, accent: fallback.accent, mode: mode || fallback.mode }),
-        alternatives: ranked.slice(1, 4).map(({ item }) => presetSummary(item)),
-      });
-    }
+  async ({ brief, preset, palette_code, base_color, accent_color, mode }) => {
+    const selection = resolveSelection({ brief, preset, palette_code, base_color, accent_color, mode });
+    if (selection.error) return json(selection.error);
+    if (selection.errorText) return text(selection.errorText);
+    const { matched, tags, base, accent, alternatives } = selection;
     return json({
-      matched: { type: "preset", id: best.item.id, name: best.item.name, score: best.score, brief: brief || null },
-      tags: best.item.tags,
-      ...buildTheme({ base: best.item.base, accent: best.item.accent, mode: mode || best.item.mode }),
-      alternatives: ranked.slice(1, 4).filter(({ score }) => score > 0).map(({ item }) => presetSummary(item)),
+      matched,
+      tags,
+      ...buildTheme({ base, accent, mode: selection.mode }),
+      ...(alternatives ? { alternatives } : {}),
+      next: "Call generate_theme with the same arguments for ready-to-paste CSS variables.",
     });
+  },
+);
+
+server.registerTool(
+  "generate_theme",
+  {
+    title: "Generate a ready-to-use theme",
+    description:
+      "Same inputs as recommend_palette, but returns production-ready code: CSS custom properties for light + dark mode (background, foreground, surface, border, input, ring, text, muted, primary, primary-hover, primary-foreground, accent, success, warning, danger, info and their foregrounds), plus SCSS, Tailwind or W3C design-token JSON. Every foreground is contrast-checked against the AGENTS.md gates.",
+    inputSchema: {
+      brief: z.string().optional().describe("Free-text brief, e.g. 'fintech dashboard, trustworthy, dark mode'."),
+      preset: z.string().optional().describe("Preset id or name, e.g. ocean-deep."),
+      palette_code: z.string().optional().describe("24-hex Color Hunt palette code (or URL) from browse_colorhunt."),
+      base_color: z.string().optional().describe("Custom primary colour, e.g. #0f4c81."),
+      accent_color: z.string().optional().describe("Custom accent colour; derived from base when omitted."),
+      mode: z.enum(["light", "dark"]).optional().describe("Default mode for :root (other mode goes to [data-theme] + prefers-color-scheme)."),
+      format: z.enum(["css", "scss", "tailwind", "tokens", "all"]).optional().describe("Output format (default css). tailwind returns CSS variables plus a config that references them."),
+      include_dark: z.boolean().optional().describe("Also emit the opposite mode (default true)."),
+      prefix: z.string().regex(/^[a-z][a-z0-9-]*$|^$/).optional().describe("CSS variable prefix (default color → --color-primary). Empty string for --primary."),
+      selector: z.string().optional().describe("Root selector (default :root)."),
+    },
+  },
+  async ({ brief, preset, palette_code, base_color, accent_color, mode, format = "css", include_dark = true, prefix = "color", selector = ":root" }) => {
+    const selection = resolveSelection({ brief, preset, palette_code, base_color, accent_color, mode });
+    if (selection.error) return json(selection.error);
+    if (selection.errorText) return text(selection.errorText);
+    const set = generateThemeSet({ base: selection.base, accent: selection.accent, mode: selection.mode, includeDark: include_dark });
+    const label = selection.matched.type === "preset"
+      ? `preset ${selection.matched.id}`
+      : selection.matched.type === "colorhunt"
+        ? `colorhunt ${selection.matched.code}`
+        : selection.matched.type === "custom"
+          ? `base ${selection.base}`
+          : "fallback slate-minimal";
+    const header = `Generated by templet-color-mcp generate_theme — ${label}`;
+    const css = renderCss(set, { prefix, selector, header });
+    const code = {};
+    if (format === "css" || format === "tailwind" || format === "all") code.css = css;
+    if (format === "scss" || format === "all") code.scss = renderScss(set, { prefix });
+    if (format === "tailwind" || format === "all") code.tailwind = renderTailwind(set, { prefix });
+    if (format === "tokens" || format === "all") code.tokens = renderTokensJson(set);
+    const gates = Object.fromEntries(Object.entries(set.modes).map(([name, value]) => [name, { pass: value.gates.pass, failed: value.gates.failed }]));
+    const summary = {
+      matched: selection.matched,
+      outputs: Object.keys(code),
+      tags: selection.tags,
+      defaultMode: set.defaultMode,
+      modes: Object.keys(set.modes),
+      gatesPass: Object.values(set.modes).every((value) => value.gates.pass),
+      gates,
+      contrast: Object.fromEntries(
+        Object.entries(set.modes).map(([name, value]) => [name, Object.fromEntries(value.gates.checks.map((row) => [row.id, row.ratio]))]),
+      ),
+      tokens: Object.fromEntries(Object.entries(set.modes).map(([name, value]) => [name, value.tokens])),
+      ...(selection.alternatives?.length ? { alternatives: selection.alternatives } : {}),
+      usage: "Paste code.css into your global stylesheet; use var(--" + (prefix ? `${prefix}-` : "") + "primary) etc. Toggle modes with <html data-theme=\"dark\">.",
+    };
+    return {
+      content: [
+        ...Object.values(code).map((body) => ({ type: "text", text: typeof body === "string" ? body : JSON.stringify(body, null, 2) })),
+        { type: "text", text: JSON.stringify(summary, null, 2) },
+      ],
+    };
   },
 );
 
@@ -449,29 +693,41 @@ server.registerTool(
   {
     title: "Export a palette as code",
     description:
-      "Generate ready-to-paste code: css custom properties, scss variables, a tailwind theme, or raw json. Omit group to export every family.",
+      "Generate ready-to-paste code: css custom properties, scss variables, a tailwind theme, or raw json. Omit group to export every family. Set unique=true to emit each of the 984 unique hex values only once (in its canonical family). Large outputs are paged: follow nextOffset.",
     inputSchema: {
       group: z.string().optional().describe("Group slug; omit for all groups."),
       format: z.enum(["css", "scss", "tailwind", "json"]).describe("Output format."),
+      unique: z.boolean().optional().describe("Drop entries whose hex is canonical in another family (default false)."),
+      offset: z.number().int().min(0).optional().describe("Continue a paged result: character offset for css/scss/tailwind, item offset for json."),
+      max_chars: budgetParam,
     },
   },
-  async ({ group, format }) => {
-    const groups = group ? [resolveGroup(group)].filter(Boolean) : GROUPS;
-    if (!groups.length) return text(`Unknown group "${group}".`);
+  async ({ group, format, unique = false, offset = 0, max_chars }) => {
+    const picked = group ? [resolveGroup(group)].filter(Boolean) : GROUPS;
+    if (!picked.length) return text(`Unknown group "${group}".`);
+    const budget = resolveBudget(max_chars);
+    const groups = unique
+      ? picked.map((g) => ({ ...g, colors: g.colors.filter((colour) => UNIQUE.get(colour.hex)[0].group === g.slug) }))
+      : picked;
 
-    if (format === "css") return text(buildCss(groups));
-    if (format === "scss") return text(buildScss(groups));
-    if (format === "tailwind") return text(buildTailwind(groups));
-    return json({
-      source: DATA.source,
-      groups: groups.map((g) => ({
-        slug: g.slug,
-        title: g.title,
-        colors: g.colors.map(({ name, slug, hex, rgb, hsl, contrastText, tags }) => ({
-          name, slug, hex, rgb, hsl, contrastText, tags: tags || colorTags(hex),
-        })),
+    if (format === "css") return textPage(buildCss(groups), { offset, budget });
+    if (format === "scss") return textPage(buildScss(groups), { offset, budget });
+    if (format === "tailwind") return textPage(buildTailwind(groups), { offset, budget });
+
+    if (unique && !group) {
+      const all = uniqueColours();
+      const payload = fitList({ source: DATA.source, unique: true, total: all.length, offset, colors: all.slice(offset) }, "colors", { budget, offset });
+      return json(payload, budget);
+    }
+    const rows = groups.map((g) => ({
+      slug: g.slug,
+      title: g.title,
+      colors: g.colors.map(({ name, slug, hex, rgb, hsl, contrastText, tags }) => ({
+        name, slug, hex, rgb, hsl, contrastText, tags: tags || colorTags(hex),
       })),
-    });
+    }));
+    const payload = fitList({ source: DATA.source, unique, total: rows.length, offset, groups: rows.slice(offset) }, "groups", { budget, offset });
+    return json(payload, budget);
   },
 );
 
@@ -491,17 +747,159 @@ server.registerTool(
   "get_template",
   {
     title: "Read a bundled template",
-    description: "Return the full contents of one bundled template file.",
+    description: "Return the contents of one bundled template file. Large files are paged to the output budget: follow nextOffset in the second content item.",
     inputSchema: {
       name: z.enum(Object.keys(TEMPLATES)).describe("Template name."),
+      offset: z.number().int().min(0).optional().describe("Character offset to continue a paged template."),
+      max_chars: budgetParam,
     },
   },
-  async ({ name }) => {
+  async ({ name, offset = 0, max_chars }) => {
     const meta = TEMPLATES[name];
     if (!meta) return text(`Unknown template "${name}".`);
-    return text(readFileSync(join(TEMPLATE_DIR, meta.file), "utf8"));
+    return textPage(readFileSync(join(TEMPLATE_DIR, meta.file), "utf8"), { offset, budget: resolveBudget(max_chars) });
   },
 );
+
+server.registerTool(
+  "list_colorhunt_tags",
+  {
+    title: "List Color Hunt tags",
+    description:
+      "List all 49 Color Hunt taxonomy tags (18 colour tags and 31 collection/mood tags like pastel, vintage, neon, dark, coffee) with palette counts in the offline dataset.",
+    inputSchema: {},
+  },
+  async () =>
+    json({
+      source: COLORHUNT.source,
+      fetchedAt: COLORHUNT.fetchedAt,
+      paletteCount: COLORHUNT.paletteCount,
+      colorTags: COLORHUNT.colorTags.map((tag) => ({ tag, count: COLORHUNT_TAG_COUNTS.get(tag) || 0 })),
+      collectionTags: COLORHUNT.collectionTags.map((tag) => ({ tag, count: COLORHUNT_TAG_COUNTS.get(tag) || 0 })),
+    }),
+);
+
+server.registerTool(
+  "browse_colorhunt",
+  {
+    title: "Browse Color Hunt 4-colour palettes",
+    description:
+      "Browse and filter curated 4-colour palettes from Color Hunt (like colorhunt.co). Filter by sort (popular, new, random), one or more colour/collection tags (e.g. ['pastel', 'pink'] or 'coffee'), or a hex/keyword query. Pass any returned `code` to get_colorhunt_palette or generate_theme(palette_code).",
+    inputSchema: {
+      sort: z.enum(["popular", "new", "random"]).optional().describe("Sort order (default popular)."),
+      tags: z.union([z.string(), z.array(z.string())]).optional().describe("Color Hunt tag(s), e.g. 'pastel' or ['dark', 'neon']."),
+      query: z.string().optional().describe("Optional hex fragment (e.g. #f4f0eb) or tag keyword."),
+      offset: z.number().int().min(0).optional().describe("Skip this many palettes (default 0)."),
+      limit: z.number().int().min(1).max(100).optional().describe("Maximum palettes to return (default 20)."),
+      max_chars: budgetParam,
+    },
+  },
+  async ({ sort = "popular", tags, query, offset = 0, limit = 20, max_chars }) => {
+    const requestedTags = (Array.isArray(tags) ? tags : tags ? String(tags).split(/[\s,+-]+/) : [])
+      .map((t) => String(t).trim().toLowerCase())
+      .filter(Boolean);
+    const needle = query ? String(query).trim().toLowerCase().replace(/^#/, "") : null;
+
+    let rows = COLORHUNT.palettes.filter((palette) => {
+      if (requestedTags.length && !requestedTags.every((t) => (palette.tags || []).includes(t))) return false;
+      if (needle) {
+        const hitCode = palette.code.includes(needle);
+        const hitTag = (palette.tags || []).some((t) => t.includes(needle));
+        if (!hitCode && !hitTag) return false;
+      }
+      return true;
+    });
+
+    if (sort === "new") {
+      rows = [...rows].sort((a, b) => {
+        const ra = a.newRank ?? Number.MAX_SAFE_INTEGER;
+        const rb = b.newRank ?? Number.MAX_SAFE_INTEGER;
+        return ra - rb || b.likes - a.likes;
+      });
+    } else if (sort === "random") {
+      rows = [...rows];
+      for (let i = rows.length - 1; i > 0; i -= 1) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [rows[i], rows[j]] = [rows[j], rows[i]];
+      }
+    } else {
+      rows = [...rows].sort((a, b) => b.likes - a.likes || a.code.localeCompare(b.code));
+    }
+
+    const page = rows.slice(offset, offset + limit).map((palette) => ({
+      code: palette.code,
+      url: palette.url,
+      colors: palette.colors.map((c) => c.hex),
+      likes: palette.likes,
+      date: palette.date,
+      tags: palette.tags,
+    }));
+
+    const budget = resolveBudget(max_chars);
+    const payload = fitList(
+      {
+        source: COLORHUNT.source,
+        sort,
+        tags: requestedTags,
+        query: query || null,
+        total: rows.length,
+        offset,
+        count: page.length,
+        palettes: page,
+      },
+      "palettes",
+      { budget, offset },
+    );
+    payload.count = payload.palettes.length;
+    if (!payload.truncated && offset + page.length < rows.length) payload.nextOffset = offset + page.length;
+    return json(payload, budget);
+  },
+);
+
+server.registerTool(
+  "get_colorhunt_palette",
+  {
+    title: "Inspect one Color Hunt 4-colour palette",
+    description:
+      "Inspect a 4-colour Color Hunt palette by its 24-hex code (or colorhunt.co/palette/... URL). Returns full hex/rgb/hsl/contrastText for all 4 swatches, pairwise WCAG contrast ratios, CSS custom properties, Tailwind snippet, and suggested theme roles.",
+    inputSchema: {
+      code: z.string().describe("24-hex Color Hunt code (e.g. f4f0ebd5b0b03b3b5e1a1d46) or palette URL."),
+    },
+  },
+  async ({ code }) => {
+    const palette = resolveColorHuntCode(code);
+    if (!palette) {
+      return text(`Invalid Color Hunt palette code "${code}". Expected 24 hex characters, e.g. f4f0ebd5b0b03b3b5e1a1d46.`);
+    }
+    const roles = pickThemeRolesFromPalette(palette);
+    const pairs = [];
+    for (let i = 0; i < palette.colors.length; i += 1) {
+      for (let j = i + 1; j < palette.colors.length; j += 1) {
+        const report = contrastReport(palette.colors[i].hex, palette.colors[j].hex);
+        pairs.push({ pair: `c${i + 1}/c${j + 1}`, a: palette.colors[i].hex, b: palette.colors[j].hex, ratio: report.ratio, aa: report.aa, aaa: report.aaa });
+      }
+    }
+    const css = [
+      `:root {`,
+      ...palette.colors.map((c, idx) => `  --palette-${idx + 1}: ${c.hex};`),
+      `}`,
+    ].join("\n");
+    return json({
+      code: palette.code,
+      url: palette.url,
+      likes: palette.likes,
+      date: palette.date,
+      tags: palette.tags,
+      colors: palette.colors,
+      suggestedTheme: roles,
+      contrastPairs: pairs,
+      css,
+      next: `Call generate_theme with { palette_code: "${palette.code}" } for contrast-checked light + dark CSS/Tailwind tokens.`,
+    });
+  },
+);
+
+  registerPrompts(server, { presets: PRESETS });
 
   return server;
 }

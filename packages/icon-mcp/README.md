@@ -54,7 +54,19 @@ Contoh entri index:
 | `recommend_icons` | `intent`, `style?`, `limit?` | set ikon untuk satu stack/intent |
 | `build_sprite` | `collection`, `names[]` | `<svg><symbol>…` |
 | `list_templates` | — | daftar template |
-| `get_template` | `name` | isi template |
+| `get_template` | `name`, `offset?`, `max_chars?` | isi template (paged) |
+
+## Prompts
+
+- `pick_stack_icons` — pilih ikon untuk tech stack dengan style (`mono`/`color`/`wordmark`) dan cek lisensi.
+- `logo_wall` — susun logo wall konsisten untuk halaman integrations / trusted by.
+
+## Output Budget
+
+Default 24.000 karakter (`TEMPLET_OUTPUT_BUDGET` atau `max_chars`):
+- List (`list_collections`, `search_icons`) dipotong rapi dan menyertakan `truncated` / `nextOffset`.
+- SVG yang melebihi budget di `get_icon` / `get_brand` mengembalikan `tooLarge: true`, path file lokal, dan `lighterAlternatives`.
+- `build_sprite` menunda ikon yang melewati budget lewat komentar `<!-- deferred ... -->`.
 
 Contoh:
 
