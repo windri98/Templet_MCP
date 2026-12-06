@@ -1,0 +1,15 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "templet-color": {
+      "type": "remote",
+      "url": "http://127.0.0.1:7330/mcp",
+      "enabled": true
+    },
+    "templet-icon": {
+      "type": "remote",
+      "url": "http://127.0.0.1:7331/mcp",
+      "enabled": true
+    }
+  }
+}

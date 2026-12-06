@@ -1,0 +1,2817 @@
+{
+  "prefix": "skill-icons",
+  "label": "Skill Icons",
+  "role": "brand",
+  "total": 400,
+  "source": "https://api.iconify.design/skill-icons",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/tandpfun/skill-icons/blob/main/LICENSE",
+  "author": "tandpfun",
+  "authorUrl": "https://github.com/tandpfun/skill-icons",
+  "category": "Programming",
+  "palette": true,
+  "icons": [
+    {
+      "name": "ableton-dark",
+      "file": "ableton-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "ableton-light",
+      "file": "ableton-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "activitypub-dark",
+      "file": "activitypub-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "activitypub-light",
+      "file": "activitypub-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "actix-dark",
+      "file": "actix-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "actix-light",
+      "file": "actix-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "adonis",
+      "file": "adonis.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "aftereffects",
+      "file": "aftereffects.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "aiscript-dark",
+      "file": "aiscript-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "aiscript-light",
+      "file": "aiscript-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "alpinejs-dark",
+      "file": "alpinejs-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "alpinejs-light",
+      "file": "alpinejs-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "anaconda-dark",
+      "file": "anaconda-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "anaconda-light",
+      "file": "anaconda-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "androidstudio-dark",
+      "file": "androidstudio-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "androidstudio-light",
+      "file": "androidstudio-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "angular-dark",
+      "file": "angular-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "angular-light",
+      "file": "angular-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "ansible",
+      "file": "ansible.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "apollo",
+      "file": "apollo.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "apple-dark",
+      "file": "apple-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "apple-light",
+      "file": "apple-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "appwrite",
+      "file": "appwrite.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "arch-dark",
+      "file": "arch-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "arch-light",
+      "file": "arch-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "arduino",
+      "file": "arduino.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "astro",
+      "file": "astro.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "atom",
+      "file": "atom.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "audition",
+      "file": "audition.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "autocad-dark",
+      "file": "autocad-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "autocad-light",
+      "file": "autocad-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "aws-dark",
+      "file": "aws-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "aws-light",
+      "file": "aws-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "azul",
+      "file": "azul.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "azure-dark",
+      "file": "azure-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "azure-light",
+      "file": "azure-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "babel",
+      "file": "babel.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "bash-dark",
+      "file": "bash-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "bash-light",
+      "file": "bash-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "bevy-dark",
+      "file": "bevy-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "bevy-light",
+      "file": "bevy-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "bitbucket-dark",
+      "file": "bitbucket-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "bitbucket-light",
+      "file": "bitbucket-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "blender-dark",
+      "file": "blender-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "blender-light",
+      "file": "blender-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "bootstrap",
+      "file": "bootstrap.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "bsd-dark",
+      "file": "bsd-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "bsd-light",
+      "file": "bsd-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "bun-dark",
+      "file": "bun-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "bun-light",
+      "file": "bun-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "c",
+      "file": "c.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "cassandra-dark",
+      "file": "cassandra-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "cassandra-light",
+      "file": "cassandra-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "clion-dark",
+      "file": "clion-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "clion-light",
+      "file": "clion-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "clojure-dark",
+      "file": "clojure-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "clojure-light",
+      "file": "clojure-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "cloudflare-dark",
+      "file": "cloudflare-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "cloudflare-light",
+      "file": "cloudflare-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "cmake-dark",
+      "file": "cmake-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "cmake-light",
+      "file": "cmake-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "codepen-dark",
+      "file": "codepen-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "codepen-light",
+      "file": "codepen-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "coffeescript-dark",
+      "file": "coffeescript-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "coffeescript-light",
+      "file": "coffeescript-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "cpp",
+      "file": "cpp.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "crystal-dark",
+      "file": "crystal-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "crystal-light",
+      "file": "crystal-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "cs",
+      "file": "cs.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "css",
+      "file": "css.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "cypress-dark",
+      "file": "cypress-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "cypress-light",
+      "file": "cypress-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "d3-dark",
+      "file": "d3-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "d3-light",
+      "file": "d3-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "dart-dark",
+      "file": "dart-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "dart-light",
+      "file": "dart-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "debian-dark",
+      "file": "debian-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "debian-light",
+      "file": "debian-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "deno-dark",
+      "file": "deno-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "deno-light",
+      "file": "deno-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "devto-dark",
+      "file": "devto-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "devto-light",
+      "file": "devto-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "discord",
+      "file": "discord.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "discordbots",
+      "file": "discordbots.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "discordjs-dark",
+      "file": "discordjs-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "discordjs-light",
+      "file": "discordjs-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "django",
+      "file": "django.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "docker",
+      "file": "docker.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "dotnet",
+      "file": "dotnet.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "dynamodb-dark",
+      "file": "dynamodb-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "dynamodb-light",
+      "file": "dynamodb-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "eclipse-dark",
+      "file": "eclipse-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "eclipse-light",
+      "file": "eclipse-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "elasticsearch-dark",
+      "file": "elasticsearch-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "elasticsearch-light",
+      "file": "elasticsearch-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "electron",
+      "file": "electron.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "elixir-dark",
+      "file": "elixir-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "elixir-light",
+      "file": "elixir-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "elysia-dark",
+      "file": "elysia-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "elysia-light",
+      "file": "elysia-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "emacs",
+      "file": "emacs.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "ember",
+      "file": "ember.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "emotion-dark",
+      "file": "emotion-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "emotion-light",
+      "file": "emotion-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "expressjs-dark",
+      "file": "expressjs-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "expressjs-light",
+      "file": "expressjs-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "fastapi",
+      "file": "fastapi.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "fediverse-dark",
+      "file": "fediverse-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "fediverse-light",
+      "file": "fediverse-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "figma-dark",
+      "file": "figma-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "figma-light",
+      "file": "figma-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "flask-dark",
+      "file": "flask-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "flask-light",
+      "file": "flask-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "flutter-dark",
+      "file": "flutter-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "flutter-light",
+      "file": "flutter-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "forth",
+      "file": "forth.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "fortran",
+      "file": "fortran.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "gamemakerstudio",
+      "file": "gamemakerstudio.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "gatsby",
+      "file": "gatsby.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "gcp-dark",
+      "file": "gcp-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "gcp-light",
+      "file": "gcp-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "gherkin-dark",
+      "file": "gherkin-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "gherkin-light",
+      "file": "gherkin-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "git",
+      "file": "git.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "github-dark",
+      "file": "github-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "github-light",
+      "file": "github-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "githubactions-dark",
+      "file": "githubactions-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "githubactions-light",
+      "file": "githubactions-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "gitlab-dark",
+      "file": "gitlab-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "gitlab-light",
+      "file": "gitlab-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "gmail-dark",
+      "file": "gmail-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "gmail-light",
+      "file": "gmail-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "godot-dark",
+      "file": "godot-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "godot-light",
+      "file": "godot-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "golang",
+      "file": "golang.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "gradle-dark",
+      "file": "gradle-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "gradle-light",
+      "file": "gradle-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "grafana-dark",
+      "file": "grafana-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "grafana-light",
+      "file": "grafana-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "graphql-dark",
+      "file": "graphql-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "graphql-light",
+      "file": "graphql-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "gtk-dark",
+      "file": "gtk-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "gtk-light",
+      "file": "gtk-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "gulp",
+      "file": "gulp.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "haskell-dark",
+      "file": "haskell-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "haskell-light",
+      "file": "haskell-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "haxe-dark",
+      "file": "haxe-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "haxe-light",
+      "file": "haxe-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "haxeflixel-dark",
+      "file": "haxeflixel-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "haxeflixel-light",
+      "file": "haxeflixel-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "heroku",
+      "file": "heroku.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "hibernate-dark",
+      "file": "hibernate-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "hibernate-light",
+      "file": "hibernate-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "html",
+      "file": "html.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "htmx-dark",
+      "file": "htmx-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "htmx-light",
+      "file": "htmx-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "idea-dark",
+      "file": "idea-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "idea-light",
+      "file": "idea-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "illustrator",
+      "file": "illustrator.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "instagram",
+      "file": "instagram.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "ipfs-dark",
+      "file": "ipfs-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "ipfs-light",
+      "file": "ipfs-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "java-dark",
+      "file": "java-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "java-light",
+      "file": "java-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "javascript",
+      "file": "javascript.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "jenkins-dark",
+      "file": "jenkins-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "jenkins-light",
+      "file": "jenkins-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "jest",
+      "file": "jest.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "jquery",
+      "file": "jquery.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "julia-dark",
+      "file": "julia-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "julia-light",
+      "file": "julia-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "kafka",
+      "file": "kafka.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "kali-dark",
+      "file": "kali-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "kali-light",
+      "file": "kali-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "kotlin-dark",
+      "file": "kotlin-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "kotlin-light",
+      "file": "kotlin-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "ktor-dark",
+      "file": "ktor-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "ktor-light",
+      "file": "ktor-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "kubernetes",
+      "file": "kubernetes.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "laravel-dark",
+      "file": "laravel-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "laravel-light",
+      "file": "laravel-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "latex-dark",
+      "file": "latex-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "latex-light",
+      "file": "latex-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "less-dark",
+      "file": "less-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "less-light",
+      "file": "less-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "linkedin",
+      "file": "linkedin.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "linux-dark",
+      "file": "linux-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "linux-light",
+      "file": "linux-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "lit-dark",
+      "file": "lit-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "lit-light",
+      "file": "lit-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "lua-dark",
+      "file": "lua-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "lua-light",
+      "file": "lua-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "markdown-dark",
+      "file": "markdown-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "markdown-light",
+      "file": "markdown-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "mastodon-dark",
+      "file": "mastodon-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "mastodon-light",
+      "file": "mastodon-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "materialui-dark",
+      "file": "materialui-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "materialui-light",
+      "file": "materialui-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "matlab-dark",
+      "file": "matlab-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "matlab-light",
+      "file": "matlab-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "maven-dark",
+      "file": "maven-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "maven-light",
+      "file": "maven-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "mint-dark",
+      "file": "mint-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "mint-light",
+      "file": "mint-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "misskey-dark",
+      "file": "misskey-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "misskey-light",
+      "file": "misskey-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "mongodb",
+      "file": "mongodb.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "mysql-dark",
+      "file": "mysql-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "mysql-light",
+      "file": "mysql-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "neovim-dark",
+      "file": "neovim-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "neovim-light",
+      "file": "neovim-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "nestjs-dark",
+      "file": "nestjs-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "nestjs-light",
+      "file": "nestjs-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "netlify-dark",
+      "file": "netlify-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "netlify-light",
+      "file": "netlify-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "nextjs-dark",
+      "file": "nextjs-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "nextjs-light",
+      "file": "nextjs-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "nginx",
+      "file": "nginx.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "nim-dark",
+      "file": "nim-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "nim-light",
+      "file": "nim-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "nix-dark",
+      "file": "nix-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "nix-light",
+      "file": "nix-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "nodejs-dark",
+      "file": "nodejs-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "nodejs-light",
+      "file": "nodejs-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "notion-dark",
+      "file": "notion-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "notion-light",
+      "file": "notion-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "npm-dark",
+      "file": "npm-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "npm-light",
+      "file": "npm-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "nuxtjs-dark",
+      "file": "nuxtjs-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "nuxtjs-light",
+      "file": "nuxtjs-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "obsidian-dark",
+      "file": "obsidian-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "obsidian-light",
+      "file": "obsidian-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "ocaml",
+      "file": "ocaml.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "octave-dark",
+      "file": "octave-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "octave-light",
+      "file": "octave-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "opencv-dark",
+      "file": "opencv-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "opencv-light",
+      "file": "opencv-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "openshift",
+      "file": "openshift.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "openstack-dark",
+      "file": "openstack-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "openstack-light",
+      "file": "openstack-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "p5js",
+      "file": "p5js.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "perl",
+      "file": "perl.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "photoshop",
+      "file": "photoshop.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "php-dark",
+      "file": "php-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "php-light",
+      "file": "php-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "phpstorm-dark",
+      "file": "phpstorm-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "phpstorm-light",
+      "file": "phpstorm-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "pinia-dark",
+      "file": "pinia-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "pinia-light",
+      "file": "pinia-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "pkl-dark",
+      "file": "pkl-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "pkl-light",
+      "file": "pkl-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "plan9-dark",
+      "file": "plan9-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "plan9-light",
+      "file": "plan9-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "planetscale-dark",
+      "file": "planetscale-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "planetscale-light",
+      "file": "planetscale-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "pnpm-dark",
+      "file": "pnpm-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "pnpm-light",
+      "file": "pnpm-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "postgresql-dark",
+      "file": "postgresql-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "postgresql-light",
+      "file": "postgresql-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "postman",
+      "file": "postman.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "powershell-dark",
+      "file": "powershell-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "powershell-light",
+      "file": "powershell-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "premiere",
+      "file": "premiere.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "prisma",
+      "file": "prisma.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "processing-dark",
+      "file": "processing-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "processing-light",
+      "file": "processing-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "prometheus",
+      "file": "prometheus.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "pug-dark",
+      "file": "pug-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "pug-light",
+      "file": "pug-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "pycharm-dark",
+      "file": "pycharm-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "pycharm-light",
+      "file": "pycharm-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "python-dark",
+      "file": "python-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "python-light",
+      "file": "python-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "pytorch-dark",
+      "file": "pytorch-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "pytorch-light",
+      "file": "pytorch-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "qt-dark",
+      "file": "qt-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "qt-light",
+      "file": "qt-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "r-dark",
+      "file": "r-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "r-light",
+      "file": "r-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "rabbitmq-dark",
+      "file": "rabbitmq-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "rabbitmq-light",
+      "file": "rabbitmq-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "rails",
+      "file": "rails.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "raspberrypi-dark",
+      "file": "raspberrypi-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "raspberrypi-light",
+      "file": "raspberrypi-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "react-dark",
+      "file": "react-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "react-light",
+      "file": "react-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "reactivex-dark",
+      "file": "reactivex-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "reactivex-light",
+      "file": "reactivex-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "redhat-dark",
+      "file": "redhat-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "redhat-light",
+      "file": "redhat-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "redis-dark",
+      "file": "redis-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "redis-light",
+      "file": "redis-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "redux",
+      "file": "redux.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "regex-dark",
+      "file": "regex-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "regex-light",
+      "file": "regex-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "remix-dark",
+      "file": "remix-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "remix-light",
+      "file": "remix-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "replit-dark",
+      "file": "replit-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "replit-light",
+      "file": "replit-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "rider-dark",
+      "file": "rider-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "rider-light",
+      "file": "rider-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "robloxstudio",
+      "file": "robloxstudio.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "rocket",
+      "file": "rocket.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "rollupjs-dark",
+      "file": "rollupjs-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "rollupjs-light",
+      "file": "rollupjs-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "ros-dark",
+      "file": "ros-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "ros-light",
+      "file": "ros-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "ruby",
+      "file": "ruby.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "rust",
+      "file": "rust.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "sass",
+      "file": "sass.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "scala-dark",
+      "file": "scala-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "scala-light",
+      "file": "scala-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "scikitlearn-dark",
+      "file": "scikitlearn-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "scikitlearn-light",
+      "file": "scikitlearn-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "selenium",
+      "file": "selenium.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "sentry",
+      "file": "sentry.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "sequelize-dark",
+      "file": "sequelize-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "sequelize-light",
+      "file": "sequelize-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "sketchup-dark",
+      "file": "sketchup-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "sketchup-light",
+      "file": "sketchup-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "solidity",
+      "file": "solidity.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "solidjs-dark",
+      "file": "solidjs-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "solidjs-light",
+      "file": "solidjs-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "spotify-dark",
+      "file": "spotify-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "spotify-light",
+      "file": "spotify-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "spring-dark",
+      "file": "spring-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "spring-light",
+      "file": "spring-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "sqlite",
+      "file": "sqlite.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "stackoverflow-dark",
+      "file": "stackoverflow-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "stackoverflow-light",
+      "file": "stackoverflow-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "styledcomponents",
+      "file": "styledcomponents.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "sublime-dark",
+      "file": "sublime-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "sublime-light",
+      "file": "sublime-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "supabase-dark",
+      "file": "supabase-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "supabase-light",
+      "file": "supabase-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "svelte",
+      "file": "svelte.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "svg-dark",
+      "file": "svg-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "svg-light",
+      "file": "svg-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "swift",
+      "file": "swift.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "symfony-dark",
+      "file": "symfony-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "symfony-light",
+      "file": "symfony-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "tailwindcss-dark",
+      "file": "tailwindcss-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "tailwindcss-light",
+      "file": "tailwindcss-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "tauri-dark",
+      "file": "tauri-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "tauri-light",
+      "file": "tauri-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "tensorflow-dark",
+      "file": "tensorflow-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "tensorflow-light",
+      "file": "tensorflow-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "terraform-dark",
+      "file": "terraform-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "terraform-light",
+      "file": "terraform-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "threejs-dark",
+      "file": "threejs-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "threejs-light",
+      "file": "threejs-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "twitter",
+      "file": "twitter.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "typescript",
+      "file": "typescript.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "ubuntu-dark",
+      "file": "ubuntu-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "ubuntu-light",
+      "file": "ubuntu-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "unity-dark",
+      "file": "unity-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "unity-light",
+      "file": "unity-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "unrealengine",
+      "file": "unrealengine.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "v-dark",
+      "file": "v-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "v-light",
+      "file": "v-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "vala",
+      "file": "vala.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "vercel-dark",
+      "file": "vercel-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "vercel-light",
+      "file": "vercel-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "verilog",
+      "file": "verilog.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "vim-dark",
+      "file": "vim-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "vim-light",
+      "file": "vim-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "visualstudio-dark",
+      "file": "visualstudio-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "visualstudio-light",
+      "file": "visualstudio-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "vite-dark",
+      "file": "vite-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "vite-light",
+      "file": "vite-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "vitest-dark",
+      "file": "vitest-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "vitest-light",
+      "file": "vitest-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "vscode-dark",
+      "file": "vscode-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "vscode-light",
+      "file": "vscode-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "vscodium-dark",
+      "file": "vscodium-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "vscodium-light",
+      "file": "vscodium-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "vuejs-dark",
+      "file": "vuejs-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "vuejs-light",
+      "file": "vuejs-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "vuetify-dark",
+      "file": "vuetify-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "vuetify-light",
+      "file": "vuetify-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "webassembly",
+      "file": "webassembly.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "webflow",
+      "file": "webflow.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "webpack-dark",
+      "file": "webpack-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "webpack-light",
+      "file": "webpack-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "webstorm-dark",
+      "file": "webstorm-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "webstorm-light",
+      "file": "webstorm-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "windicss-dark",
+      "file": "windicss-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "windicss-light",
+      "file": "windicss-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "windows-dark",
+      "file": "windows-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "windows-light",
+      "file": "windows-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "wordpress",
+      "file": "wordpress.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "workers-dark",
+      "file": "workers-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "workers-light",
+      "file": "workers-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "xd",
+      "file": "xd.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "yarn-dark",
+      "file": "yarn-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "yarn-light",
+      "file": "yarn-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "yew-dark",
+      "file": "yew-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "yew-light",
+      "file": "yew-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "zig-dark",
+      "file": "zig-dark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "zig-light",
+      "file": "zig-light.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    }
+  ],
+  "licenseTitle": "MIT",
+  "height": 24
+}

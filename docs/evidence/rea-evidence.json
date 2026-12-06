@@ -1,0 +1,75 @@
+{
+  "generatedAt": "2026-12-06T13:50:41.896Z",
+  "provider": "REA (rea-playwright-browser-scenario)",
+  "note": "Curated provenance capture. Full DOM bundle intentionally not committed; screenshots are retained.",
+  "captures": [
+    {
+      "evidenceId": "ev_50382dd2896b0aed701c40608e926a73f66241c658e569215fc6264955ca94b8",
+      "url": "https://icon-sets.iconify.design/",
+      "browser": {
+        "cleanup": "terminated-owned-process",
+        "mode": "launch",
+        "process_ownership": "provider-owned",
+        "product": "Chromium",
+        "version": "151.0.7922.34"
+      },
+      "durationMs": 5673,
+      "screenshot": {
+        "file": "iconify-icon-sets.png",
+        "bytes": 90861,
+        "sha256": "74d4074f114769f6bb58fb3ce9d697d9e976305f83f34ce3a22a9a6208a25f48",
+        "mediaType": "image/png"
+      },
+      "dom": {
+        "bytes": 1369763,
+        "sha256": "38366cabfb129de4dd862eca9bd2eb3705e1157967fddd0b1efcc7ae999232cc",
+        "hexAttributes": null
+      },
+      "limitations": [
+        "Event sequence records provider receipt order; simultaneous browser causality is not inferred.",
+        "Network content is retained only when selected; Playwright response-body bytes are API results and are not guaranteed to match wire bytes.",
+        "Request bytes are limited to what Playwright exposes; not_exposed does not establish body absence or multipart file coverage.",
+        "Network content reads settle within 5 seconds each and the observer does not request bodies from unfinished responses.",
+        "Playwright scenario events do not expose request initiator stacks; receipt order does not prove causality.",
+        "Storage values are hashed only after declared-secret redaction.",
+        "Browser host platform and architecture were not observed."
+      ]
+    },
+    {
+      "evidenceId": "ev_f34c01b2569e770a58812bc1e97939d977f89bfe5058e15a05124357b95d53f1",
+      "url": "https://html-color.codes/brown",
+      "browser": {
+        "cleanup": "terminated-owned-process",
+        "mode": "launch",
+        "process_ownership": "provider-owned",
+        "product": "Chromium",
+        "version": "151.0.7922.34"
+      },
+      "durationMs": 7325,
+      "screenshot": {
+        "file": "html-color-brown.png",
+        "bytes": 109443,
+        "sha256": "21a5885034194c39558c1bc9cdf3084c11b5909fc4bfca4e68fcf2145bc4dd7b",
+        "mediaType": "image/png"
+      },
+      "dom": {
+        "bytes": 287694,
+        "sha256": "f05a923b22f98629331b4c4a51ff9bc8693e32549403f3889d3dcc197170a52e",
+        "hexAttributes": {
+          "attributes": 174,
+          "unique": 82
+        }
+      },
+      "limitations": [
+        "Event sequence records provider receipt order; simultaneous browser causality is not inferred.",
+        "Network content is retained only when selected; Playwright response-body bytes are API results and are not guaranteed to match wire bytes.",
+        "Request bytes are limited to what Playwright exposes; not_exposed does not establish body absence or multipart file coverage.",
+        "Network content reads settle within 5 seconds each and the observer does not request bodies from unfinished responses.",
+        "Playwright scenario events do not expose request initiator stacks; receipt order does not prove causality.",
+        "Storage values are hashed only after declared-secret redaction.",
+        "Some network requests had not completed when capture ended; later activity is unknown.",
+        "Browser host platform and architecture were not observed."
+      ]
+    }
+  ]
+}

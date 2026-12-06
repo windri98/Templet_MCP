@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brand Icon Template</title>
+<style>
+  :root {
+    --bg: #f7f5f0;
+    --panel: #ffffff;
+    --line: #e4ded3;
+    --text: #1d1b18;
+    --muted: #726c62;
+    --accent: #b4532a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 15px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  header {
+    position: sticky; top: 0; z-index: 2;
+    display: flex; flex-wrap: wrap; gap: 12px; align-items: center;
+    padding: 16px 24px;
+    background: color-mix(in srgb, var(--bg) 90%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  h1 { margin: 0; font-size: 18px; letter-spacing: -0.02em; }
+  h1 span { color: var(--accent); }
+  .grow { flex: 1; }
+  select, input[type="search"] {
+    padding: 9px 12px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--panel);
+    color: var(--text);
+    font: inherit;
+    outline: none;
+  }
+  input[type="search"] { width: min(300px, 100%); }
+  select:focus, input[type="search"]:focus { border-color: var(--accent); }
+  main { padding: 24px; }
+  .meta { color: var(--muted); font-size: 13px; margin: 0 0 16px; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
+    gap: 10px;
+  }
+  .icon {
+    display: flex; flex-direction: column; align-items: center; gap: 8px;
+    padding: 16px 8px 12px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    cursor: pointer;
+    color: inherit;
+    font: inherit;
+  }
+  .icon:hover { border-color: var(--accent); }
+  .icon:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .icon img { width: 40px; height: 40px; object-fit: contain; }
+  .icon span {
+    max-width: 100%;
+    font-size: 11px;
+    color: var(--muted);
+    text-align: center;
+    overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  }
+  .more {
+    display: block; margin: 20px auto 0;
+    padding: 9px 18px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--panel);
+    color: var(--text);
+    font: inherit;
+    cursor: pointer;
+  }
+  .more:hover { border-color: var(--accent); }
+  .empty { color: var(--muted); padding: 40px 0; }
+  .toast {
+    position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%);
+    background: var(--accent); color: #fff; font-weight: 600;
+    padding: 8px 14px; border-radius: 999px; opacity: 0; pointer-events: none;
+    transition: opacity .15s ease;
+  }
+  .toast.show { opacity: 1; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Brand <span>Icons</span></h1>
+  <div class="grow"></div>
+  <select id="pack" aria-label="Icon pack"></select>
+  <input id="search" type="search" placeholder="Search icon name…" autocomplete="off">
+</header>
+<main>
+  <p class="meta" id="meta">Loading…</p>
+  <div class="grid" id="grid"></div>
+  <button class="more" id="more" type="button" hidden>Load more</button>
+</main>
+<div class="toast" id="toast">Copied</div>
+
+<script>
+const PAGE = 240;
+const state = { packs: [], prefix: "simple-icons", index: null, shown: 0, query: "" };
+const grid = document.getElementById("grid");
+const metaEl = document.getElementById("meta");
+const packEl = document.getElementById("pack");
+const moreEl = document.getElementById("more");
+const toast = document.getElementById("toast");
+
+function copy(value) {
+  navigator.clipboard?.writeText(value).then(() => {
+    toast.textContent = `Copied ${value}`;
+    toast.classList.add("show");
+    setTimeout(() => toast.classList.remove("show"), 1200);
+  });
+}
+
+function filtered() {
+  const needle = state.query.trim().toLowerCase();
+  const icons = state.index?.icons || [];
+  return needle ? icons.filter((icon) => icon.name.includes(needle)) : icons;
+}
+
+function render(reset) {
+  if (!state.index) return;
+  if (reset) {
+    grid.innerHTML = "";
+    state.shown = 0;
+  }
+  const list = filtered();
+  const slice = list.slice(state.shown, state.shown + PAGE);
+
+  const fragment = document.createDocumentFragment();
+  for (const icon of slice) {
+    const button = document.createElement("button");
+    button.className = "icon";
+    button.type = "button";
+    button.title = `${state.prefix}/${icon.name} — click to copy name`;
+    const img = document.createElement("img");
+    img.loading = "lazy";
+    img.src = `../icons/${state.prefix}/${icon.file}`;
+    img.alt = icon.name;
+    const label = document.createElement("span");
+    label.textContent = icon.name;
+    button.append(img, label);
+    button.addEventListener("click", () => copy(icon.name));
+    fragment.appendChild(button);
+  }
+  if (!list.length) {
+    const empty = document.createElement("p");
+    empty.className = "empty";
+    empty.textContent = "No icons matched.";
+    fragment.appendChild(empty);
+  }
+  grid.appendChild(fragment);
+  state.shown += slice.length;
+
+  metaEl.textContent = `${state.index.label} — ${list.length} icon(s)${state.query ? ` for “${state.query}”` : ""} · ${state.index.license || "see licence"} · source iconify.design`;
+  moreEl.hidden = state.shown >= list.length;
+}
+
+async function loadPack(prefix) {
+  state.prefix = prefix;
+  state.query = "";
+  document.getElementById("search").value = "";
+  metaEl.textContent = "Loading…";
+  const res = await fetch(`../data/brands/${prefix}/index.json`);
+  state.index = await res.json();
+  render(true);
+}
+
+fetch("../data/brands/index.json")
+  .then((res) => res.json())
+  .then((data) => {
+    state.packs = data.packs;
+    for (const pack of data.packs) {
+      const option = document.createElement("option");
+      option.value = pack.prefix;
+      option.textContent = `${pack.label} (${pack.total})`;
+      packEl.appendChild(option);
+    }
+    packEl.value = state.prefix;
+    packEl.addEventListener("change", () => loadPack(packEl.value));
+    return loadPack(state.prefix);
+  })
+  .catch(() => {
+    metaEl.textContent = "Could not load data. Serve this folder over HTTP (python3 -m http.server) instead of opening the file directly.";
+  });
+
+document.getElementById("search").addEventListener("input", (event) => {
+  state.query = event.target.value;
+  render(true);
+});
+
+moreEl.addEventListener("click", () => render(false));
+</script>
+</body>
+</html>

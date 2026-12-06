@@ -1,0 +1,15 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "templet-color": {
+      "type": "local",
+      "command": ["node", "/opt/Templet_MCP/packages/color-mcp/src/server.js"],
+      "enabled": true
+    },
+    "templet-icon": {
+      "type": "local",
+      "command": ["node", "/opt/Templet_MCP/packages/icon-mcp/src/server.js"],
+      "enabled": true
+    }
+  }
+}

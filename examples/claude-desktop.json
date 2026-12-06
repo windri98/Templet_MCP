@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "templet-color": {
+      "command": "node",
+      "args": ["/opt/Templet_MCP/packages/color-mcp/src/server.js"]
+    },
+    "templet-icon": {
+      "command": "node",
+      "args": ["/opt/Templet_MCP/packages/icon-mcp/src/server.js"]
+    }
+  }
+}

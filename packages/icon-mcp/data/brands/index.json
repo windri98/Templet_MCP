@@ -1,0 +1,80 @@
+{
+  "source": "https://api.iconify.design",
+  "fetchedAt": "2026-12-06T13:51:06.875Z",
+  "packCount": 6,
+  "iconCount": 8496,
+  "packs": [
+    {
+      "prefix": "simple-icons",
+      "label": "Simple Icons",
+      "role": "brand",
+      "total": 3476,
+      "license": "CC0-1.0",
+      "licenseTitle": "CC0 1.0",
+      "licenseUrl": "https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md",
+      "author": "Simple Icons Collaborators",
+      "authorUrl": "https://github.com/simple-icons/simple-icons",
+      "category": "Logos"
+    },
+    {
+      "prefix": "logos",
+      "label": "SVG Logos",
+      "role": "brand",
+      "total": 2093,
+      "license": "CC0-1.0",
+      "licenseTitle": "CC0",
+      "licenseUrl": "https://raw.githubusercontent.com/gilbarbara/logos/master/LICENSE.txt",
+      "author": "Gil Barbara",
+      "authorUrl": "https://github.com/gilbarbara/logos",
+      "category": "Logos"
+    },
+    {
+      "prefix": "cib",
+      "label": "CoreUI Brands",
+      "role": "brand",
+      "total": 830,
+      "license": "CC0-1.0",
+      "licenseTitle": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "creativeLabs Łukasz Holeczek",
+      "authorUrl": "https://github.com/coreui/coreui-icons",
+      "category": "Logos"
+    },
+    {
+      "prefix": "skill-icons",
+      "label": "Skill Icons",
+      "role": "brand",
+      "total": 400,
+      "license": "MIT",
+      "licenseTitle": "MIT",
+      "licenseUrl": "https://github.com/tandpfun/skill-icons/blob/main/LICENSE",
+      "author": "tandpfun",
+      "authorUrl": "https://github.com/tandpfun/skill-icons",
+      "category": "Programming"
+    },
+    {
+      "prefix": "devicon",
+      "label": "Devicon",
+      "role": "brand",
+      "total": 1202,
+      "license": "MIT",
+      "licenseTitle": "MIT",
+      "licenseUrl": "https://github.com/devicons/devicon/blob/master/LICENSE",
+      "author": "konpa",
+      "authorUrl": "https://github.com/devicons/devicon/tree/master",
+      "category": "Programming"
+    },
+    {
+      "prefix": "fa6-brands",
+      "label": "Font Awesome 6 Brands",
+      "role": "brand",
+      "total": 495,
+      "license": "CC-BY-4.0",
+      "licenseTitle": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Dave Gandy",
+      "authorUrl": "https://github.com/FortAwesome/Font-Awesome",
+      "category": "Archive / Unmaintained"
+    }
+  ]
+}

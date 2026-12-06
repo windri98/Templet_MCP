@@ -1,0 +1,5827 @@
+{
+  "prefix": "cib",
+  "label": "CoreUI Brands",
+  "role": "brand",
+  "total": 830,
+  "source": "https://api.iconify.design/cib",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "author": "creativeLabs Łukasz Holeczek",
+  "authorUrl": "https://github.com/coreui/coreui-icons",
+  "category": "Logos",
+  "palette": false,
+  "icons": [
+    {
+      "name": "500px",
+      "file": "500px.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "500px-5",
+      "file": "500px-5.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "about-me",
+      "file": "about-me.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "abstract",
+      "file": "abstract.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "acm",
+      "file": "acm.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "addthis",
+      "file": "addthis.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "adguard",
+      "file": "adguard.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "adobe",
+      "file": "adobe.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "adobe-acrobat-reader",
+      "file": "adobe-acrobat-reader.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "adobe-after-effects",
+      "file": "adobe-after-effects.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "adobe-audition",
+      "file": "adobe-audition.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "adobe-creative-cloud",
+      "file": "adobe-creative-cloud.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "adobe-dreamweaver",
+      "file": "adobe-dreamweaver.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "adobe-illustrator",
+      "file": "adobe-illustrator.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "adobe-indesign",
+      "file": "adobe-indesign.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "adobe-lightroom",
+      "file": "adobe-lightroom.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "adobe-lightroom-classic",
+      "file": "adobe-lightroom-classic.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "adobe-photoshop",
+      "file": "adobe-photoshop.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "adobe-premiere",
+      "file": "adobe-premiere.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "adobe-typekit",
+      "file": "adobe-typekit.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "adobe-xd",
+      "file": "adobe-xd.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "airbnb",
+      "file": "airbnb.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "algolia",
+      "file": "algolia.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "alipay",
+      "file": "alipay.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "allocine",
+      "file": "allocine.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "amazon",
+      "file": "amazon.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "amazon-aws",
+      "file": "amazon-aws.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "amazon-pay",
+      "file": "amazon-pay.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "amd",
+      "file": "amd.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "american-express",
+      "file": "american-express.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "anaconda",
+      "file": "anaconda.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "analogue",
+      "file": "analogue.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "android",
+      "file": "android.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "android-alt",
+      "file": "android-alt.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "angellist",
+      "file": "angellist.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "angular",
+      "file": "angular.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "angular-universal",
+      "file": "angular-universal.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "ansible",
+      "file": "ansible.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "apache",
+      "file": "apache.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "apache-airflow",
+      "file": "apache-airflow.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "apache-flink",
+      "file": "apache-flink.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "apache-spark",
+      "file": "apache-spark.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "app-store",
+      "file": "app-store.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "app-store-ios",
+      "file": "app-store-ios.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "apple",
+      "file": "apple.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "apple-music",
+      "file": "apple-music.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "apple-pay",
+      "file": "apple-pay.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "apple-podcasts",
+      "file": "apple-podcasts.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "appveyor",
+      "file": "appveyor.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "aral",
+      "file": "aral.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "arch-linux",
+      "file": "arch-linux.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "archive-of-our-own",
+      "file": "archive-of-our-own.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "arduino",
+      "file": "arduino.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "artstation",
+      "file": "artstation.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "arxiv",
+      "file": "arxiv.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "asana",
+      "file": "asana.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "at-and-t",
+      "file": "at-and-t.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "atlassian",
+      "file": "atlassian.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "atom",
+      "file": "atom.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "audible",
+      "file": "audible.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "aurelia",
+      "file": "aurelia.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "auth0",
+      "file": "auth0.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "automatic",
+      "file": "automatic.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "autotask",
+      "file": "autotask.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "aventrix",
+      "file": "aventrix.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "azure-artifacts",
+      "file": "azure-artifacts.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "azure-devops",
+      "file": "azure-devops.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "azure-pipelines",
+      "file": "azure-pipelines.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "babel",
+      "file": "babel.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "baidu",
+      "file": "baidu.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "bamboo",
+      "file": "bamboo.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "bancontact",
+      "file": "bancontact.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "bandcamp",
+      "file": "bandcamp.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "basecamp",
+      "file": "basecamp.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "bathasu",
+      "file": "bathasu.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "behance",
+      "file": "behance.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "big-cartel",
+      "file": "big-cartel.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "bing",
+      "file": "bing.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "bit",
+      "file": "bit.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "bitbucket",
+      "file": "bitbucket.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "bitcoin",
+      "file": "bitcoin.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "bitdefender",
+      "file": "bitdefender.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "bitly",
+      "file": "bitly.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "blackberry",
+      "file": "blackberry.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "blender",
+      "file": "blender.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "blogger",
+      "file": "blogger.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "blogger-b",
+      "file": "blogger-b.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "bluetooth",
+      "file": "bluetooth.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "bluetooth-b",
+      "file": "bluetooth-b.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "boeing",
+      "file": "boeing.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "boost",
+      "file": "boost.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "bootstrap",
+      "file": "bootstrap.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "bower",
+      "file": "bower.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "brand-ai",
+      "file": "brand-ai.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "brave",
+      "file": "brave.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "btc",
+      "file": "btc.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "buddy",
+      "file": "buddy.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "buffer",
+      "file": "buffer.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "buy-me-a-coffee",
+      "file": "buy-me-a-coffee.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "buysellads",
+      "file": "buysellads.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "buzzfeed",
+      "file": "buzzfeed.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "c",
+      "file": "c.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "cakephp",
+      "file": "cakephp.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "campaign-monitor",
+      "file": "campaign-monitor.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "canva",
+      "file": "canva.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "cashapp",
+      "file": "cashapp.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "cassandra",
+      "file": "cassandra.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "castro",
+      "file": "castro.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "cc-amazon-pay",
+      "file": "cc-amazon-pay.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "cc-amex",
+      "file": "cc-amex.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "cc-apple-pay",
+      "file": "cc-apple-pay.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "cc-diners-club",
+      "file": "cc-diners-club.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "cc-discover",
+      "file": "cc-discover.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "cc-jcb",
+      "file": "cc-jcb.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "cc-mastercard",
+      "file": "cc-mastercard.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "cc-paypal",
+      "file": "cc-paypal.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "cc-stripe",
+      "file": "cc-stripe.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "cc-visa",
+      "file": "cc-visa.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "centos",
+      "file": "centos.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "cevo",
+      "file": "cevo.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "chase",
+      "file": "chase.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "chef",
+      "file": "chef.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "chromecast",
+      "file": "chromecast.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "circle",
+      "file": "circle.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "circleci",
+      "file": "circleci.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "cirrusci",
+      "file": "cirrusci.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "cisco",
+      "file": "cisco.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "civicrm",
+      "file": "civicrm.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "clockify",
+      "file": "clockify.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "clojure",
+      "file": "clojure.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "cloudbees",
+      "file": "cloudbees.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "cloudflare",
+      "file": "cloudflare.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "cmake",
+      "file": "cmake.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "co-op",
+      "file": "co-op.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "codacy",
+      "file": "codacy.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "code-climate",
+      "file": "code-climate.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "codecademy",
+      "file": "codecademy.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "codecov",
+      "file": "codecov.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "codeigniter",
+      "file": "codeigniter.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "codepen",
+      "file": "codepen.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "coderwall",
+      "file": "coderwall.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "codesandbox",
+      "file": "codesandbox.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "codeship",
+      "file": "codeship.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "codewars",
+      "file": "codewars.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "codio",
+      "file": "codio.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "coffeescript",
+      "file": "coffeescript.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "common-workflow-language",
+      "file": "common-workflow-language.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "composer",
+      "file": "composer.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "conda-forge",
+      "file": "conda-forge.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "conekta",
+      "file": "conekta.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "confluence",
+      "file": "confluence.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "coreui",
+      "file": "coreui.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "coreui-c",
+      "file": "coreui-c.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "coursera",
+      "file": "coursera.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "coveralls",
+      "file": "coveralls.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "cpanel",
+      "file": "cpanel.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "cplusplus",
+      "file": "cplusplus.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "creative-commons",
+      "file": "creative-commons.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "creative-commons-by",
+      "file": "creative-commons-by.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "creative-commons-nc",
+      "file": "creative-commons-nc.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "creative-commons-nc-eu",
+      "file": "creative-commons-nc-eu.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "creative-commons-nc-jp",
+      "file": "creative-commons-nc-jp.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "creative-commons-nd",
+      "file": "creative-commons-nd.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "creative-commons-pd",
+      "file": "creative-commons-pd.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "creative-commons-pd-alt",
+      "file": "creative-commons-pd-alt.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "creative-commons-remix",
+      "file": "creative-commons-remix.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "creative-commons-sa",
+      "file": "creative-commons-sa.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "creative-commons-sampling",
+      "file": "creative-commons-sampling.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "creative-commons-sampling-plus",
+      "file": "creative-commons-sampling-plus.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "creative-commons-share",
+      "file": "creative-commons-share.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "creative-commons-zero",
+      "file": "creative-commons-zero.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "crunchbase",
+      "file": "crunchbase.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "crunchyroll",
+      "file": "crunchyroll.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "css3",
+      "file": "css3.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "css3-shiled",
+      "file": "css3-shiled.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "csswizardry",
+      "file": "csswizardry.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "d3-js",
+      "file": "d3-js.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "dailymotion",
+      "file": "dailymotion.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "dashlane",
+      "file": "dashlane.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "dazn",
+      "file": "dazn.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "dblp",
+      "file": "dblp.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "debian",
+      "file": "debian.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "deepin",
+      "file": "deepin.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "deezer",
+      "file": "deezer.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "delicious",
+      "file": "delicious.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "dell",
+      "file": "dell.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "deno",
+      "file": "deno.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "dependabot",
+      "file": "dependabot.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "designer-news",
+      "file": "designer-news.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "dev-to",
+      "file": "dev-to.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "deviantart",
+      "file": "deviantart.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "devrant",
+      "file": "devrant.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "diaspora",
+      "file": "diaspora.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "digg",
+      "file": "digg.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "digital-ocean",
+      "file": "digital-ocean.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "discord",
+      "file": "discord.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "discourse",
+      "file": "discourse.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "discover",
+      "file": "discover.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "disqus",
+      "file": "disqus.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "disroot",
+      "file": "disroot.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "django",
+      "file": "django.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "docker",
+      "file": "docker.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "docusign",
+      "file": "docusign.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "dot-net",
+      "file": "dot-net.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "draugiem-lv",
+      "file": "draugiem-lv.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "dribbble",
+      "file": "dribbble.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "drone",
+      "file": "drone.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "dropbox",
+      "file": "dropbox.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "drupal",
+      "file": "drupal.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "dtube",
+      "file": "dtube.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "duckduckgo",
+      "file": "duckduckgo.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "dynatrace",
+      "file": "dynatrace.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "ebay",
+      "file": "ebay.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "eclipseide",
+      "file": "eclipseide.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "elastic",
+      "file": "elastic.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "elastic-cloud",
+      "file": "elastic-cloud.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "elastic-search",
+      "file": "elastic-search.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "elastic-stack",
+      "file": "elastic-stack.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "electron",
+      "file": "electron.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "elementary",
+      "file": "elementary.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "eleventy",
+      "file": "eleventy.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "ello",
+      "file": "ello.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "elsevier",
+      "file": "elsevier.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "emlakjet",
+      "file": "emlakjet.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "empirekred",
+      "file": "empirekred.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "envato",
+      "file": "envato.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "epic-games",
+      "file": "epic-games.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "epson",
+      "file": "epson.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "esea",
+      "file": "esea.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "eslint",
+      "file": "eslint.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "ethereum",
+      "file": "ethereum.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "etsy",
+      "file": "etsy.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "event-store",
+      "file": "event-store.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "eventbrite",
+      "file": "eventbrite.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "evernote",
+      "file": "evernote.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "everplaces",
+      "file": "everplaces.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "evry",
+      "file": "evry.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "exercism",
+      "file": "exercism.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "experts-exchange",
+      "file": "experts-exchange.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "expo",
+      "file": "expo.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "eyeem",
+      "file": "eyeem.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "f-secure",
+      "file": "f-secure.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "facebook",
+      "file": "facebook.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "facebook-f",
+      "file": "facebook-f.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "faceit",
+      "file": "faceit.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "fandango",
+      "file": "fandango.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "favro",
+      "file": "favro.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "feathub",
+      "file": "feathub.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "fedex",
+      "file": "fedex.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "fedora",
+      "file": "fedora.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "feedly",
+      "file": "feedly.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "fido-alliance",
+      "file": "fido-alliance.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "figma",
+      "file": "figma.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "filezilla",
+      "file": "filezilla.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "firebase",
+      "file": "firebase.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "fitbit",
+      "file": "fitbit.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "flask",
+      "file": "flask.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "flattr",
+      "file": "flattr.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "flickr",
+      "file": "flickr.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "flipboard",
+      "file": "flipboard.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "flutter",
+      "file": "flutter.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "fnac",
+      "file": "fnac.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "foursquare",
+      "file": "foursquare.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "framer",
+      "file": "framer.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "freebsd",
+      "file": "freebsd.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "freecodecamp",
+      "file": "freecodecamp.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "fur-affinity",
+      "file": "fur-affinity.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "furry-network",
+      "file": "furry-network.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "garmin",
+      "file": "garmin.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "gatsby",
+      "file": "gatsby.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "gauges",
+      "file": "gauges.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "genius",
+      "file": "genius.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "gentoo",
+      "file": "gentoo.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "geocaching",
+      "file": "geocaching.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "gerrit",
+      "file": "gerrit.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "gg",
+      "file": "gg.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "ghost",
+      "file": "ghost.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "gimp",
+      "file": "gimp.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "git",
+      "file": "git.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "gitea",
+      "file": "gitea.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "github",
+      "file": "github.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "gitkraken",
+      "file": "gitkraken.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "gitlab",
+      "file": "gitlab.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "gitpod",
+      "file": "gitpod.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "gitter",
+      "file": "gitter.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "glassdoor",
+      "file": "glassdoor.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "glitch",
+      "file": "glitch.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "gmail",
+      "file": "gmail.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "gnu",
+      "file": "gnu.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "gnu-privacy-guard",
+      "file": "gnu-privacy-guard.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "gnu-social",
+      "file": "gnu-social.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "go",
+      "file": "go.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "godot-engine",
+      "file": "godot-engine.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "gog-com",
+      "file": "gog-com.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "goldenline",
+      "file": "goldenline.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "goodreads",
+      "file": "goodreads.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "google",
+      "file": "google.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "google-ads",
+      "file": "google-ads.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "google-allo",
+      "file": "google-allo.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "google-analytics",
+      "file": "google-analytics.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "google-chrome",
+      "file": "google-chrome.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "google-cloud",
+      "file": "google-cloud.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "google-keep",
+      "file": "google-keep.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "google-pay",
+      "file": "google-pay.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "google-play",
+      "file": "google-play.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "google-podcasts",
+      "file": "google-podcasts.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "googles-cholar",
+      "file": "googles-cholar.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "gov-uk",
+      "file": "gov-uk.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "gradle",
+      "file": "gradle.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "grafana",
+      "file": "grafana.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "graphcool",
+      "file": "graphcool.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "graphql",
+      "file": "graphql.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "grav",
+      "file": "grav.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "gravatar",
+      "file": "gravatar.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "greenkeeper",
+      "file": "greenkeeper.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "greensock",
+      "file": "greensock.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "groovy",
+      "file": "groovy.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "groupon",
+      "file": "groupon.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "grunt",
+      "file": "grunt.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "gulp",
+      "file": "gulp.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "gumroad",
+      "file": "gumroad.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "gumtree",
+      "file": "gumtree.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "habr",
+      "file": "habr.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "hackaday",
+      "file": "hackaday.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "hackerearth",
+      "file": "hackerearth.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "hackerone",
+      "file": "hackerone.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "hackerrank",
+      "file": "hackerrank.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "hackhands",
+      "file": "hackhands.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "hackster",
+      "file": "hackster.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "happycow",
+      "file": "happycow.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "hashnode",
+      "file": "hashnode.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "haskell",
+      "file": "haskell.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "hatena-bookmark",
+      "file": "hatena-bookmark.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "haxe",
+      "file": "haxe.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "helm",
+      "file": "helm.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "here",
+      "file": "here.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "heroku",
+      "file": "heroku.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "hexo",
+      "file": "hexo.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "highly",
+      "file": "highly.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "hipchat",
+      "file": "hipchat.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "hitachi",
+      "file": "hitachi.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "hockeyapp",
+      "file": "hockeyapp.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "homify",
+      "file": "homify.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "hootsuite",
+      "file": "hootsuite.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "hotjar",
+      "file": "hotjar.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "houzz",
+      "file": "houzz.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "hp",
+      "file": "hp.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "html5",
+      "file": "html5.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "html5-shield",
+      "file": "html5-shield.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "htmlacademy",
+      "file": "htmlacademy.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "huawei",
+      "file": "huawei.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "hubspot",
+      "file": "hubspot.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "hulu",
+      "file": "hulu.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "humble-bundle",
+      "file": "humble-bundle.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "iata",
+      "file": "iata.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "ibm",
+      "file": "ibm.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "icloud",
+      "file": "icloud.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "iconjar",
+      "file": "iconjar.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "icq",
+      "file": "icq.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "ideal",
+      "file": "ideal.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "ifixit",
+      "file": "ifixit.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "imdb",
+      "file": "imdb.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "indeed",
+      "file": "indeed.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "inkscape",
+      "file": "inkscape.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "instacart",
+      "file": "instacart.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "instagram",
+      "file": "instagram.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "instapaper",
+      "file": "instapaper.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "intel",
+      "file": "intel.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "intellijidea",
+      "file": "intellijidea.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "intercom",
+      "file": "intercom.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "internet-explorer",
+      "file": "internet-explorer.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "invision",
+      "file": "invision.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "ionic",
+      "file": "ionic.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "issuu",
+      "file": "issuu.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "itch-io",
+      "file": "itch-io.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "jabber",
+      "file": "jabber.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "java",
+      "file": "java.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "javascript",
+      "file": "javascript.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "jekyll",
+      "file": "jekyll.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "jenkins",
+      "file": "jenkins.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "jest",
+      "file": "jest.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "jet",
+      "file": "jet.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "jetbrains",
+      "file": "jetbrains.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "jira",
+      "file": "jira.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "joomla",
+      "file": "joomla.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "jquery",
+      "file": "jquery.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "js",
+      "file": "js.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "jsdelivr",
+      "file": "jsdelivr.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "jsfiddle",
+      "file": "jsfiddle.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "json",
+      "file": "json.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "jupyter",
+      "file": "jupyter.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "justgiving",
+      "file": "justgiving.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "kaggle",
+      "file": "kaggle.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "kaios",
+      "file": "kaios.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "kaspersky",
+      "file": "kaspersky.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "kentico",
+      "file": "kentico.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "keras",
+      "file": "keras.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "keybase",
+      "file": "keybase.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "keycdn",
+      "file": "keycdn.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "khan-academy",
+      "file": "khan-academy.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "kibana",
+      "file": "kibana.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "kickstarter",
+      "file": "kickstarter.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "kik",
+      "file": "kik.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "kirby",
+      "file": "kirby.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "klout",
+      "file": "klout.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "known",
+      "file": "known.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "ko-fi",
+      "file": "ko-fi.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "kodi",
+      "file": "kodi.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "koding",
+      "file": "koding.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "kotlin",
+      "file": "kotlin.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "krita",
+      "file": "krita.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "kubernetes",
+      "file": "kubernetes.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "lanyrd",
+      "file": "lanyrd.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "laravel",
+      "file": "laravel.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "laravel-horizon",
+      "file": "laravel-horizon.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "laravel-nova",
+      "file": "laravel-nova.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "last-fm",
+      "file": "last-fm.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "latex",
+      "file": "latex.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "launchpad",
+      "file": "launchpad.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "leetcode",
+      "file": "leetcode.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "lenovo",
+      "file": "lenovo.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "less",
+      "file": "less.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "lets-encrypt",
+      "file": "lets-encrypt.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "letterboxd",
+      "file": "letterboxd.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "lgtm",
+      "file": "lgtm.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "liberapay",
+      "file": "liberapay.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "librarything",
+      "file": "librarything.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "libreoffice",
+      "file": "libreoffice.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "line",
+      "file": "line.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "linkedin",
+      "file": "linkedin.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "linkedin-in",
+      "file": "linkedin-in.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "linux",
+      "file": "linux.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "linux-foundation",
+      "file": "linux-foundation.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "linux-mint",
+      "file": "linux-mint.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "livejournal",
+      "file": "livejournal.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "livestream",
+      "file": "livestream.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "logstash",
+      "file": "logstash.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "lua",
+      "file": "lua.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "lumen",
+      "file": "lumen.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "lyft",
+      "file": "lyft.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "macys",
+      "file": "macys.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "magento",
+      "file": "magento.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "magisk",
+      "file": "magisk.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "mail-ru",
+      "file": "mail-ru.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "mailchimp",
+      "file": "mailchimp.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "makerbot",
+      "file": "makerbot.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "manjaro",
+      "file": "manjaro.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "markdown",
+      "file": "markdown.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "marketo",
+      "file": "marketo.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "mastercard",
+      "file": "mastercard.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "mastodon",
+      "file": "mastodon.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "material-design",
+      "file": "material-design.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "mathworks",
+      "file": "mathworks.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "matrix",
+      "file": "matrix.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "mattermost",
+      "file": "mattermost.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "matternet",
+      "file": "matternet.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "maxcdn",
+      "file": "maxcdn.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "mcafee",
+      "file": "mcafee.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "media-temple",
+      "file": "media-temple.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "mediafire",
+      "file": "mediafire.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "medium",
+      "file": "medium.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "medium-m",
+      "file": "medium-m.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "meetup",
+      "file": "meetup.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "mega",
+      "file": "mega.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "mendeley",
+      "file": "mendeley.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "messenger",
+      "file": "messenger.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "meteor",
+      "file": "meteor.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "micro-blog",
+      "file": "micro-blog.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "microgenetics",
+      "file": "microgenetics.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "microsoft",
+      "file": "microsoft.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "microsoft-edge",
+      "file": "microsoft-edge.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "minetest",
+      "file": "minetest.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "minutemailer",
+      "file": "minutemailer.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "mix",
+      "file": "mix.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "mixcloud",
+      "file": "mixcloud.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "mixer",
+      "file": "mixer.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "mojang",
+      "file": "mojang.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "monero",
+      "file": "monero.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "mongodb",
+      "file": "mongodb.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "monkeytie",
+      "file": "monkeytie.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "monogram",
+      "file": "monogram.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "monzo",
+      "file": "monzo.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "moo",
+      "file": "moo.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "mozilla",
+      "file": "mozilla.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "mozilla-firefox",
+      "file": "mozilla-firefox.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "musescore",
+      "file": "musescore.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "mxlinux",
+      "file": "mxlinux.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "myspace",
+      "file": "myspace.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "mysql",
+      "file": "mysql.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "nativescript",
+      "file": "nativescript.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "nec",
+      "file": "nec.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "neo4j",
+      "file": "neo4j.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "netflix",
+      "file": "netflix.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "netlify",
+      "file": "netlify.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "next-js",
+      "file": "next-js.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "nextcloud",
+      "file": "nextcloud.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "nextdoor",
+      "file": "nextdoor.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "nginx",
+      "file": "nginx.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "nim",
+      "file": "nim.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "nintendo",
+      "file": "nintendo.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "nintendo-3ds",
+      "file": "nintendo-3ds.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "nintendo-gamecube",
+      "file": "nintendo-gamecube.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "nintendo-switch",
+      "file": "nintendo-switch.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "node-js",
+      "file": "node-js.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "node-red",
+      "file": "node-red.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "nodemon",
+      "file": "nodemon.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "nokia",
+      "file": "nokia.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "notion",
+      "file": "notion.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "npm",
+      "file": "npm.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "nucleo",
+      "file": "nucleo.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "nuget",
+      "file": "nuget.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "nuxt-js",
+      "file": "nuxt-js.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "nvidia",
+      "file": "nvidia.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "ocaml",
+      "file": "ocaml.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "octave",
+      "file": "octave.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "octopus-deploy",
+      "file": "octopus-deploy.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "oculus",
+      "file": "oculus.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "odnoklassniki",
+      "file": "odnoklassniki.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "open-access",
+      "file": "open-access.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "open-collective",
+      "file": "open-collective.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "open-id",
+      "file": "open-id.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "open-source-initiative",
+      "file": "open-source-initiative.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "openstreetmap",
+      "file": "openstreetmap.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "opensuse",
+      "file": "opensuse.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "openvpn",
+      "file": "openvpn.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "opera",
+      "file": "opera.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "opsgenie",
+      "file": "opsgenie.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "oracle",
+      "file": "oracle.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "oracle-netsuite",
+      "file": "oracle-netsuite.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "orcid",
+      "file": "orcid.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "origin",
+      "file": "origin.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "osi",
+      "file": "osi.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "osmc",
+      "file": "osmc.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "overcast",
+      "file": "overcast.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "overleaf",
+      "file": "overleaf.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "ovh",
+      "file": "ovh.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "pagekit",
+      "file": "pagekit.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "palantir",
+      "file": "palantir.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "pandora",
+      "file": "pandora.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "pantheon",
+      "file": "pantheon.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "patreon",
+      "file": "patreon.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "paypal",
+      "file": "paypal.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "periscope",
+      "file": "periscope.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "php",
+      "file": "php.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "picarto-tv",
+      "file": "picarto-tv.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "pinboard",
+      "file": "pinboard.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "pingdom",
+      "file": "pingdom.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "pingup",
+      "file": "pingup.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "pinterest",
+      "file": "pinterest.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "pinterest-p",
+      "file": "pinterest-p.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "pivotaltracker",
+      "file": "pivotaltracker.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "plangrid",
+      "file": "plangrid.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "player-me",
+      "file": "player-me.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "playerfm",
+      "file": "playerfm.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "playstation",
+      "file": "playstation.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "playstation3",
+      "file": "playstation3.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "playstation4",
+      "file": "playstation4.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "plesk",
+      "file": "plesk.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "plex",
+      "file": "plex.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "pluralsight",
+      "file": "pluralsight.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "plurk",
+      "file": "plurk.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "pocket",
+      "file": "pocket.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "postgresql",
+      "file": "postgresql.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "postman",
+      "file": "postman.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "postwoman",
+      "file": "postwoman.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "powershell",
+      "file": "powershell.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "prettier",
+      "file": "prettier.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "prismic",
+      "file": "prismic.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "probot",
+      "file": "probot.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "processwire",
+      "file": "processwire.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "product-hunt",
+      "file": "product-hunt.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "proto-io",
+      "file": "proto-io.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "protonmail",
+      "file": "protonmail.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "proxmox",
+      "file": "proxmox.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "pypi",
+      "file": "pypi.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "python",
+      "file": "python.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "pytorch",
+      "file": "pytorch.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "qgis",
+      "file": "qgis.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "qiita",
+      "file": "qiita.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "qq",
+      "file": "qq.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "qualcomm",
+      "file": "qualcomm.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "quantcast",
+      "file": "quantcast.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "quantopian",
+      "file": "quantopian.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "quarkus",
+      "file": "quarkus.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "quora",
+      "file": "quora.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "qwiklabs",
+      "file": "qwiklabs.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "qzone",
+      "file": "qzone.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "r",
+      "file": "r.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "radiopublic",
+      "file": "radiopublic.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "rails",
+      "file": "rails.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "raspberry-pi",
+      "file": "raspberry-pi.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "react",
+      "file": "react.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "read-the-docs",
+      "file": "read-the-docs.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "readme",
+      "file": "readme.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "realm",
+      "file": "realm.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "reason",
+      "file": "reason.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "redbubble",
+      "file": "redbubble.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "reddit",
+      "file": "reddit.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "reddit-alt",
+      "file": "reddit-alt.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "redhat",
+      "file": "redhat.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "redis",
+      "file": "redis.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "redux",
+      "file": "redux.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "renren",
+      "file": "renren.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "reverbnation",
+      "file": "reverbnation.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "riot",
+      "file": "riot.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "ripple",
+      "file": "ripple.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "riseup",
+      "file": "riseup.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "rollup-js",
+      "file": "rollup-js.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "roots",
+      "file": "roots.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "roundcube",
+      "file": "roundcube.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "rss",
+      "file": "rss.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "rstudio",
+      "file": "rstudio.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "ruby",
+      "file": "ruby.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "rubygems",
+      "file": "rubygems.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "runkeeper",
+      "file": "runkeeper.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "rust",
+      "file": "rust.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "safari",
+      "file": "safari.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "sahibinden",
+      "file": "sahibinden.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "salesforce",
+      "file": "salesforce.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "saltstack",
+      "file": "saltstack.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "samsung",
+      "file": "samsung.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "samsung-pay",
+      "file": "samsung-pay.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "sap",
+      "file": "sap.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "sass",
+      "file": "sass.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "sass-alt",
+      "file": "sass-alt.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "saucelabs",
+      "file": "saucelabs.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "scala",
+      "file": "scala.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "scaleway",
+      "file": "scaleway.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "scribd",
+      "file": "scribd.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "scrutinizerci",
+      "file": "scrutinizerci.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "seagate",
+      "file": "seagate.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "sega",
+      "file": "sega.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "sellfy",
+      "file": "sellfy.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "semaphoreci",
+      "file": "semaphoreci.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "sensu",
+      "file": "sensu.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "sentry",
+      "file": "sentry.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "server-fault",
+      "file": "server-fault.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "shazam",
+      "file": "shazam.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "shell",
+      "file": "shell.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "shopify",
+      "file": "shopify.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "showpad",
+      "file": "showpad.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "siemens",
+      "file": "siemens.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "signal",
+      "file": "signal.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "sina-weibo",
+      "file": "sina-weibo.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "sitepoint",
+      "file": "sitepoint.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "sketch",
+      "file": "sketch.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "skillshare",
+      "file": "skillshare.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "skyliner",
+      "file": "skyliner.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "skype",
+      "file": "skype.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "slack",
+      "file": "slack.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "slashdot",
+      "file": "slashdot.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "slickpic",
+      "file": "slickpic.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "slides",
+      "file": "slides.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "slideshare",
+      "file": "slideshare.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "smashingmagazine",
+      "file": "smashingmagazine.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "snapchat",
+      "file": "snapchat.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "snapcraft",
+      "file": "snapcraft.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "snyk",
+      "file": "snyk.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "society6",
+      "file": "society6.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "socket-io",
+      "file": "socket-io.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "sogou",
+      "file": "sogou.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "solus",
+      "file": "solus.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "songkick",
+      "file": "songkick.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "sonos",
+      "file": "sonos.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "soundcloud",
+      "file": "soundcloud.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "sourceforge",
+      "file": "sourceforge.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "sourcegraph",
+      "file": "sourcegraph.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "spacemacs",
+      "file": "spacemacs.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "spacex",
+      "file": "spacex.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "sparkfun",
+      "file": "sparkfun.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "sparkpost",
+      "file": "sparkpost.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "spdx",
+      "file": "spdx.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "speaker-deck",
+      "file": "speaker-deck.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "spectrum",
+      "file": "spectrum.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "spotify",
+      "file": "spotify.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "spotlight",
+      "file": "spotlight.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "spreaker",
+      "file": "spreaker.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "spring",
+      "file": "spring.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "sprint",
+      "file": "sprint.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "squarespace",
+      "file": "squarespace.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "stackbit",
+      "file": "stackbit.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "stackexchange",
+      "file": "stackexchange.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "stackoverflow",
+      "file": "stackoverflow.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "stackpath",
+      "file": "stackpath.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "stackshare",
+      "file": "stackshare.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "stadia",
+      "file": "stadia.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "statamic",
+      "file": "statamic.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "staticman",
+      "file": "staticman.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "statuspage",
+      "file": "statuspage.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "steam",
+      "file": "steam.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "steem",
+      "file": "steem.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "steemit",
+      "file": "steemit.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "stitcher",
+      "file": "stitcher.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "storify",
+      "file": "storify.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "storybook",
+      "file": "storybook.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "strapi",
+      "file": "strapi.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "strava",
+      "file": "strava.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "stripe",
+      "file": "stripe.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "stripe-s",
+      "file": "stripe-s.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "stubhub",
+      "file": "stubhub.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "stumbleupon",
+      "file": "stumbleupon.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "styleshare",
+      "file": "styleshare.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "stylus",
+      "file": "stylus.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "sublime-text",
+      "file": "sublime-text.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "subversion",
+      "file": "subversion.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "superuser",
+      "file": "superuser.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "svelte",
+      "file": "svelte.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "svg",
+      "file": "svg.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "swagger",
+      "file": "swagger.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "swarm",
+      "file": "swarm.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "swift",
+      "file": "swift.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "symantec",
+      "file": "symantec.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "symfony",
+      "file": "symfony.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "synology",
+      "file": "synology.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "t-mobile",
+      "file": "t-mobile.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "tableau",
+      "file": "tableau.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "tails",
+      "file": "tails.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "tapas",
+      "file": "tapas.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "teamviewer",
+      "file": "teamviewer.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "ted",
+      "file": "ted.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "teespring",
+      "file": "teespring.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "telegram",
+      "file": "telegram.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "telegram-plane",
+      "file": "telegram-plane.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "tencent-qq",
+      "file": "tencent-qq.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "tencent-weibo",
+      "file": "tencent-weibo.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "tensorflow",
+      "file": "tensorflow.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "terraform",
+      "file": "terraform.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "tesla",
+      "file": "tesla.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "the-mighty",
+      "file": "the-mighty.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "the-movie-database",
+      "file": "the-movie-database.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "tidal",
+      "file": "tidal.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "tiktok",
+      "file": "tiktok.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "tinder",
+      "file": "tinder.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "todoist",
+      "file": "todoist.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "toggl",
+      "file": "toggl.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "topcoder",
+      "file": "topcoder.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "toptal",
+      "file": "toptal.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "tor",
+      "file": "tor.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "toshiba",
+      "file": "toshiba.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "trainerroad",
+      "file": "trainerroad.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "trakt",
+      "file": "trakt.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "travisci",
+      "file": "travisci.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "treehouse",
+      "file": "treehouse.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "trello",
+      "file": "trello.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "tripadvisor",
+      "file": "tripadvisor.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "trulia",
+      "file": "trulia.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "tumblr",
+      "file": "tumblr.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "twilio",
+      "file": "twilio.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "twitch",
+      "file": "twitch.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "twitter",
+      "file": "twitter.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "twoo",
+      "file": "twoo.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "typescript",
+      "file": "typescript.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "typo3",
+      "file": "typo3.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "uber",
+      "file": "uber.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "ubisoft",
+      "file": "ubisoft.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "ublock-origin",
+      "file": "ublock-origin.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "ubuntu",
+      "file": "ubuntu.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "udacity",
+      "file": "udacity.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "udemy",
+      "file": "udemy.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "uikit",
+      "file": "uikit.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "umbraco",
+      "file": "umbraco.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "unity",
+      "file": "unity.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "unreal-engine",
+      "file": "unreal-engine.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "unsplash",
+      "file": "unsplash.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "untappd",
+      "file": "untappd.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "upwork",
+      "file": "upwork.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "usb",
+      "file": "usb.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "v8",
+      "file": "v8.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "vagrant",
+      "file": "vagrant.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "venmo",
+      "file": "venmo.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "verizon",
+      "file": "verizon.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "viadeo",
+      "file": "viadeo.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "viber",
+      "file": "viber.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "vim",
+      "file": "vim.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "vimeo",
+      "file": "vimeo.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "vimeo-v",
+      "file": "vimeo-v.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "vine",
+      "file": "vine.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "virb",
+      "file": "virb.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "visa",
+      "file": "visa.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "visual-studio",
+      "file": "visual-studio.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "visual-studio-code",
+      "file": "visual-studio-code.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "vk",
+      "file": "vk.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "vlc",
+      "file": "vlc.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "vsco",
+      "file": "vsco.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "vue-js",
+      "file": "vue-js.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "wattpad",
+      "file": "wattpad.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "weasyl",
+      "file": "weasyl.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "webcomponents-org",
+      "file": "webcomponents-org.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "webpack",
+      "file": "webpack.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "webstorm",
+      "file": "webstorm.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "wechat",
+      "file": "wechat.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "whatsapp",
+      "file": "whatsapp.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "when-i-work",
+      "file": "when-i-work.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "wii",
+      "file": "wii.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "wiiu",
+      "file": "wiiu.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "wikipedia",
+      "file": "wikipedia.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "windows",
+      "file": "windows.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "wire",
+      "file": "wire.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "wireguard",
+      "file": "wireguard.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "wix",
+      "file": "wix.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "wolfram",
+      "file": "wolfram.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "wolfram-language",
+      "file": "wolfram-language.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "wolfram-mathematica",
+      "file": "wolfram-mathematica.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "wordpress",
+      "file": "wordpress.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "wpengine",
+      "file": "wpengine.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "x-pack",
+      "file": "x-pack.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "xbox",
+      "file": "xbox.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "xcode",
+      "file": "xcode.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "xero",
+      "file": "xero.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "xiaomi",
+      "file": "xiaomi.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "xing",
+      "file": "xing.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "xrp",
+      "file": "xrp.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "xsplit",
+      "file": "xsplit.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "y-combinator",
+      "file": "y-combinator.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "yahoo",
+      "file": "yahoo.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "yammer",
+      "file": "yammer.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "yandex",
+      "file": "yandex.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "yarn",
+      "file": "yarn.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "yelp",
+      "file": "yelp.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "youtube",
+      "file": "youtube.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "zalando",
+      "file": "zalando.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "zapier",
+      "file": "zapier.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "zeit",
+      "file": "zeit.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "zendesk",
+      "file": "zendesk.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "zerply",
+      "file": "zerply.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "zillow",
+      "file": "zillow.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "zingat",
+      "file": "zingat.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "zoom",
+      "file": "zoom.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "zorin",
+      "file": "zorin.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    },
+    {
+      "name": "zulip",
+      "file": "zulip.svg",
+      "width": 32,
+      "height": 32,
+      "viewBox": "0 0 32 32"
+    }
+  ],
+  "licenseTitle": "CC0 1.0",
+  "height": 32
+}

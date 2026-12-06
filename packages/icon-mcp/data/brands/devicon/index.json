@@ -1,0 +1,8431 @@
+{
+  "prefix": "devicon",
+  "label": "Devicon",
+  "role": "brand",
+  "total": 1202,
+  "source": "https://api.iconify.design/devicon",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/devicons/devicon/blob/master/LICENSE",
+  "author": "konpa",
+  "authorUrl": "https://github.com/devicons/devicon/tree/master",
+  "category": "Programming",
+  "palette": true,
+  "icons": [
+    {
+      "name": "aarch64",
+      "file": "aarch64.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "adminer",
+      "file": "adminer.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "adonisjs",
+      "file": "adonisjs.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "adonisjs-wordmark",
+      "file": "adonisjs-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "aerospace",
+      "file": "aerospace.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "aerospike",
+      "file": "aerospike.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "aerospike-wordmark",
+      "file": "aerospike-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "aframe",
+      "file": "aframe.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "aframe-wordmark",
+      "file": "aframe-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "aftereffects",
+      "file": "aftereffects.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "aiassistant",
+      "file": "aiassistant.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "aiassistant-wordmark",
+      "file": "aiassistant-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "akka",
+      "file": "akka.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "akka-wordmark",
+      "file": "akka-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "algolia",
+      "file": "algolia.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "algolia-wordmark",
+      "file": "algolia-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "almalinux",
+      "file": "almalinux.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "almalinux-wordmark",
+      "file": "almalinux-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "alpinejs",
+      "file": "alpinejs.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "alpinejs-wordmark",
+      "file": "alpinejs-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "amazonwebservices",
+      "file": "amazonwebservices.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "anaconda",
+      "file": "anaconda.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "anaconda-wordmark",
+      "file": "anaconda-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "android",
+      "file": "android.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "android-wordmark",
+      "file": "android-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "androidstudio",
+      "file": "androidstudio.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "androidstudio-wordmark",
+      "file": "androidstudio-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "angular",
+      "file": "angular.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "angular-wordmark",
+      "file": "angular-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "angularjs",
+      "file": "angularjs.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "angularjs-wordmark",
+      "file": "angularjs-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "angularmaterial",
+      "file": "angularmaterial.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ansible",
+      "file": "ansible.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ansible-wordmark",
+      "file": "ansible-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ansys",
+      "file": "ansys.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ansys-wordmark",
+      "file": "ansys-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "antdesign",
+      "file": "antdesign.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "antdesign-wordmark",
+      "file": "antdesign-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "antigravity",
+      "file": "antigravity.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "antlr",
+      "file": "antlr.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "apache",
+      "file": "apache.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "apache-wordmark",
+      "file": "apache-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "apacheairflow",
+      "file": "apacheairflow.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "apacheairflow-wordmark",
+      "file": "apacheairflow-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "apacheflink",
+      "file": "apacheflink.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "apacheflink-wordmark",
+      "file": "apacheflink-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "apacheignite",
+      "file": "apacheignite.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "apacheignite-wordmark",
+      "file": "apacheignite-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "apachekafka",
+      "file": "apachekafka.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "apachekafka-wordmark",
+      "file": "apachekafka-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "apachespark",
+      "file": "apachespark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "apachespark-wordmark",
+      "file": "apachespark-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "apex",
+      "file": "apex.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "apify",
+      "file": "apify.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "apify-wordmark",
+      "file": "apify-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "apl",
+      "file": "apl.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "apollographql",
+      "file": "apollographql.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "apollographql-wordmark",
+      "file": "apollographql-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "appcelerator",
+      "file": "appcelerator.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "appcelerator-wordmark",
+      "file": "appcelerator-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "apple",
+      "file": "apple.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "appwrite",
+      "file": "appwrite.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "appwrite-wordmark",
+      "file": "appwrite-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "archlinux",
+      "file": "archlinux.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "archlinux-wordmark",
+      "file": "archlinux-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "arduino",
+      "file": "arduino.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "arduino-wordmark",
+      "file": "arduino-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "argocd",
+      "file": "argocd.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "argocd-wordmark",
+      "file": "argocd-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "artixlinux",
+      "file": "artixlinux.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "artixlinux-wordmark",
+      "file": "artixlinux-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "aspire",
+      "file": "aspire.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "astro",
+      "file": "astro.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "astro-wordmark",
+      "file": "astro-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "atom",
+      "file": "atom.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "atom-wordmark",
+      "file": "atom-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "awk",
+      "file": "awk.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "awk-wordmark",
+      "file": "awk-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "azure",
+      "file": "azure.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "azure-wordmark",
+      "file": "azure-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "azuredatafactory",
+      "file": "azuredatafactory.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "azuredevops",
+      "file": "azuredevops.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "azurelogicapps",
+      "file": "azurelogicapps.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "azuresqldatabase",
+      "file": "azuresqldatabase.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "babel",
+      "file": "babel.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "babylonjs",
+      "file": "babylonjs.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "babylonjs-wordmark",
+      "file": "babylonjs-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "backbonejs",
+      "file": "backbonejs.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "backbonejs-wordmark",
+      "file": "backbonejs-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "backstage",
+      "file": "backstage.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "backstage-wordmark",
+      "file": "backstage-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ballerina",
+      "file": "ballerina.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ballerina-wordmark",
+      "file": "ballerina-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "bamboo",
+      "file": "bamboo.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "bamboo-wordmark",
+      "file": "bamboo-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "bash",
+      "file": "bash.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "bazel",
+      "file": "bazel.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "bazel-wordmark",
+      "file": "bazel-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "beats",
+      "file": "beats.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "behance",
+      "file": "behance.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "behance-wordmark",
+      "file": "behance-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "betterstack",
+      "file": "betterstack.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "betterstack-wordmark",
+      "file": "betterstack-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "bevyengine",
+      "file": "bevyengine.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "bevyengine-wordmark",
+      "file": "bevyengine-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "binijs",
+      "file": "binijs.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "binijs-wordmark",
+      "file": "binijs-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "biome",
+      "file": "biome.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "biome-wordmark",
+      "file": "biome-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "bitbucket",
+      "file": "bitbucket.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "bitbucket-wordmark",
+      "file": "bitbucket-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "blazor",
+      "file": "blazor.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "blender",
+      "file": "blender.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "blender-wordmark",
+      "file": "blender-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "bootstrap",
+      "file": "bootstrap.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "bootstrap-wordmark",
+      "file": "bootstrap-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "bower",
+      "file": "bower.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "bower-wordmark",
+      "file": "bower-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "browserstack",
+      "file": "browserstack.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "browserstack-wordmark",
+      "file": "browserstack-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "bruno",
+      "file": "bruno.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "bruno-wordmark",
+      "file": "bruno-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "bun",
+      "file": "bun.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "burpsuite",
+      "file": "burpsuite.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "burpsuite-wordmark",
+      "file": "burpsuite-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "c",
+      "file": "c.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "cachyos",
+      "file": "cachyos.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "cairo",
+      "file": "cairo.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "cairo-wordmark",
+      "file": "cairo-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "cake",
+      "file": "cake.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "cakephp",
+      "file": "cakephp.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "cakephp-wordmark",
+      "file": "cakephp-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "canva",
+      "file": "canva.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "capacitor",
+      "file": "capacitor.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "capacitor-wordmark",
+      "file": "capacitor-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "carbon",
+      "file": "carbon.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "cassandra",
+      "file": "cassandra.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "cassandra-wordmark",
+      "file": "cassandra-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "centos",
+      "file": "centos.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "centos-wordmark",
+      "file": "centos-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ceph",
+      "file": "ceph.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ceph-wordmark",
+      "file": "ceph-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ceylon",
+      "file": "ceylon.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ceylon-wordmark",
+      "file": "ceylon-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "chakraui",
+      "file": "chakraui.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "chakraui-wordmark",
+      "file": "chakraui-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "chartjs",
+      "file": "chartjs.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "chartjs-wordmark",
+      "file": "chartjs-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "checkmk",
+      "file": "checkmk.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "checkmk-wordmark",
+      "file": "checkmk-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "chocolatey",
+      "file": "chocolatey.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "chocolatey-wordmark",
+      "file": "chocolatey-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "chrome",
+      "file": "chrome.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "chrome-wordmark",
+      "file": "chrome-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "clarity",
+      "file": "clarity.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "clarity-wordmark",
+      "file": "clarity-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "claude",
+      "file": "claude.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "claudecode",
+      "file": "claudecode.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "clickhouse",
+      "file": "clickhouse.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "clion",
+      "file": "clion.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "clion-wordmark",
+      "file": "clion-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "clojure",
+      "file": "clojure.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "clojurescript",
+      "file": "clojurescript.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "cloudflare",
+      "file": "cloudflare.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "cloudflare-wordmark",
+      "file": "cloudflare-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "cloudflareworkers",
+      "file": "cloudflareworkers.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "cloudflareworkers-wordmark",
+      "file": "cloudflareworkers-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "cloudrun",
+      "file": "cloudrun.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "cmake",
+      "file": "cmake.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "cmake-wordmark",
+      "file": "cmake-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "cobol",
+      "file": "cobol.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "codeac",
+      "file": "codeac.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "codeberg",
+      "file": "codeberg.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "codeberg-wordmark",
+      "file": "codeberg-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "codepen",
+      "file": "codepen.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "codepen-wordmark",
+      "file": "codepen-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "codewars",
+      "file": "codewars.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "codewars-wordmark",
+      "file": "codewars-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "codex",
+      "file": "codex.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "coffeescript",
+      "file": "coffeescript.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "coffeescript-wordmark",
+      "file": "coffeescript-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "cohere",
+      "file": "cohere.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "cohere-wordmark",
+      "file": "cohere-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "composer",
+      "file": "composer.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "confluence",
+      "file": "confluence.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "confluence-wordmark",
+      "file": "confluence-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "consul",
+      "file": "consul.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "consul-wordmark",
+      "file": "consul-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "contao",
+      "file": "contao.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "contao-wordmark",
+      "file": "contao-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "cordova",
+      "file": "cordova.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "cordova-wordmark",
+      "file": "cordova-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "corejs",
+      "file": "corejs.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "corejs-wordmark",
+      "file": "corejs-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "cosmosdb",
+      "file": "cosmosdb.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "cosmosdb-wordmark",
+      "file": "cosmosdb-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "couchbase",
+      "file": "couchbase.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "couchbase-wordmark",
+      "file": "couchbase-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "couchdb",
+      "file": "couchdb.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "couchdb-wordmark",
+      "file": "couchdb-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "cpanel",
+      "file": "cpanel.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "cpanel-wordmark",
+      "file": "cpanel-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "cplusplus",
+      "file": "cplusplus.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "crystal",
+      "file": "crystal.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "crystal-wordmark",
+      "file": "crystal-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "csharp",
+      "file": "csharp.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "css",
+      "file": "css.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "css3",
+      "file": "css3.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "css3-wordmark",
+      "file": "css3-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "cursor",
+      "file": "cursor.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "cursor-wordmark",
+      "file": "cursor-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "cypressio",
+      "file": "cypressio.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "cypressio-wordmark",
+      "file": "cypressio-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "d3js",
+      "file": "d3js.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "dapr",
+      "file": "dapr.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "dapr-wordmark",
+      "file": "dapr-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "dart",
+      "file": "dart.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "dart-wordmark",
+      "file": "dart-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "databricks",
+      "file": "databricks.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "databricks-wordmark",
+      "file": "databricks-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "datadog",
+      "file": "datadog.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "datadog-wordmark",
+      "file": "datadog-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "datagrip",
+      "file": "datagrip.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "datagrip-wordmark",
+      "file": "datagrip-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "dataspell",
+      "file": "dataspell.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "dataspell-wordmark",
+      "file": "dataspell-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "datatables",
+      "file": "datatables.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "dbeaver",
+      "file": "dbeaver.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "dbt",
+      "file": "dbt.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "dbvisualizer",
+      "file": "dbvisualizer.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "debian",
+      "file": "debian.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "debian-wordmark",
+      "file": "debian-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "deepseek",
+      "file": "deepseek.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "deepseek-wordmark",
+      "file": "deepseek-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "delphi",
+      "file": "delphi.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "denojs",
+      "file": "denojs.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "denojs-wordmark",
+      "file": "denojs-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "dependabot",
+      "file": "dependabot.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "dependabot-wordmark",
+      "file": "dependabot-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "detaspace",
+      "file": "detaspace.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "detaspace-wordmark",
+      "file": "detaspace-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "devicon",
+      "file": "devicon.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "devicon-wordmark",
+      "file": "devicon-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "dialogflow",
+      "file": "dialogflow.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "digitalocean",
+      "file": "digitalocean.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "digitalocean-wordmark",
+      "file": "digitalocean-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "directx-wordmark",
+      "file": "directx-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "discloud",
+      "file": "discloud.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "discloud-wordmark",
+      "file": "discloud-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "discordjs",
+      "file": "discordjs.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "discordjs-wordmark",
+      "file": "discordjs-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "djangorest",
+      "file": "djangorest.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "djangorest-wordmark",
+      "file": "djangorest-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "docker",
+      "file": "docker.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "docker-wordmark",
+      "file": "docker-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "doctrine",
+      "file": "doctrine.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "doctrine-wordmark",
+      "file": "doctrine-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "dot-net",
+      "file": "dot-net.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "dot-net-wordmark",
+      "file": "dot-net-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "dotnetcore",
+      "file": "dotnetcore.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "dovecot",
+      "file": "dovecot.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "dreamweaver",
+      "file": "dreamweaver.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "drizzle",
+      "file": "drizzle.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "dropwizard",
+      "file": "dropwizard.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "drupal",
+      "file": "drupal.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "drupal-wordmark",
+      "file": "drupal-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "duckdb",
+      "file": "duckdb.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "dyalog",
+      "file": "dyalog.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "dynamodb",
+      "file": "dynamodb.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "dynatrace",
+      "file": "dynatrace.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "dynatrace-wordmark",
+      "file": "dynatrace-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "eclipse",
+      "file": "eclipse.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "eclipse-wordmark",
+      "file": "eclipse-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ecto",
+      "file": "ecto.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ecto-wordmark",
+      "file": "ecto-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "elasticsearch",
+      "file": "elasticsearch.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "elasticsearch-wordmark",
+      "file": "elasticsearch-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "electron",
+      "file": "electron.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "electron-wordmark",
+      "file": "electron-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "elementplus",
+      "file": "elementplus.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "elementplus-wordmark",
+      "file": "elementplus-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "eleventy",
+      "file": "eleventy.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "elixir",
+      "file": "elixir.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "elixir-wordmark",
+      "file": "elixir-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "elm",
+      "file": "elm.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "elm-wordmark",
+      "file": "elm-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "emacs",
+      "file": "emacs.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "emailjs",
+      "file": "emailjs.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "emailjs-wordmark",
+      "file": "emailjs-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "embeddedc",
+      "file": "embeddedc.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "embeddedc-wordmark",
+      "file": "embeddedc-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ember",
+      "file": "ember.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ember-wordmark",
+      "file": "ember-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "entityframeworkcore",
+      "file": "entityframeworkcore.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "envoy",
+      "file": "envoy.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "envoy-wordmark",
+      "file": "envoy-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "erlang",
+      "file": "erlang.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "erlang-wordmark",
+      "file": "erlang-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "eslint",
+      "file": "eslint.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "eslint-wordmark",
+      "file": "eslint-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "excalidraw",
+      "file": "excalidraw.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "expo",
+      "file": "expo.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "expo-wordmark",
+      "file": "expo-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "express",
+      "file": "express.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "express-wordmark",
+      "file": "express-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "facebook",
+      "file": "facebook.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "fastapi",
+      "file": "fastapi.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "fastapi-wordmark",
+      "file": "fastapi-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "fastify",
+      "file": "fastify.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "fastify-wordmark",
+      "file": "fastify-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "faunadb",
+      "file": "faunadb.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "faunadb-wordmark",
+      "file": "faunadb-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "feathersjs",
+      "file": "feathersjs.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "fedora",
+      "file": "fedora.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "fiber",
+      "file": "fiber.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "figma",
+      "file": "figma.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "filamentphp",
+      "file": "filamentphp.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "filezilla",
+      "file": "filezilla.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "filezilla-wordmark",
+      "file": "filezilla-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "firebase",
+      "file": "firebase.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "firebase-wordmark",
+      "file": "firebase-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "firebird",
+      "file": "firebird.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "firefox",
+      "file": "firefox.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "firefox-wordmark",
+      "file": "firefox-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "fish",
+      "file": "fish.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "fivetran",
+      "file": "fivetran.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "fivetran-wordmark",
+      "file": "fivetran-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "flask",
+      "file": "flask.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "flask-wordmark",
+      "file": "flask-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "flutter",
+      "file": "flutter.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "fluxcd",
+      "file": "fluxcd.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "fluxcd-wordmark",
+      "file": "fluxcd-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "flyway",
+      "file": "flyway.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "flyway-wordmark",
+      "file": "flyway-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "forgejo",
+      "file": "forgejo.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "forgejo-wordmark",
+      "file": "forgejo-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "fortran",
+      "file": "fortran.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "foundation",
+      "file": "foundation.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "foundation-wordmark",
+      "file": "foundation-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "framework7",
+      "file": "framework7.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "framework7-wordmark",
+      "file": "framework7-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "frankenphp",
+      "file": "frankenphp.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "frankenphp-wordmark",
+      "file": "frankenphp-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "fsharp",
+      "file": "fsharp.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "fusion",
+      "file": "fusion.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gardener",
+      "file": "gardener.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gate",
+      "file": "gate.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gatling",
+      "file": "gatling.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gatling-wordmark",
+      "file": "gatling-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gatsby",
+      "file": "gatsby.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gatsby-wordmark",
+      "file": "gatsby-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gazebo",
+      "file": "gazebo.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gazebo-wordmark",
+      "file": "gazebo-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gcc",
+      "file": "gcc.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gemini",
+      "file": "gemini.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gemini-wordmark",
+      "file": "gemini-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gentoo",
+      "file": "gentoo.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gentoo-wordmark",
+      "file": "gentoo-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ghidra",
+      "file": "ghidra.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ghost",
+      "file": "ghost.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ghost-wordmark",
+      "file": "ghost-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gimp",
+      "file": "gimp.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gimp-wordmark",
+      "file": "gimp-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "git",
+      "file": "git.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "git-wordmark",
+      "file": "git-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gitbook",
+      "file": "gitbook.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gitbook-wordmark",
+      "file": "gitbook-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gitea",
+      "file": "gitea.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gitea-wordmark",
+      "file": "gitea-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "github",
+      "file": "github.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "github-wordmark",
+      "file": "github-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "githubactions",
+      "file": "githubactions.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "githubactions-wordmark",
+      "file": "githubactions-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "githubcodespaces",
+      "file": "githubcodespaces.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "githubcopilot",
+      "file": "githubcopilot.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "githubcopilot-wordmark",
+      "file": "githubcopilot-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gitkraken",
+      "file": "gitkraken.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gitkraken-wordmark",
+      "file": "gitkraken-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gitlab",
+      "file": "gitlab.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gitlab-wordmark",
+      "file": "gitlab-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gitpod",
+      "file": "gitpod.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gitpod-wordmark",
+      "file": "gitpod-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gleam",
+      "file": "gleam.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "glitch",
+      "file": "glitch.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gnome",
+      "file": "gnome.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gnome-wordmark",
+      "file": "gnome-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gnu",
+      "file": "gnu.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gnuradio",
+      "file": "gnuradio.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gnuradio-wordmark",
+      "file": "gnuradio-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "go",
+      "file": "go.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "go-wordmark",
+      "file": "go-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "godot",
+      "file": "godot.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "godot-wordmark",
+      "file": "godot-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "goland",
+      "file": "goland.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "goland-wordmark",
+      "file": "goland-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "google",
+      "file": "google.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "google-wordmark",
+      "file": "google-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "googleanalytics",
+      "file": "googleanalytics.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "googleappscript",
+      "file": "googleappscript.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "googlecloud",
+      "file": "googlecloud.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "googlecloud-wordmark",
+      "file": "googlecloud-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "googlecolab",
+      "file": "googlecolab.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "goravel",
+      "file": "goravel.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "goravel-wordmark",
+      "file": "goravel-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gradle",
+      "file": "gradle.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gradle-wordmark",
+      "file": "gradle-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "grafana",
+      "file": "grafana.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "grafana-wordmark",
+      "file": "grafana-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "grafanaloki",
+      "file": "grafanaloki.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "grafanaloki-wordmark",
+      "file": "grafanaloki-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "grails",
+      "file": "grails.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "groovy",
+      "file": "groovy.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "groq",
+      "file": "groq.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "groq-wordmark",
+      "file": "groq-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "grpc",
+      "file": "grpc.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "grunt",
+      "file": "grunt.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "grunt-wordmark",
+      "file": "grunt-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gstreamer",
+      "file": "gstreamer.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "gstreamer-wordmark",
+      "file": "gstreamer-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "hadoop",
+      "file": "hadoop.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "hadoop-wordmark",
+      "file": "hadoop-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "handlebars",
+      "file": "handlebars.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "handlebars-wordmark",
+      "file": "handlebars-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "haproxy",
+      "file": "haproxy.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "haproxy-wordmark",
+      "file": "haproxy-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "harbor",
+      "file": "harbor.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "harbor-wordmark",
+      "file": "harbor-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "hardhat",
+      "file": "hardhat.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "hardhat-wordmark",
+      "file": "hardhat-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "harvester",
+      "file": "harvester.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "harvester-wordmark",
+      "file": "harvester-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "haskell",
+      "file": "haskell.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "haskell-wordmark",
+      "file": "haskell-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "haxe",
+      "file": "haxe.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "helix",
+      "file": "helix.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "helm",
+      "file": "helm.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "hermes",
+      "file": "hermes.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "heroku",
+      "file": "heroku.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "heroku-wordmark",
+      "file": "heroku-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "hibernate",
+      "file": "hibernate.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "hibernate-wordmark",
+      "file": "hibernate-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "homeassistant",
+      "file": "homeassistant.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "homeassistant-wordmark",
+      "file": "homeassistant-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "homebrew",
+      "file": "homebrew.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "homebrew-wordmark",
+      "file": "homebrew-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "hoppscotch",
+      "file": "hoppscotch.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "html5",
+      "file": "html5.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "html5-wordmark",
+      "file": "html5-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "htmx",
+      "file": "htmx.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "htmx-wordmark",
+      "file": "htmx-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "huggingface",
+      "file": "huggingface.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "huggingface-wordmark",
+      "file": "huggingface-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "hugo",
+      "file": "hugo.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "hugo-wordmark",
+      "file": "hugo-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "hyperv",
+      "file": "hyperv.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "hyperv-wordmark",
+      "file": "hyperv-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "hyprland",
+      "file": "hyprland.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "hyprland-wordmark",
+      "file": "hyprland-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "icinga",
+      "file": "icinga.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "icinga-wordmark",
+      "file": "icinga-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "idris",
+      "file": "idris.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ie10",
+      "file": "ie10.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ifttt",
+      "file": "ifttt.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "illustrator",
+      "file": "illustrator.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "inertiajs",
+      "file": "inertiajs.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "inertiajs-wordmark",
+      "file": "inertiajs-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "influxdb",
+      "file": "influxdb.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "influxdb-wordmark",
+      "file": "influxdb-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "informatica",
+      "file": "informatica.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "informatica-wordmark",
+      "file": "informatica-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "inkscape",
+      "file": "inkscape.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "inkscape-wordmark",
+      "file": "inkscape-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "insomnia",
+      "file": "insomnia.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "insomnia-wordmark",
+      "file": "insomnia-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "intellij",
+      "file": "intellij.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "intellij-wordmark",
+      "file": "intellij-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ionic",
+      "file": "ionic.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ionic-wordmark",
+      "file": "ionic-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "istio",
+      "file": "istio.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "istio-wordmark",
+      "file": "istio-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "itchio",
+      "file": "itchio.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "itchio-wordmark",
+      "file": "itchio-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "jaegertracing",
+      "file": "jaegertracing.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "jaegertracing-wordmark",
+      "file": "jaegertracing-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "jamstack",
+      "file": "jamstack.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "jamstack-wordmark",
+      "file": "jamstack-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "jasmine",
+      "file": "jasmine.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "jasmine-wordmark",
+      "file": "jasmine-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "java",
+      "file": "java.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "java-wordmark",
+      "file": "java-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "javascript",
+      "file": "javascript.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "jax",
+      "file": "jax.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "jeet",
+      "file": "jeet.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "jeet-wordmark",
+      "file": "jeet-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "jekyll",
+      "file": "jekyll.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "jekyll-wordmark",
+      "file": "jekyll-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "jenkins",
+      "file": "jenkins.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "jetbrains",
+      "file": "jetbrains.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "jetpackcompose",
+      "file": "jetpackcompose.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "jetpackcompose-wordmark",
+      "file": "jetpackcompose-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "jhipster",
+      "file": "jhipster.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "jhipster-wordmark",
+      "file": "jhipster-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "jinja",
+      "file": "jinja.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "jira",
+      "file": "jira.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "jira-wordmark",
+      "file": "jira-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "jiraalign",
+      "file": "jiraalign.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "jiraalign-wordmark",
+      "file": "jiraalign-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "jquery",
+      "file": "jquery.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "jquery-wordmark",
+      "file": "jquery-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "json",
+      "file": "json.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "juce",
+      "file": "juce.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "juce-wordmark",
+      "file": "juce-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "jule",
+      "file": "jule.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "jule-wordmark",
+      "file": "jule-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "julia",
+      "file": "julia.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "julia-wordmark",
+      "file": "julia-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "junie",
+      "file": "junie.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "junie-wordmark",
+      "file": "junie-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "junit",
+      "file": "junit.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "junit-wordmark",
+      "file": "junit-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "jupyter",
+      "file": "jupyter.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "jupyter-wordmark",
+      "file": "jupyter-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "jwt",
+      "file": "jwt.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "jwt-wordmark",
+      "file": "jwt-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "k3os",
+      "file": "k3os.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "k3os-wordmark",
+      "file": "k3os-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "k3s",
+      "file": "k3s.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "k3s-wordmark",
+      "file": "k3s-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "k6",
+      "file": "k6.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "kaggle",
+      "file": "kaggle.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "kaggle-wordmark",
+      "file": "kaggle-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "kaldi",
+      "file": "kaldi.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "kaldi-wordmark",
+      "file": "kaldi-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "kalilinux",
+      "file": "kalilinux.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "kalilinux-wordmark",
+      "file": "kalilinux-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "karatelabs",
+      "file": "karatelabs.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "karatelabs-wordmark",
+      "file": "karatelabs-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "karma",
+      "file": "karma.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "kate",
+      "file": "kate.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "kdeneon",
+      "file": "kdeneon.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "keras",
+      "file": "keras.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "keras-wordmark",
+      "file": "keras-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "keycloak",
+      "file": "keycloak.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "keycloak-wordmark",
+      "file": "keycloak-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "kibana",
+      "file": "kibana.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "kibana-wordmark",
+      "file": "kibana-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "knexjs",
+      "file": "knexjs.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "knexjs-wordmark",
+      "file": "knexjs-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "kotlin",
+      "file": "kotlin.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "kotlin-wordmark",
+      "file": "kotlin-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "krakenjs",
+      "file": "krakenjs.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "krakenjs-wordmark",
+      "file": "krakenjs-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ktor",
+      "file": "ktor.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ktor-wordmark",
+      "file": "ktor-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "kubeflow",
+      "file": "kubeflow.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "kubeflow-wordmark",
+      "file": "kubeflow-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "kubernetes",
+      "file": "kubernetes.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "kubernetes-wordmark",
+      "file": "kubernetes-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "labview",
+      "file": "labview.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "labview-wordmark",
+      "file": "labview-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "laminas",
+      "file": "laminas.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "laminas-wordmark",
+      "file": "laminas-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "laravel",
+      "file": "laravel.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "laravel-wordmark",
+      "file": "laravel-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "laraveljetstream",
+      "file": "laraveljetstream.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "laraveljetstream-wordmark",
+      "file": "laraveljetstream-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "latex",
+      "file": "latex.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "lean4-wordmark",
+      "file": "lean4-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "leetcode",
+      "file": "leetcode.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "leetcode-wordmark",
+      "file": "leetcode-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "libgdx",
+      "file": "libgdx.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "linear",
+      "file": "linear.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "linear-wordmark",
+      "file": "linear-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "linkedin",
+      "file": "linkedin.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "linkedin-wordmark",
+      "file": "linkedin-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "linux",
+      "file": "linux.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "linuxmint",
+      "file": "linuxmint.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "linuxmint-wordmark",
+      "file": "linuxmint-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "liquibase",
+      "file": "liquibase.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "liquibase-wordmark",
+      "file": "liquibase-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "livekit",
+      "file": "livekit.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "livekit-wordmark",
+      "file": "livekit-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "livewire",
+      "file": "livewire.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "livewire-wordmark",
+      "file": "livewire-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "llvm",
+      "file": "llvm.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "lodash",
+      "file": "lodash.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "logstash",
+      "file": "logstash.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "logstash-wordmark",
+      "file": "logstash-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "lovable",
+      "file": "lovable.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "lovable-wordmark",
+      "file": "lovable-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "love2d",
+      "file": "love2d.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "lua",
+      "file": "lua.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "luau",
+      "file": "luau.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "lumen",
+      "file": "lumen.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "lwc",
+      "file": "lwc.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "magento",
+      "file": "magento.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "magento-wordmark",
+      "file": "magento-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "mapbox",
+      "file": "mapbox.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "mariadb",
+      "file": "mariadb.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "mariadb-wordmark",
+      "file": "mariadb-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "markdown",
+      "file": "markdown.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "materializecss",
+      "file": "materializecss.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "materialui",
+      "file": "materialui.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "matlab",
+      "file": "matlab.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "matplotlib",
+      "file": "matplotlib.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "matplotlib-wordmark",
+      "file": "matplotlib-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "mattermost",
+      "file": "mattermost.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "mattermost-wordmark",
+      "file": "mattermost-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "maven",
+      "file": "maven.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "maven-wordmark",
+      "file": "maven-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "maya",
+      "file": "maya.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "maya-wordmark",
+      "file": "maya-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "memcached",
+      "file": "memcached.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "memcached-wordmark",
+      "file": "memcached-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "mercurial",
+      "file": "mercurial.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "mercurial-wordmark",
+      "file": "mercurial-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "metabase",
+      "file": "metabase.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "meteor",
+      "file": "meteor.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "meteor-wordmark",
+      "file": "meteor-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "microsoftgraph",
+      "file": "microsoftgraph.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "microsoftsqlserver",
+      "file": "microsoftsqlserver.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "microsoftsqlserver-wordmark",
+      "file": "microsoftsqlserver-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "minitab",
+      "file": "minitab.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "mise",
+      "file": "mise.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "mise-wordmark",
+      "file": "mise-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "mithril",
+      "file": "mithril.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "mobx",
+      "file": "mobx.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "mocha",
+      "file": "mocha.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "modx",
+      "file": "modx.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "modx-wordmark",
+      "file": "modx-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "moleculer",
+      "file": "moleculer.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "moleculer-wordmark",
+      "file": "moleculer-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "mongock",
+      "file": "mongock.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "mongodb",
+      "file": "mongodb.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "mongodb-wordmark",
+      "file": "mongodb-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "mongoose",
+      "file": "mongoose.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "mongoose-wordmark",
+      "file": "mongoose-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "monogame",
+      "file": "monogame.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "monogame-wordmark",
+      "file": "monogame-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "moodle",
+      "file": "moodle.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "moodle-wordmark",
+      "file": "moodle-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "motion",
+      "file": "motion.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "msbuild",
+      "file": "msbuild.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "msdos",
+      "file": "msdos.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "mysql",
+      "file": "mysql.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "mysql-wordmark",
+      "file": "mysql-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "mysqlworkbench",
+      "file": "mysqlworkbench.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "n8n",
+      "file": "n8n.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "n8n-wordmark",
+      "file": "n8n-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nano",
+      "file": "nano.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nasm",
+      "file": "nasm.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nasm-wordmark",
+      "file": "nasm-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nats",
+      "file": "nats.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "neo4j",
+      "file": "neo4j.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "neo4j-wordmark",
+      "file": "neo4j-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "neon",
+      "file": "neon.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "neon-wordmark",
+      "file": "neon-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "neovim",
+      "file": "neovim.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "neovim-wordmark",
+      "file": "neovim-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nestjs",
+      "file": "nestjs.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nestjs-wordmark",
+      "file": "nestjs-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "netbeans",
+      "file": "netbeans.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "netbeans-wordmark",
+      "file": "netbeans-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "netbox",
+      "file": "netbox.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "netbox-wordmark",
+      "file": "netbox-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "netlify",
+      "file": "netlify.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "netlify-wordmark",
+      "file": "netlify-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "networkx",
+      "file": "networkx.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "networkx-wordmark",
+      "file": "networkx-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "newrelic",
+      "file": "newrelic.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nextjs",
+      "file": "nextjs.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nextjs-wordmark",
+      "file": "nextjs-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nginx",
+      "file": "nginx.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nginx-wordmark",
+      "file": "nginx-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ngrok",
+      "file": "ngrok.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ngrx",
+      "file": "ngrx.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nhibernate",
+      "file": "nhibernate.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nhibernate-wordmark",
+      "file": "nhibernate-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nim",
+      "file": "nim.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nim-wordmark",
+      "file": "nim-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nimble",
+      "file": "nimble.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nixos",
+      "file": "nixos.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nixos-wordmark",
+      "file": "nixos-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nodejs",
+      "file": "nodejs.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nodejs-wordmark",
+      "file": "nodejs-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nodemon",
+      "file": "nodemon.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nodered",
+      "file": "nodered.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nodewebkit",
+      "file": "nodewebkit.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nodewebkit-wordmark",
+      "file": "nodewebkit-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nomad",
+      "file": "nomad.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nomad-wordmark",
+      "file": "nomad-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "norg",
+      "file": "norg.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "notion",
+      "file": "notion.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "novelwriter",
+      "file": "novelwriter.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "npm",
+      "file": "npm.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "npm-wordmark",
+      "file": "npm-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "npss",
+      "file": "npss.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nuget",
+      "file": "nuget.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nuget-wordmark",
+      "file": "nuget-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "numpy",
+      "file": "numpy.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "numpy-wordmark",
+      "file": "numpy-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nuxt",
+      "file": "nuxt.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nuxt-wordmark",
+      "file": "nuxt-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nuxtjs",
+      "file": "nuxtjs.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nuxtjs-wordmark",
+      "file": "nuxtjs-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "nx",
+      "file": "nx.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "oauth",
+      "file": "oauth.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ocaml",
+      "file": "ocaml.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ocaml-wordmark",
+      "file": "ocaml-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "odin",
+      "file": "odin.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "odin-wordmark",
+      "file": "odin-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ohmyzsh",
+      "file": "ohmyzsh.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "okta",
+      "file": "okta.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "okta-wordmark",
+      "file": "okta-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ollama",
+      "file": "ollama.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "openal",
+      "file": "openal.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "openapi",
+      "file": "openapi.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "openapi-wordmark",
+      "file": "openapi-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "opencl",
+      "file": "opencl.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "opencv",
+      "file": "opencv.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "opencv-wordmark",
+      "file": "opencv-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "opengl",
+      "file": "opengl.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "openstack",
+      "file": "openstack.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "openstack-wordmark",
+      "file": "openstack-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "opensuse",
+      "file": "opensuse.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "opensuse-wordmark",
+      "file": "opensuse-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "opentelemetry",
+      "file": "opentelemetry.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "opentelemetry-wordmark",
+      "file": "opentelemetry-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "opentofu",
+      "file": "opentofu.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "opentofu-wordmark",
+      "file": "opentofu-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "opera",
+      "file": "opera.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "opera-wordmark",
+      "file": "opera-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "opnsense",
+      "file": "opnsense.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "opnsense-wordmark",
+      "file": "opnsense-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "oracle",
+      "file": "oracle.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "oracle-wordmark",
+      "file": "oracle-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ory",
+      "file": "ory.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ory-wordmark",
+      "file": "ory-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "p5js",
+      "file": "p5js.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "packer",
+      "file": "packer.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "packer-wordmark",
+      "file": "packer-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "pandas",
+      "file": "pandas.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "pandas-wordmark",
+      "file": "pandas-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "passport",
+      "file": "passport.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "passport-wordmark",
+      "file": "passport-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "payloadcms",
+      "file": "payloadcms.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "payloadcms-wordmark",
+      "file": "payloadcms-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "perl",
+      "file": "perl.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "pestphp",
+      "file": "pestphp.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "pestphp-wordmark",
+      "file": "pestphp-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "pfsense",
+      "file": "pfsense.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "pfsense-wordmark",
+      "file": "pfsense-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "phalcon",
+      "file": "phalcon.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "phoenix",
+      "file": "phoenix.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "phoenix-wordmark",
+      "file": "phoenix-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "photonengine",
+      "file": "photonengine.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "photoshop",
+      "file": "photoshop.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "php",
+      "file": "php.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "phpmyadmin",
+      "file": "phpmyadmin.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "phpmyadmin-wordmark",
+      "file": "phpmyadmin-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "phpstorm",
+      "file": "phpstorm.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "phpstorm-wordmark",
+      "file": "phpstorm-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "pixijs",
+      "file": "pixijs.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "pixijs-wordmark",
+      "file": "pixijs-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "playwright",
+      "file": "playwright.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "plotly",
+      "file": "plotly.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "plotly-wordmark",
+      "file": "plotly-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "plsql",
+      "file": "plsql.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "pm2",
+      "file": "pm2.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "pm2-wordmark",
+      "file": "pm2-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "pnpm",
+      "file": "pnpm.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "pnpm-wordmark",
+      "file": "pnpm-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "pocketbase",
+      "file": "pocketbase.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "pocketbase-wordmark",
+      "file": "pocketbase-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "podman",
+      "file": "podman.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "podman-wordmark",
+      "file": "podman-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "poetry",
+      "file": "poetry.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "polygon",
+      "file": "polygon.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "polygon-wordmark",
+      "file": "polygon-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "portainer",
+      "file": "portainer.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "portainer-wordmark",
+      "file": "portainer-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "positron",
+      "file": "positron.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "postcss",
+      "file": "postcss.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "postcss-wordmark",
+      "file": "postcss-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "postgis",
+      "file": "postgis.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "postgis-wordmark",
+      "file": "postgis-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "postgresql",
+      "file": "postgresql.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "postgresql-wordmark",
+      "file": "postgresql-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "postman",
+      "file": "postman.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "postman-wordmark",
+      "file": "postman-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "powerbi",
+      "file": "powerbi.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "powershell",
+      "file": "powershell.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "premierepro",
+      "file": "premierepro.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "prestashop",
+      "file": "prestashop.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "prestashop-wordmark",
+      "file": "prestashop-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "primeng",
+      "file": "primeng.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "prisma",
+      "file": "prisma.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "prisma-wordmark",
+      "file": "prisma-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "processing",
+      "file": "processing.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "processwire",
+      "file": "processwire.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "processwire-wordmark",
+      "file": "processwire-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "prolog",
+      "file": "prolog.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "prolog-wordmark",
+      "file": "prolog-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "prometheus",
+      "file": "prometheus.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "prometheus-wordmark",
+      "file": "prometheus-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "protractor",
+      "file": "protractor.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "protractor-wordmark",
+      "file": "protractor-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "proxmox",
+      "file": "proxmox.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "proxmox-wordmark",
+      "file": "proxmox-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "pug",
+      "file": "pug.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "pulsar",
+      "file": "pulsar.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "pulsar-wordmark",
+      "file": "pulsar-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "pulumi",
+      "file": "pulumi.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "pulumi-wordmark",
+      "file": "pulumi-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "puppeteer",
+      "file": "puppeteer.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "purescript",
+      "file": "purescript.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "purescript-wordmark",
+      "file": "purescript-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "putty",
+      "file": "putty.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "pycharm",
+      "file": "pycharm.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "pycharm-wordmark",
+      "file": "pycharm-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "pygame",
+      "file": "pygame.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "pygame-wordmark",
+      "file": "pygame-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "pypi",
+      "file": "pypi.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "pypi-wordmark",
+      "file": "pypi-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "pyscript-wordmark",
+      "file": "pyscript-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "pytest",
+      "file": "pytest.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "pytest-wordmark",
+      "file": "pytest-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "python",
+      "file": "python.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "python-wordmark",
+      "file": "python-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "pytorch",
+      "file": "pytorch.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "pytorch-wordmark",
+      "file": "pytorch-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "qiskit",
+      "file": "qiskit.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "qodana",
+      "file": "qodana.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "qodo",
+      "file": "qodo.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "qodo-wordmark",
+      "file": "qodo-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "qt",
+      "file": "qt.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "qtest",
+      "file": "qtest.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "qtest-wordmark",
+      "file": "qtest-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "quarkus",
+      "file": "quarkus.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "quarkus-wordmark",
+      "file": "quarkus-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "quasar",
+      "file": "quasar.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "quasar-wordmark",
+      "file": "quasar-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "qwen",
+      "file": "qwen.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "qwen-wordmark",
+      "file": "qwen-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "qwik",
+      "file": "qwik.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "qwik-wordmark",
+      "file": "qwik-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "r",
+      "file": "r.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "rabbitmq",
+      "file": "rabbitmq.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "rabbitmq-wordmark",
+      "file": "rabbitmq-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "racket",
+      "file": "racket.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "radstudio",
+      "file": "radstudio.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "rails-wordmark",
+      "file": "rails-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "railway",
+      "file": "railway.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "railway-wordmark",
+      "file": "railway-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "rancher",
+      "file": "rancher.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "rancher-wordmark",
+      "file": "rancher-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "raspberrypi",
+      "file": "raspberrypi.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "raspberrypi-wordmark",
+      "file": "raspberrypi-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ravendb",
+      "file": "ravendb.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ravendb-wordmark",
+      "file": "ravendb-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "reach",
+      "file": "reach.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "react",
+      "file": "react.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "react-wordmark",
+      "file": "react-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "reactbootstrap",
+      "file": "reactbootstrap.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "reactnative",
+      "file": "reactnative.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "reactnative-wordmark",
+      "file": "reactnative-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "reactnavigation",
+      "file": "reactnavigation.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "reactrouter",
+      "file": "reactrouter.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "reactrouter-wordmark",
+      "file": "reactrouter-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "readthedocs",
+      "file": "readthedocs.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "readthedocs-wordmark",
+      "file": "readthedocs-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "realm",
+      "file": "realm.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "realm-wordmark",
+      "file": "realm-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "rect",
+      "file": "rect.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "redhat",
+      "file": "redhat.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "redhat-wordmark",
+      "file": "redhat-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "redis",
+      "file": "redis.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "redis-wordmark",
+      "file": "redis-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "redux",
+      "file": "redux.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "reflex",
+      "file": "reflex.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "reflex-wordmark",
+      "file": "reflex-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "remix",
+      "file": "remix.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "remix-wordmark",
+      "file": "remix-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "render",
+      "file": "render.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "render-wordmark",
+      "file": "render-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "renpy",
+      "file": "renpy.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "replit",
+      "file": "replit.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "replit-wordmark",
+      "file": "replit-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "rexx",
+      "file": "rexx.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "rexx-wordmark",
+      "file": "rexx-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "rider",
+      "file": "rider.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "rider-wordmark",
+      "file": "rider-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "rocksdb",
+      "file": "rocksdb.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "rockylinux",
+      "file": "rockylinux.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "rockylinux-wordmark",
+      "file": "rockylinux-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "rollup",
+      "file": "rollup.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "rollup-wordmark",
+      "file": "rollup-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ros",
+      "file": "ros.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ros-wordmark",
+      "file": "ros-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "rqlite",
+      "file": "rqlite.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "rspec",
+      "file": "rspec.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "rspec-wordmark",
+      "file": "rspec-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "rstan",
+      "file": "rstan.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "rstudio",
+      "file": "rstudio.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ruby",
+      "file": "ruby.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ruby-wordmark",
+      "file": "ruby-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "rubymine",
+      "file": "rubymine.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "rubymine-wordmark",
+      "file": "rubymine-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "rust",
+      "file": "rust.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "rxjs",
+      "file": "rxjs.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "safari",
+      "file": "safari.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "safari-wordmark",
+      "file": "safari-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "salesforce",
+      "file": "salesforce.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "sanity",
+      "file": "sanity.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "sass",
+      "file": "sass.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "scala",
+      "file": "scala.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "scala-wordmark",
+      "file": "scala-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "scaleway",
+      "file": "scaleway.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "scaleway-wordmark",
+      "file": "scaleway-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "scalingo",
+      "file": "scalingo.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "scalingo-wordmark",
+      "file": "scalingo-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "scikitlearn",
+      "file": "scikitlearn.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "sdl",
+      "file": "sdl.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "seaborn",
+      "file": "seaborn.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "seaborn-wordmark",
+      "file": "seaborn-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "selenium",
+      "file": "selenium.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "sema",
+      "file": "sema.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "sema-wordmark",
+      "file": "sema-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "semanticui",
+      "file": "semanticui.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "sentry",
+      "file": "sentry.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "sentry-wordmark",
+      "file": "sentry-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "sequelize",
+      "file": "sequelize.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "sequelize-wordmark",
+      "file": "sequelize-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "servicenow",
+      "file": "servicenow.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "servicenow-wordmark",
+      "file": "servicenow-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "sfml",
+      "file": "sfml.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "shopware",
+      "file": "shopware.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "shopware-wordmark",
+      "file": "shopware-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "shotgrid",
+      "file": "shotgrid.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "shotgrid-wordmark",
+      "file": "shotgrid-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "sketch",
+      "file": "sketch.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "sketch-wordmark",
+      "file": "sketch-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "slack",
+      "file": "slack.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "slack-wordmark",
+      "file": "slack-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "socketio",
+      "file": "socketio.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "socketio-wordmark",
+      "file": "socketio-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "solidity",
+      "file": "solidity.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "solidjs",
+      "file": "solidjs.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "solidjs-wordmark",
+      "file": "solidjs-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "sonarqube",
+      "file": "sonarqube.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "sonarqube-wordmark",
+      "file": "sonarqube-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "sourceengine",
+      "file": "sourceengine.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "sourceengine-wordmark",
+      "file": "sourceengine-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "sourcetree",
+      "file": "sourcetree.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "sourcetree-wordmark",
+      "file": "sourcetree-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "spack",
+      "file": "spack.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "spacy",
+      "file": "spacy.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "spicedb",
+      "file": "spicedb.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "splunk-wordmark",
+      "file": "splunk-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "spring",
+      "file": "spring.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "spring-wordmark",
+      "file": "spring-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "springboot",
+      "file": "springboot.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "spss",
+      "file": "spss.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "spyder",
+      "file": "spyder.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "spyder-wordmark",
+      "file": "spyder-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "sqlalchemy",
+      "file": "sqlalchemy.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "sqlalchemy-wordmark",
+      "file": "sqlalchemy-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "sqldeveloper",
+      "file": "sqldeveloper.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "sqlite",
+      "file": "sqlite.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "sqlite-wordmark",
+      "file": "sqlite-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ssh",
+      "file": "ssh.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ssh-wordmark",
+      "file": "ssh-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "stackblitz",
+      "file": "stackblitz.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "stackblitz-wordmark",
+      "file": "stackblitz-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "stackit",
+      "file": "stackit.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "stackit-wordmark",
+      "file": "stackit-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "stackoverflow",
+      "file": "stackoverflow.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "stackoverflow-wordmark",
+      "file": "stackoverflow-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "starship",
+      "file": "starship.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "starship-wordmark",
+      "file": "starship-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "stata-wordmark",
+      "file": "stata-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "statuspage",
+      "file": "statuspage.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "statuspage-wordmark",
+      "file": "statuspage-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "stenciljs",
+      "file": "stenciljs.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "stenciljs-wordmark",
+      "file": "stenciljs-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "stimulus",
+      "file": "stimulus.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "stimulus-wordmark",
+      "file": "stimulus-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "storybook",
+      "file": "storybook.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "storybook-wordmark",
+      "file": "storybook-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "streamlit",
+      "file": "streamlit.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "streamlit-wordmark",
+      "file": "streamlit-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "styledcomponents",
+      "file": "styledcomponents.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "styledcomponents-wordmark",
+      "file": "styledcomponents-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "stylelint",
+      "file": "stylelint.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "stylelint-wordmark",
+      "file": "stylelint-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "stylus",
+      "file": "stylus.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "sublimetext",
+      "file": "sublimetext.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "subversion",
+      "file": "subversion.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "subversion-wordmark",
+      "file": "subversion-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "sulu",
+      "file": "sulu.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "sulu-wordmark",
+      "file": "sulu-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "supabase",
+      "file": "supabase.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "supabase-wordmark",
+      "file": "supabase-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "surrealdb",
+      "file": "surrealdb.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "surrealdb-wordmark",
+      "file": "surrealdb-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "svelte",
+      "file": "svelte.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "svelte-wordmark",
+      "file": "svelte-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "svgo",
+      "file": "svgo.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "svgo-wordmark",
+      "file": "svgo-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "swagger",
+      "file": "swagger.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "swagger-wordmark",
+      "file": "swagger-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "swift",
+      "file": "swift.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "swift-wordmark",
+      "file": "swift-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "swiper",
+      "file": "swiper.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "symfony",
+      "file": "symfony.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "symfony-wordmark",
+      "file": "symfony-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "systemd",
+      "file": "systemd.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "systemd-wordmark",
+      "file": "systemd-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "systemverilog",
+      "file": "systemverilog.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "tailwindcss",
+      "file": "tailwindcss.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "tailwindcss-wordmark",
+      "file": "tailwindcss-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "talos",
+      "file": "talos.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "tanstack",
+      "file": "tanstack.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "tanstack-wordmark",
+      "file": "tanstack-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "taskade",
+      "file": "taskade.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "taskade-wordmark",
+      "file": "taskade-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "tauri",
+      "file": "tauri.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "tauri-wordmark",
+      "file": "tauri-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "teamcity",
+      "file": "teamcity.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "teamcity-wordmark",
+      "file": "teamcity-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "teleport",
+      "file": "teleport.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "teleport-wordmark",
+      "file": "teleport-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "temporal",
+      "file": "temporal.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "temporal-wordmark",
+      "file": "temporal-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "tensorflow",
+      "file": "tensorflow.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "tensorflow-wordmark",
+      "file": "tensorflow-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "tenzir",
+      "file": "tenzir.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "tenzir-wordmark",
+      "file": "tenzir-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "terraform",
+      "file": "terraform.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "terraform-wordmark",
+      "file": "terraform-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "terramate",
+      "file": "terramate.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "terramate-wordmark",
+      "file": "terramate-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "testinglibrary",
+      "file": "testinglibrary.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "testrail",
+      "file": "testrail.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "testrail-wordmark",
+      "file": "testrail-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "tex",
+      "file": "tex.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "thealgorithms",
+      "file": "thealgorithms.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "thealgorithms-wordmark",
+      "file": "thealgorithms-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "threedsmax",
+      "file": "threedsmax.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "threejs",
+      "file": "threejs.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "threejs-wordmark",
+      "file": "threejs-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "thymeleaf",
+      "file": "thymeleaf.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "thymeleaf-wordmark",
+      "file": "thymeleaf-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "tigerbeetle",
+      "file": "tigerbeetle.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "tigerbeetle-wordmark",
+      "file": "tigerbeetle-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "tinygo",
+      "file": "tinygo.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "titaniumsdk",
+      "file": "titaniumsdk.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "tmux",
+      "file": "tmux.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "tmux-wordmark",
+      "file": "tmux-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "tomcat",
+      "file": "tomcat.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "tomcat-wordmark",
+      "file": "tomcat-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "toml",
+      "file": "toml.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "tortoisegit",
+      "file": "tortoisegit.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "towergit",
+      "file": "towergit.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "towergit-wordmark",
+      "file": "towergit-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "traefikmesh",
+      "file": "traefikmesh.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "traefikmesh-wordmark",
+      "file": "traefikmesh-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "traefikproxy",
+      "file": "traefikproxy.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "traefikproxy-wordmark",
+      "file": "traefikproxy-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "travis",
+      "file": "travis.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "travis-wordmark",
+      "file": "travis-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "trello",
+      "file": "trello.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "trello-wordmark",
+      "file": "trello-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "trpc",
+      "file": "trpc.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "trpc-wordmark",
+      "file": "trpc-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "turbo",
+      "file": "turbo.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "turbo-wordmark",
+      "file": "turbo-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "turborepo",
+      "file": "turborepo.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "turborepo-wordmark",
+      "file": "turborepo-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "twilio",
+      "file": "twilio.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "twilio-wordmark",
+      "file": "twilio-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "twitter",
+      "file": "twitter.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "typeorm",
+      "file": "typeorm.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "typeorm-wordmark",
+      "file": "typeorm-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "typer",
+      "file": "typer.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "typer-wordmark",
+      "file": "typer-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "typescript",
+      "file": "typescript.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "typo3",
+      "file": "typo3.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "typo3-wordmark",
+      "file": "typo3-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "typst",
+      "file": "typst.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ubuntu",
+      "file": "ubuntu.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "ubuntu-wordmark",
+      "file": "ubuntu-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "unifiedmodelinglanguage",
+      "file": "unifiedmodelinglanguage.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "unifiedmodelinglanguage-wordmark",
+      "file": "unifiedmodelinglanguage-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "unity",
+      "file": "unity.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "unity-wordmark",
+      "file": "unity-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "unix",
+      "file": "unix.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "unraid",
+      "file": "unraid.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "unrealengine",
+      "file": "unrealengine.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "unrealengine-wordmark",
+      "file": "unrealengine-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "uv",
+      "file": "uv.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "uwsgi",
+      "file": "uwsgi.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "v8",
+      "file": "v8.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vaadin",
+      "file": "vaadin.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vaadin-wordmark",
+      "file": "vaadin-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vagrant",
+      "file": "vagrant.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vagrant-wordmark",
+      "file": "vagrant-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vala",
+      "file": "vala.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vala-wordmark",
+      "file": "vala-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vapor",
+      "file": "vapor.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vapor-wordmark",
+      "file": "vapor-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vault",
+      "file": "vault.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vault-wordmark",
+      "file": "vault-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "veevalidate",
+      "file": "veevalidate.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "velite",
+      "file": "velite.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "velite-wordmark",
+      "file": "velite-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vercel",
+      "file": "vercel.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vercel-wordmark",
+      "file": "vercel-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "verilog",
+      "file": "verilog.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vertx",
+      "file": "vertx.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vertx-wordmark",
+      "file": "vertx-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vim",
+      "file": "vim.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "visualbasic",
+      "file": "visualbasic.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "visualparadigm",
+      "file": "visualparadigm.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "visualstudio",
+      "file": "visualstudio.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "visualstudio-wordmark",
+      "file": "visualstudio-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vite",
+      "file": "vite.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vite-wordmark",
+      "file": "vite-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vitejs",
+      "file": "vitejs.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vitess",
+      "file": "vitess.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vitess-wordmark",
+      "file": "vitess-wordmark.svg",
+      "width": 256,
+      "height": 256,
+      "viewBox": "0 0 256 256"
+    },
+    {
+      "name": "vitest",
+      "file": "vitest.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vlang",
+      "file": "vlang.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vscode",
+      "file": "vscode.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vscode-wordmark",
+      "file": "vscode-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vscodium",
+      "file": "vscodium.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vsphere",
+      "file": "vsphere.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vsphere-wordmark",
+      "file": "vsphere-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vuejs",
+      "file": "vuejs.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vuejs-wordmark",
+      "file": "vuejs-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vuestorefront",
+      "file": "vuestorefront.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vuetify",
+      "file": "vuetify.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vulkan",
+      "file": "vulkan.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vyper",
+      "file": "vyper.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "vyper-wordmark",
+      "file": "vyper-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "wakatime",
+      "file": "wakatime.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "waku",
+      "file": "waku.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "wasm",
+      "file": "wasm.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "wasm-wordmark",
+      "file": "wasm-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "wasp",
+      "file": "wasp.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "web2py",
+      "file": "web2py.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "web3js",
+      "file": "web3js.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "webflow",
+      "file": "webflow.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "webgl",
+      "file": "webgl.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "webgpu",
+      "file": "webgpu.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "webgpu-wordmark",
+      "file": "webgpu-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "weblate",
+      "file": "weblate.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "weblate-wordmark",
+      "file": "weblate-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "webpack",
+      "file": "webpack.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "webpack-wordmark",
+      "file": "webpack-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "webstorm",
+      "file": "webstorm.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "webstorm-wordmark",
+      "file": "webstorm-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "windows11",
+      "file": "windows11.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "windows11-wordmark",
+      "file": "windows11-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "windows8",
+      "file": "windows8.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "windows8-wordmark",
+      "file": "windows8-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "wireguard",
+      "file": "wireguard.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "wireguard-wordmark",
+      "file": "wireguard-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "wireshark",
+      "file": "wireshark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "wireshark-wordmark",
+      "file": "wireshark-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "wolfram",
+      "file": "wolfram.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "wolfram-wordmark",
+      "file": "wolfram-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "woocommerce",
+      "file": "woocommerce.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "woocommerce-wordmark",
+      "file": "woocommerce-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "wordpress",
+      "file": "wordpress.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "xai",
+      "file": "xai.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "xamarin",
+      "file": "xamarin.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "xamarin-wordmark",
+      "file": "xamarin-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "xampp",
+      "file": "xampp.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "xcode",
+      "file": "xcode.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "xd",
+      "file": "xd.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "xml",
+      "file": "xml.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "yaml",
+      "file": "yaml.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "yarn",
+      "file": "yarn.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "yarn-wordmark",
+      "file": "yarn-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "yii",
+      "file": "yii.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "yii-wordmark",
+      "file": "yii-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "youtrack",
+      "file": "youtrack.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "youtrack-wordmark",
+      "file": "youtrack-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "yugabytedb",
+      "file": "yugabytedb.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "yugabytedb-wordmark",
+      "file": "yugabytedb-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "yunohost",
+      "file": "yunohost.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "zed",
+      "file": "zed.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "zend",
+      "file": "zend.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "zend-wordmark",
+      "file": "zend-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "zeromq",
+      "file": "zeromq.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "zeromq-wordmark",
+      "file": "zeromq-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "zig",
+      "file": "zig.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "zig-wordmark",
+      "file": "zig-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "zsh",
+      "file": "zsh.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "zsh-wordmark",
+      "file": "zsh-wordmark.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    },
+    {
+      "name": "zustand",
+      "file": "zustand.svg",
+      "width": 128,
+      "height": 128,
+      "viewBox": "0 0 128 128"
+    }
+  ],
+  "licenseTitle": "MIT",
+  "height": 32
+}

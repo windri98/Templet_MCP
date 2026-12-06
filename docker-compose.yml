@@ -1,0 +1,26 @@
+# Two independent MCP services, one image.
+#   docker compose up -d --build
+#   color → http://localhost:7330/mcp
+#   icon  → http://localhost:7331/mcp
+services:
+  color-mcp:
+    build: .
+    image: templet-mcp:latest
+    command: ["node", "packages/color-mcp/src/http.js"]
+    environment:
+      HOST: 0.0.0.0
+      PORT: "7330"
+    ports:
+      - "7330:7330"
+    restart: unless-stopped
+
+  icon-mcp:
+    build: .
+    image: templet-mcp:latest
+    command: ["node", "packages/icon-mcp/src/http.js"]
+    environment:
+      HOST: 0.0.0.0
+      PORT: "7331"
+    ports:
+      - "7331:7331"
+    restart: unless-stopped

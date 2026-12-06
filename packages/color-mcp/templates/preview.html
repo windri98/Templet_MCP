@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Colour Palette Template</title>
+<style>
+  :root {
+    --bg: #0f1115;
+    --panel: #171a21;
+    --line: #2a2f3a;
+    --text: #e8eaf0;
+    --muted: #98a0b3;
+    --accent: #e8b06a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 15px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  header {
+    position: sticky; top: 0; z-index: 2;
+    display: flex; flex-wrap: wrap; gap: 12px; align-items: center;
+    padding: 16px 24px;
+    background: color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  h1 { margin: 0; font-size: 18px; letter-spacing: -0.02em; }
+  h1 span { color: var(--accent); }
+  .grow { flex: 1; }
+  input[type="search"] {
+    width: min(340px, 100%);
+    padding: 9px 12px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--panel);
+    color: var(--text);
+    outline: none;
+  }
+  input[type="search"]:focus { border-color: var(--accent); }
+  nav {
+    display: flex; gap: 8px; overflow-x: auto;
+    padding: 12px 24px;
+    border-bottom: 1px solid var(--line);
+    scrollbar-width: thin;
+  }
+  nav button {
+    flex: 0 0 auto;
+    padding: 6px 12px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--muted);
+    cursor: pointer;
+    font: inherit;
+    font-size: 13px;
+  }
+  nav button[aria-pressed="true"] {
+    border-color: var(--accent);
+    color: var(--bg);
+    background: var(--accent);
+  }
+  main { padding: 24px; }
+  .meta { color: var(--muted); font-size: 13px; margin: 0 0 16px; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 12px;
+  }
+  .swatch {
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    overflow: hidden;
+    background: var(--panel);
+    cursor: pointer;
+    text-align: left;
+    padding: 0;
+    color: inherit;
+    font: inherit;
+  }
+  .swatch:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .chip { height: 92px; display: grid; place-items: center; font-weight: 700; font-size: 13px; }
+  .body { padding: 10px 12px 12px; }
+  .name { font-weight: 600; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .code { color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
+  .empty { color: var(--muted); padding: 40px 0; }
+  .toast {
+    position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%);
+    background: var(--accent); color: #1a1208; font-weight: 600;
+    padding: 8px 14px; border-radius: 999px; opacity: 0; pointer-events: none;
+    transition: opacity .15s ease;
+  }
+  .toast.show { opacity: 1; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Colour <span>Template</span></h1>
+  <div class="grow"></div>
+  <input id="search" type="search" placeholder="Search name or hex…" autocomplete="off">
+</header>
+<nav id="groups" aria-label="Colour groups"></nav>
+<main>
+  <p class="meta" id="meta">Loading…</p>
+  <div class="grid" id="grid"></div>
+</main>
+<div class="toast" id="toast">Copied</div>
+
+<script>
+const state = { data: null, group: "brown", query: "" };
+const grid = document.getElementById("grid");
+const groupsEl = document.getElementById("groups");
+const metaEl = document.getElementById("meta");
+const toast = document.getElementById("toast");
+
+function copy(value) {
+  navigator.clipboard?.writeText(value).then(() => {
+    toast.textContent = `Copied ${value}`;
+    toast.classList.add("show");
+    setTimeout(() => toast.classList.remove("show"), 1200);
+  });
+}
+
+function render() {
+  if (!state.data) return;
+  const needle = state.query.trim().toLowerCase();
+  const source = needle
+    ? state.data.groups.flatMap((g) => g.colors.map((c) => ({ ...c, group: g.slug })))
+    : (state.data.groups.find((g) => g.slug === state.group)?.colors || []);
+  const colours = source.filter((c) =>
+    !needle || c.name.toLowerCase().includes(needle) || c.hex.includes(needle)
+  );
+
+  metaEl.textContent = needle
+    ? `${colours.length} match(es) for “${state.query}”`
+    : `${state.data.groups.find((g) => g.slug === state.group)?.title || ""} — ${colours.length} colours · source html-color.codes`;
+
+  grid.innerHTML = "";
+  const fragment = document.createDocumentFragment();
+  for (const colour of colours) {
+    const button = document.createElement("button");
+    button.className = "swatch";
+    button.type = "button";
+    button.title = `Copy ${colour.hex}`;
+    button.innerHTML = `
+      <div class="chip" style="background:${colour.hex};color:${colour.contrastText}">${colour.hex}</div>
+      <div class="body">
+        <div class="name">${colour.name}</div>
+        <div class="code">rgb(${colour.rgb.r}, ${colour.rgb.g}, ${colour.rgb.b})</div>
+      </div>`;
+    button.addEventListener("click", () => copy(colour.hex));
+    fragment.appendChild(button);
+  }
+  if (!colours.length) {
+    const empty = document.createElement("p");
+    empty.className = "empty";
+    empty.textContent = "No colours matched.";
+    fragment.appendChild(empty);
+  }
+  grid.appendChild(fragment);
+}
+
+function selectGroup(slug) {
+  state.group = slug;
+  state.query = "";
+  document.getElementById("search").value = "";
+  for (const button of groupsEl.querySelectorAll("button")) {
+    button.setAttribute("aria-pressed", String(button.dataset.slug === slug));
+  }
+  render();
+}
+
+fetch("../data/palettes.json")
+  .then((res) => res.json())
+  .then((data) => {
+    state.data = data;
+    for (const group of data.groups) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.dataset.slug = group.slug;
+      button.textContent = `${group.title} (${group.count})`;
+      button.setAttribute("aria-pressed", String(group.slug === state.group));
+      button.addEventListener("click", () => selectGroup(group.slug));
+      groupsEl.appendChild(button);
+    }
+    render();
+  })
+  .catch(() => {
+    metaEl.textContent = "Could not load data. Serve this folder over HTTP (python3 -m http.server) instead of opening the file directly.";
+  });
+
+document.getElementById("search").addEventListener("input", (event) => {
+  state.query = event.target.value;
+  render();
+});
+</script>
+</body>
+</html>
